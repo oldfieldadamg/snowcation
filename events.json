@@ -18,7 +18,7 @@
 "p": "Detroit Zoo, Royal Oak",
 "m": 50,
 "c": "$17 to $25 online, $8 parking",
-"k": "hl",
+"k": "hlt",
 "u": "https://detroitzoo.org/",
 "n": "Dark on New Year’s Day.",
 "i": "zoo"
@@ -38,7 +38,7 @@
 "p": "PEACE Park West, Dearborn",
 "m": 35,
 "c": "Free",
-"k": "hlf",
+"k": "hlft",
 "u": "https://littleguidedetroit.com/map/9-free-holiday-light-displays-festive-places-to-visit-in-metro-detroit-with-kids-2026/",
 "n": "A 150-foot light tunnel that reacts to noise.",
 "lab": "After dark",
@@ -59,7 +59,7 @@
 "p": "Kellogg Park, Plymouth",
 "m": 25,
 "c": "Check the price",
-"k": "hl",
+"k": "hlt",
 "u": "https://littleguidedetroit.com/map/9-free-holiday-light-displays-festive-places-to-visit-in-metro-detroit-with-kids-2026/",
 "n": "Dozens of trees, each with its own theme.",
 "lab": "After dark",
@@ -79,7 +79,7 @@
 "p": "Heritage Park, Canton",
 "m": 25,
 "c": "Check the price",
-"k": "hl",
+"k": "hlt",
 "u": "https://littleguidedetroit.com/map/9-free-holiday-light-displays-festive-places-to-visit-in-metro-detroit-with-kids-2026/",
 "n": "A lit walk around the pond. Ends New Year’s Eve."
 },
@@ -96,7 +96,7 @@
 "p": "Camp Dearborn, Milford",
 "m": 40,
 "c": "$25 plus fees a car online, $30 at the gate",
-"k": "hl",
+"k": "hlt",
 "u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
 "n": "Stay in the car. Last night is Wednesday."
 },
@@ -131,7 +131,7 @@
 "p": "Main Street, Rochester",
 "m": 60,
 "c": "Free",
-"k": "hlf",
+"k": "hlft",
 "u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
 "n": "1.5 million lights cover the downtown buildings."
 },
@@ -150,7 +150,7 @@
 "p": "Beacon Park, Detroit",
 "m": 50,
 "c": "Free",
-"k": "hlf",
+"k": "hlft",
 "u": "https://littleguidedetroit.com/map/9-free-holiday-light-displays-festive-places-to-visit-in-metro-detroit-with-kids-2026/",
 "n": "125,000 lights, close to the Campus Martius rink.",
 "lab": "After dark"
@@ -197,7 +197,7 @@
 "p": "Hands-On Museum, Ann Arbor",
 "m": 8,
 "c": "$16, under 2 free",
-"k": "h",
+"k": "hnt",
 "u": "https://annarborwithkids.com/events/hands-on-holidays-2026-12-29",
 "i": "handson"
 },
@@ -232,7 +232,7 @@
 "p": "SEA LIFE, Auburn Hills",
 "m": 55,
 "c": "With admission",
-"k": "h",
+"k": "hnt",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
 "n": "Follow the elf through the aquarium. Check New Year’s hours."
 },
@@ -248,7 +248,7 @@
 "p": "Cranbrook Institute of Science",
 "m": 55,
 "c": "With admission",
-"k": "",
+"k": "n",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
 "n": "Experiments and building projects next to the dinosaurs."
 },
@@ -281,7 +281,7 @@
 "p": "Cosm Detroit, Cadillac Square",
 "m": 50,
 "c": "Pick a showtime",
-"k": "hs",
+"k": "hsn",
 "u": "https://www.cosm.com/detroit/events",
 "n": "Wraparound screen. Ends New Year’s Eve.",
 "lab": "All day"
@@ -297,7 +297,7 @@
 "p": "Cosm Detroit, Cadillac Square",
 "m": 50,
 "c": "From $22",
-"k": "s",
+"k": "snt",
 "u": "https://www.cosm.com/detroit/events/shrek-in-shared-reality-det-2026-12-29-1500",
 "n": "Shrek ears come with the ticket. Doors at 2:30.",
 "i": "shrek"
@@ -313,7 +313,7 @@
 "p": "Cosm Detroit, Cadillac Square",
 "m": 50,
 "c": "Check the price",
-"k": "s",
+"k": "snt",
 "u": "https://www.cosm.com/detroit/events",
 "n": "Listed at 9:45 AM and noon.",
 "i": "shrek"
@@ -329,7 +329,7 @@
 "p": "Cosm Detroit, Cadillac Square",
 "m": 50,
 "c": "Check the price",
-"k": "s",
+"k": "snt",
 "u": "https://www.cosm.com/detroit/events",
 "n": "Listed at noon and 2:30.",
 "i": "shrek"
@@ -346,7 +346,7 @@
 "p": "Novi Ice Arena",
 "m": 30,
 "c": "$13, skates extra",
-"k": "h",
+"k": "hn",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/"
 },
 {
@@ -360,7 +360,7 @@
 "p": "Novi Ice Arena",
 "m": 30,
 "c": "$13, skates extra",
-"k": "h",
+"k": "hn",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
 "n": "There’s a second session at 5 PM."
 },
@@ -375,7 +375,7 @@
 "p": "Matthaei Botanical Gardens, Ann Arbor",
 "m": 12,
 "c": "Check the price",
-"k": "",
+"k": "nt",
 "u": "https://annarborwithkids.com/events/indoor-nature-play-pop-up-2026-12-29",
 "n": "Warm, green and full of plants."
 },
@@ -390,7 +390,7 @@
 "p": "Ypsilanti Library, Michigan Ave",
 "m": 18,
 "c": "Free",
-"k": "f",
+"k": "fnt",
 "u": "https://annarborwithkids.com/events/pajama-rama-storytime"
 },
 {
@@ -404,7 +404,7 @@
 "p": "Saline Library",
 "m": 18,
 "c": "Free",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/lego-at-the-library-2"
 },
 {
@@ -418,7 +418,7 @@
 "p": "Dexter Library",
 "m": 18,
 "c": "Free",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/pokemon-party"
 },
 {
@@ -432,7 +432,7 @@
 "p": "Traverwood Library, Ann Arbor",
 "m": 12,
 "c": "Free, grades K to 5",
-"k": "hf",
+"k": "hfn",
 "u": "https://annarborwithkids.com/events/painted-party-rocks",
 "n": "Rocks with googly eyes and party hats."
 },
@@ -447,7 +447,7 @@
 "p": "Malletts Creek Library, Ann Arbor",
 "m": 10,
 "c": "Free, grades K to 5",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/cardboard-pinball-machine",
 "n": "Younger kids may need a hand."
 },
@@ -462,7 +462,7 @@
 "p": "Pittsfield Library, Ann Arbor",
 "m": 12,
 "c": "Free",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/board-game-night-3"
 },
 {
@@ -476,7 +476,7 @@
 "p": "Hide and Seek Play Cafe, Ann Arbor",
 "m": 12,
 "c": "Check the price",
-"k": "",
+"k": "nt",
 "u": "https://annarborwithkids.com/events/energy-motion-with-mad-science-detroit"
 },
 {
@@ -490,7 +490,7 @@
 "p": "Dexter Library",
 "m": 18,
 "c": "Free",
-"k": "hf",
+"k": "hfnt",
 "u": "https://annarborwithkids.com/events/drop-in-new-years-hat-noisemaker-crafts",
 "n": "Drop in and make your own for Thursday."
 },
@@ -505,7 +505,7 @@
 "p": "Traverwood Library, Ann Arbor",
 "m": 12,
 "c": "Free",
-"k": "f",
+"k": "fnt",
 "u": "https://annarborwithkids.com/events/elephant-and-piggie-storytime-craft",
 "n": "Stories, then a craft."
 },
@@ -520,7 +520,7 @@
 "p": "Saline Library",
 "m": 18,
 "c": "Free",
-"k": "hf",
+"k": "hfnt",
 "u": "https://annarborwithkids.com/events/noon-years-eve-eve",
 "n": "A practice countdown, a day early."
 },
@@ -535,7 +535,7 @@
 "p": "Pittsfield Library, Ann Arbor",
 "m": 12,
 "c": "Free, grades K to 5",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/painted-cardboard-birds-2"
 },
 {
@@ -549,7 +549,7 @@
 "p": "Dexter Library",
 "m": 18,
 "c": "Free",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/games-and-snacks"
 },
 {
@@ -564,7 +564,7 @@
 "p": "Encore Theatre, Dexter",
 "m": 18,
 "c": "$25 to $63",
-"k": "hs",
+"k": "hsng",
 "u": "https://annarborwithkids.com/events/disneys-frozen-2026-12-30",
 "n": "A big-hearted holiday musical. Better for older kids."
 },
@@ -579,7 +579,7 @@
 "p": "Saline Library",
 "m": 18,
 "c": "Free",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/family-movie-ratatouille-2007"
 },
 {
@@ -593,7 +593,7 @@
 "p": "Little Caesars Arena, Detroit",
 "m": 50,
 "c": "Tickets vary",
-"k": "",
+"k": "ng",
 "u": "https://www.ticketmaster.com/detroit-pistons-tickets/artist/805937",
 "i": "hoops"
 },
@@ -608,7 +608,7 @@
 "p": "Henry Ford Museum, Dearborn",
 "m": 35,
 "c": "$37 adults, $27.75 ages 5 to 11, under 5 free",
-"k": "h",
+"k": "hnt",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "Kids stomp bubble wrap at noon.",
 "i": "ford"
@@ -624,7 +624,7 @@
 "p": "Launch, Ann Arbor",
 "m": 12,
 "c": "$35 a child, $15 for a parent to jump",
-"k": "h",
+"k": "hn",
 "u": "https://annarborwithkids.com/events/new-years-eve"
 },
 {
@@ -638,7 +638,7 @@
 "p": "Toledo Zoo",
 "m": 55,
 "c": "Check the price",
-"k": "h",
+"k": "ht",
 "u": "https://annarborwithkids.com/events/happy-noon-year",
 "n": "A ball goes up at noon.",
 "i": "toledo"
@@ -654,7 +654,7 @@
 "p": "Slick City, Troy",
 "m": 55,
 "c": "$20.27",
-"k": "h",
+"k": "hn",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "Two hours of giant slides. Balloons at noon."
 },
@@ -669,7 +669,7 @@
 "p": "Downtown Library, Ann Arbor",
 "m": 8,
 "c": "Free, preK to grade 5",
-"k": "hf",
+"k": "hfnt",
 "u": "https://annarborwithkids.com/events/noon-years-eve-2"
 },
 {
@@ -683,7 +683,7 @@
 "p": "Hands-On Museum, Ann Arbor",
 "m": 8,
 "c": "$16, under 2 free",
-"k": "h",
+"k": "hnt",
 "u": "https://annarborwithkids.com/events/hands-on-holidays-2026-12-31",
 "n": "On the hour from 11 to 4.",
 "i": "handson"
@@ -699,7 +699,7 @@
 "p": "Just Play, Dexter",
 "m": 20,
 "c": "$18",
-"k": "h",
+"k": "hnt",
 "u": "https://annarborwithkids.com/events/new-year-at-just-play",
 "n": "Balloons fall at 11 and 2.",
 "i": "justplay"
@@ -715,7 +715,7 @@
 "p": "Hide and Seek Play Cafe, Ann Arbor",
 "m": 12,
 "c": "$45 first child, $35 each after",
-"k": "h",
+"k": "hnt",
 "u": "https://annarborwithkids.com/events/noon-year-eve-balloon-drop"
 },
 {
@@ -729,7 +729,7 @@
 "p": "Detroit Institute of Arts",
 "m": 45,
 "c": "With admission",
-"k": "h",
+"k": "hnt",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940"
 },
 {
@@ -743,7 +743,7 @@
 "p": "Goldfish Swim School, Ann Arbor",
 "m": 12,
 "c": "$15 swimmers, $10 watching",
-"k": "h",
+"k": "hnt",
 "u": "https://annarborwithkids.com/events/noon-years-eve-family-swim"
 },
 {
@@ -771,7 +771,7 @@
 "p": "Best in Games, Ypsilanti",
 "m": 18,
 "c": "From $29.99",
-"k": "h",
+"k": "hn",
 "u": "https://annarborwithkids.com/events/early-new-years-eve-celebration",
 "n": "Go-karts, laser tag and bumper cars.",
 "i": "karts"
@@ -787,7 +787,7 @@
 "p": "Station 300, Saline",
 "m": 18,
 "c": "$16 each in the daytime",
-"k": "h",
+"k": "hn",
 "u": "https://annarborwithkids.com/events/new-years-eve-bowling"
 },
 {
@@ -801,7 +801,7 @@
 "p": "LEGOLAND Discovery Center, Auburn Hills",
 "m": 55,
 "c": "With admission",
-"k": "h",
+"k": "hnt",
 "u": "https://www.legolanddiscoverycenter.com/michigan/",
 "n": "Be inside by 11:45.",
 "i": "brick"
@@ -817,7 +817,7 @@
 "p": "African American Cultural Museum, Ann Arbor",
 "m": 10,
 "c": "Check the price",
-"k": "h",
+"k": "hnt",
 "u": "https://annarborwithkids.com/events/kuumba-childrens-day-stories-crafts-with-black-men-read",
 "n": "Stories and crafts for Kuumba."
 },
@@ -832,7 +832,7 @@
 "p": "Little Caesars Arena, Detroit",
 "m": 50,
 "c": "Tickets vary",
-"k": "",
+"k": "n",
 "u": "https://www.nhl.com/redwings/schedule",
 "i": "wings"
 },
@@ -847,7 +847,7 @@
 "p": "Skatin Station 2, Canton",
 "m": 25,
 "c": "$15, skates extra",
-"k": "h",
+"k": "hn",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "Prizes inside the balloons. Again from 6 to 10 PM."
 },
@@ -862,7 +862,7 @@
 "p": "Kirksey Rec Center, Livonia",
 "m": 35,
 "c": "$15 with food, ages 2 and up",
-"k": "h",
+"k": "hnt",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "You have to register ahead."
 },
@@ -877,7 +877,7 @@
 "p": "Detroit City Fieldhouse",
 "m": 50,
 "c": "Free with RSVP",
-"k": "hf",
+"k": "hfnt",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "Inflatables all afternoon. The ball drops at 5."
 },
@@ -939,7 +939,7 @@
 "p": "Washtenaw Dairy, Ann Arbor",
 "m": 8,
 "c": "Free",
-"k": "hf",
+"k": "hfg",
 "u": "https://annarborwithkids.com/events/a-very-nice-run",
 "n": "An easygoing run that starts at the donut shop."
 },
@@ -954,7 +954,7 @@
 "p": "Hands-On Museum, Ann Arbor",
 "m": 8,
 "c": "$16, under 2 free",
-"k": "h",
+"k": "hnt",
 "u": "https://annarborwithkids.com/events/hands-on-holidays-2027-01-01",
 "n": "Puppet shows at 1, 2 and 3.",
 "i": "handson"
@@ -985,7 +985,7 @@
 "p": "Encore Theatre, Dexter",
 "m": 18,
 "c": "$25 to $63",
-"k": "hs",
+"k": "hsng",
 "u": "https://annarborwithkids.com/events/disneys-frozen-2027-01-01",
 "n": "A late night. Better for older kids."
 },
@@ -1000,7 +1000,7 @@
 "p": "Theatre Nova, Ann Arbor",
 "m": 10,
 "c": "$35 adults, $15 kids",
-"k": "hs",
+"k": "hsn",
 "u": "https://annarborwithkids.com/events/grumpelstiltskin-a-holiday-panto-2027-01-01",
 "n": "Boo the villain as loudly as you like."
 },
@@ -1015,7 +1015,7 @@
 "p": "Little Caesars Arena, Detroit",
 "m": 50,
 "c": "Tickets vary",
-"k": "",
+"k": "ng",
 "u": "https://www.ticketmaster.com/detroit-pistons-tickets/artist/805937",
 "i": "hoops"
 },
@@ -1030,7 +1030,7 @@
 "p": "Downtown Library, Ann Arbor",
 "m": 8,
 "c": "Free",
-"k": "f",
+"k": "fnt",
 "u": "https://annarborwithkids.com/events/dancing-babies-with-momo-kajiwara-2"
 },
 {
@@ -1044,8 +1044,687 @@
 "p": "Dexter Library",
 "m": 18,
 "c": "Free",
-"k": "f",
+"k": "fn",
 "u": "https://annarborwithkids.com/events/sticker-swap"
+},
+{
+"id": "eartemis",
+"t": "Build a moon mission in Lego",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31",
+"2027-01-01"
+],
+"s": "09:30",
+"e": "17:00",
+"p": "Henry Ford Museum, Dearborn",
+"m": 35,
+"c": "With museum admission",
+"k": "n",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"n": "NASA’s Artemis rockets in bricks, with tables to build your own."
+},
+{
+"id": "evanh",
+"t": "Model trains in the barn",
+"d": [
+"2026-12-29",
+"2026-12-30"
+],
+"s": "12:00",
+"e": "15:00",
+"p": "Van Hoosen Farm, Rochester Hills",
+"m": 60,
+"c": "$5 adults, $3 seniors and students",
+"k": "hnt",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"n": "A holiday train layout on an old farm. Wednesday is the last day.",
+"i": "vanh"
+},
+{
+"id": "ewright",
+"t": "Kwanzaa celebration",
+"d": [
+"2026-12-29",
+"2026-12-30"
+],
+"s": "09:00",
+"e": "17:00",
+"p": "Wright Museum, Detroit",
+"m": 45,
+"c": "Free",
+"k": "hfn",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"n": "Performances and crafts through the day. Check the museum’s schedule.",
+"lab": "All day",
+"ll": [
+42.35841,
+-83.06095
+]
+},
+{
+"id": "emis",
+"t": "Nite Lites at the speedway",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31"
+],
+"s": "17:30",
+"e": "21:00",
+"p": "Michigan International Speedway, Brooklyn",
+"m": 55,
+"c": "$37 a car",
+"k": "hlt",
+"u": "https://www.ticketsignup.io/w/NiteLitesshow",
+"n": "6.5 miles of lights from the back seat. Train rides Thursday to Sunday.",
+"i": "nite"
+},
+{
+"id": "emis2",
+"t": "Nite Lites at the speedway",
+"d": [
+"2027-01-01",
+"2027-01-02"
+],
+"s": "17:30",
+"e": "22:00",
+"p": "Michigan International Speedway, Brooklyn",
+"m": 55,
+"c": "$37 a car",
+"k": "hlt",
+"u": "https://www.ticketsignup.io/w/NiteLitesshow",
+"n": "6.5 miles of lights from the back seat. Train rides Thursday to Sunday.",
+"i": "nite"
+},
+{
+"id": "einnov",
+"t": "Lights at Innovation Hills",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31"
+],
+"s": "17:00",
+"e": "19:00",
+"p": "Innovation Hills, Rochester Hills",
+"m": 60,
+"c": "Free, parking $1.50 an hour",
+"k": "hlft",
+"u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
+"n": "Closes earlier than the downtown Rochester lights, so do this one first.",
+"i": "glow"
+},
+{
+"id": "einnov2",
+"t": "Lights at Innovation Hills",
+"d": [
+"2027-01-01",
+"2027-01-02"
+],
+"s": "17:00",
+"e": "20:00",
+"p": "Innovation Hills, Rochester Hills",
+"m": 60,
+"c": "Free, parking $1.50 an hour",
+"k": "hlft",
+"u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
+"n": "Closes earlier than the downtown Rochester lights, so do this one first.",
+"i": "glow"
+},
+{
+"id": "etunnel",
+"t": "Tunnel of Lights",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31",
+"2027-01-01",
+"2027-01-02"
+],
+"s": "17:00",
+"e": "21:00",
+"p": "Blossom Heath Park, St. Clair Shores",
+"m": 65,
+"c": "Free",
+"k": "hlft",
+"u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
+"n": "A short walk through lit arches by the lake.",
+"ll": [
+42.47506,
+-82.88923
+]
+},
+{
+"id": "eroch2",
+"t": "Big, Bright Light Show",
+"d": [
+"2027-01-02"
+],
+"s": "17:00",
+"e": "23:59",
+"p": "Main Street, Rochester",
+"m": 60,
+"c": "Free",
+"k": "hlf",
+"u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
+"n": "1.5 million lights cover the downtown buildings."
+},
+{
+"id": "ezoo2",
+"t": "Wild Lights at the Detroit Zoo",
+"d": [
+"2027-01-02"
+],
+"s": "17:00",
+"e": "21:00",
+"p": "Detroit Zoo, Royal Oak",
+"m": 50,
+"c": "$17 to $25 online, $8 parking",
+"k": "hl",
+"u": "https://detroitzoo.org/",
+"i": "zoo"
+},
+{
+"id": "ezooday",
+"t": "The zoo by daylight",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31",
+"2027-01-02"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Detroit Zoo, Royal Oak",
+"m": 50,
+"c": "Check the price",
+"k": "t",
+"u": "https://detroitzoo.org/",
+"n": "Gates close at 3:30. Quieter than Wild Lights at night."
+},
+{
+"id": "elost",
+"t": "Sledding at Lost Lake",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31"
+],
+"s": "10:00",
+"e": "17:00",
+"p": "Lost Lake, Oakland Township",
+"m": 65,
+"c": "Free",
+"k": "f",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Only if there’s enough snow. Check before you drive.",
+"lab": "If it snows",
+"ll": [
+42.78608,
+-83.16409
+]
+},
+{
+"id": "elost2",
+"t": "Sledding at Lost Lake",
+"d": [
+"2027-01-01",
+"2027-01-02"
+],
+"s": "10:00",
+"e": "21:00",
+"p": "Lost Lake, Oakland Township",
+"m": 65,
+"c": "Free",
+"k": "f",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Only if there’s enough snow. Check before you drive.",
+"lab": "If it snows"
+},
+{
+"id": "estine29",
+"t": "Outdoor rink in Troy",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31"
+],
+"s": "15:00",
+"e": "20:00",
+"p": "Stine Community Park, Troy",
+"m": 55,
+"c": "Free, skates $3 to $5",
+"k": "ft",
+"u": "https://littleguidedetroit.com/top-things-to-do-in-january-with-kids-in-metro-detroit-2027/",
+"n": "Weather permitting. Check New Year’s Eve hours.",
+"ll": [
+42.56243,
+-83.15442
+]
+},
+{
+"id": "estine2",
+"t": "Outdoor rink in Troy",
+"d": [
+"2027-01-02"
+],
+"s": "11:00",
+"e": "21:00",
+"p": "Stine Community Park, Troy",
+"m": 55,
+"c": "Free, skates $3 to $5",
+"k": "ft",
+"u": "https://littleguidedetroit.com/top-things-to-do-in-january-with-kids-in-metro-detroit-2027/",
+"n": "Weather permitting."
+},
+{
+"id": "ebelle",
+"t": "Meet the animals on Belle Isle",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2026-12-31",
+"2027-01-02"
+],
+"s": "10:00",
+"e": "17:00",
+"p": "Belle Isle Nature Center, Detroit",
+"m": 55,
+"c": "Free with a state park pass",
+"k": "fnt",
+"u": "https://belleislenaturecenter.detroitzoo.org/plan-your-visit/faqs/",
+"n": "Snakes, turtles and frogs, plus trails outside.",
+"i": "belle"
+},
+{
+"id": "eoac",
+"t": "Walk behind an indoor waterfall",
+"d": [
+"2026-12-30",
+"2027-01-02"
+],
+"s": "09:30",
+"e": "16:00",
+"p": "Outdoor Adventure Center, Detroit",
+"m": 50,
+"c": "$7 adults, $5 ages 2 to 12",
+"k": "nt",
+"u": "https://www.michigan.gov/oac",
+"n": "There’s a 35-foot tree to climb through too. Closed Thursday and Friday.",
+"i": "oac"
+},
+{
+"id": "eflight",
+"t": "Old warplanes up close",
+"d": [
+"2026-12-29",
+"2026-12-30",
+"2027-01-02"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Michigan Flight Museum, Belleville",
+"m": 25,
+"c": "About $13 adults, $10 kids",
+"k": "n",
+"u": "https://www.michigan.org/property/michigan-flight-museum",
+"i": "flight"
+},
+{
+"id": "ejlice29",
+"t": "Open skate in Royal Oak",
+"d": [
+"2026-12-29"
+],
+"s": "11:45",
+"e": "13:15",
+"p": "John Lindell Ice Arena, Royal Oak",
+"m": 50,
+"c": "$5, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Another session starts at 4:30. Check when each one ends.",
+"ll": [
+42.52159,
+-83.1611
+]
+},
+{
+"id": "eonyx29",
+"t": "Open skate in Rochester",
+"d": [
+"2026-12-29"
+],
+"s": "11:30",
+"e": "13:00",
+"p": "Onyx Ice Arena, Rochester",
+"m": 60,
+"c": "$14, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Check the end time.",
+"ll": [
+42.68244,
+-83.09423
+]
+},
+{
+"id": "esubice",
+"t": "Open skate in Macomb",
+"d": [
+"2026-12-29",
+"2026-12-30"
+],
+"s": "11:30",
+"e": "13:00",
+"p": "Suburban Ice, Macomb",
+"m": 70,
+"c": "Check the price, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Check the end time.",
+"ll": [
+42.69967,
+-82.91971
+]
+},
+{
+"id": "ewwe",
+"t": "WWE Holiday Tour",
+"d": [
+"2026-12-29"
+],
+"s": "19:30",
+"e": "22:00",
+"p": "Little Caesars Arena, Detroit",
+"m": 50,
+"c": "From $58",
+"k": "g",
+"u": "https://www.313presents.com/",
+"n": "Loud, and a late night for little ones."
+},
+{
+"id": "ejlice30",
+"t": "Open skate in Royal Oak",
+"d": [
+"2026-12-30"
+],
+"s": "10:45",
+"e": "12:15",
+"p": "John Lindell Ice Arena, Royal Oak",
+"m": 50,
+"c": "$5, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Another session starts at 2:30. Check when each one ends."
+},
+{
+"id": "eonyx30",
+"t": "Open skate in Rochester",
+"d": [
+"2026-12-30"
+],
+"s": "11:30",
+"e": "13:00",
+"p": "Onyx Ice Arena, Rochester",
+"m": 60,
+"c": "$14, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Another session starts at 6:45 PM. Check when each one ends."
+},
+{
+"id": "enovi30p",
+"t": "Holiday open skate, evening",
+"d": [
+"2026-12-30"
+],
+"s": "17:00",
+"e": "18:30",
+"p": "Novi Ice Arena",
+"m": 30,
+"c": "$13, skates extra",
+"k": "hn",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Check the end time."
+},
+{
+"id": "edblib",
+"t": "Noon Year’s Eve, a day early",
+"d": [
+"2026-12-30"
+],
+"s": "11:00",
+"e": "13:00",
+"p": "Henry Ford Centennial Library, Dearborn",
+"m": 40,
+"c": "Free",
+"k": "hfnt",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"ll": [
+42.31344,
+-83.20468
+]
+},
+{
+"id": "ecmlib",
+"t": "Noon countdown with bubbles",
+"d": [
+"2026-12-30"
+],
+"s": "11:00",
+"e": "12:00",
+"p": "Clinton-Macomb Library North, Macomb",
+"m": 70,
+"c": "Free, ages 2 and up",
+"k": "hfnt",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"n": "Music, crafts and a big countdown.",
+"ll": [
+42.69605,
+-82.9215
+]
+},
+{
+"id": "ejplivonia",
+"t": "Balloon drop at noon",
+"d": [
+"2026-12-31"
+],
+"s": "09:00",
+"e": "17:00",
+"p": "Just Play, Livonia",
+"m": 30,
+"c": "Check the price",
+"k": "hnt",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"n": "The balloons fall at noon. The place is open 9 to 5.",
+"ll": [
+42.4269,
+-83.34073
+]
+},
+{
+"id": "efunplace",
+"t": "Noon Year’s Eve party",
+"d": [
+"2026-12-31"
+],
+"s": "10:00",
+"e": "13:00",
+"p": "The Fun Place, Clarkston",
+"m": 60,
+"c": "Advance tickets",
+"k": "hnt",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"ll": [
+42.72542,
+-83.42985
+]
+},
+{
+"id": "eartn",
+"t": "Noon Year’s Eve crafts",
+"d": [
+"2026-12-31"
+],
+"s": "10:00",
+"e": "13:00",
+"p": "Northville Art House",
+"m": 30,
+"c": "$10 a child, under 3 free",
+"k": "hnt",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"ll": [
+42.42986,
+-83.48563
+]
+},
+{
+"id": "eswag",
+"t": "Kids’ New Year’s rave",
+"d": [
+"2026-12-31"
+],
+"s": "10:30",
+"e": "13:00",
+"p": "SWAG Kids Gym, West Bloomfield",
+"m": 45,
+"c": "From $44.52",
+"k": "hn",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"n": "Music and dancing at a gym built for kids."
+},
+{
+"id": "eparkside",
+"t": "Noon Year’s Eve downriver",
+"d": [
+"2026-12-31"
+],
+"s": "11:30",
+"e": "13:00",
+"p": "Parkside Gardens, Southgate",
+"m": 45,
+"c": "Free",
+"k": "hft",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"ll": [
+42.2035,
+-83.20871
+]
+},
+{
+"id": "edigger1",
+"t": "Bucket drop at Little Diggers",
+"d": [
+"2026-12-31"
+],
+"s": "11:30",
+"e": "13:00",
+"p": "Little Diggers, Farmington",
+"m": 35,
+"c": "$13 to $22",
+"k": "hnt",
+"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
+"n": "Buckets drop at noon, 2 and 4. Pick a session.",
+"lab": "Noon, 2 and 4",
+"ll": [
+42.46271,
+-83.37627
+]
+},
+{
+"id": "ejlice31",
+"t": "Open skate in Royal Oak",
+"d": [
+"2026-12-31"
+],
+"s": "11:45",
+"e": "13:15",
+"p": "John Lindell Ice Arena, Royal Oak",
+"m": 50,
+"c": "$5, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Check the end time."
+},
+{
+"id": "esubice31",
+"t": "Open skate in Macomb",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "12:30",
+"p": "Suburban Ice, Macomb",
+"m": 70,
+"c": "Check the price, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Check the end time."
+},
+{
+"id": "enovi2",
+"t": "Holiday open skate",
+"d": [
+"2027-01-02"
+],
+"s": "11:45",
+"e": "13:15",
+"p": "Novi Ice Arena",
+"m": 30,
+"c": "$13, skates extra",
+"k": "hn",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Check the end time."
+},
+{
+"id": "esubice2",
+"t": "Open skate in Macomb",
+"d": [
+"2027-01-02"
+],
+"s": "13:45",
+"e": "15:15",
+"p": "Suburban Ice, Macomb",
+"m": 70,
+"c": "Check the price, skates $5",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Check the end time."
+},
+{
+"id": "ebowers2",
+"t": "Bowers Farm Winter Park",
+"d": [
+"2027-01-02"
+],
+"s": "12:00",
+"e": "22:00",
+"p": "Bloomfield Hills",
+"m": 55,
+"c": "Free entry, tubing $17 to $19",
+"k": "h",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "Skating, a bunny slide and tubing. Book tubing ahead.",
+"i": "tube"
+},
+{
+"id": "ewings2",
+"t": "Red Wings vs. Edmonton",
+"d": [
+"2027-01-02"
+],
+"s": "13:00",
+"e": "15:30",
+"p": "Little Caesars Arena, Detroit",
+"m": 50,
+"c": "Tickets vary",
+"k": "n",
+"u": "https://www.nhl.com/redwings/schedule",
+"n": "An afternoon game, so an easier one for kids."
 }
 ]
 }

@@ -9,7 +9,7 @@ from datetime import datetime
 DAYS = {'2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01', '2027-01-02'}
 NEED = {'id', 't', 'd', 's', 'e', 'p', 'm', 'c', 'k', 'u'}
 KNOWN = NEED | {'n', 'lab', 'i', 'll'}
-TAGS = set('hlfstn')
+TAGS = set('hlfstng')
 BANNED = re.compile(r'\b(hvz|nerf|zombies?|humans vs)\b', re.I)
 TIME = re.compile(r'^([01]\d|2[0-3]):[0-5]\d$')
 bad = []
