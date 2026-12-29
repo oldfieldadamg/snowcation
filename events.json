@@ -1,8 +1,8 @@
 {
-"checked": "2026-12-29T11:59:43-05:00",
+"checked": "2026-12-29T16:00:45-05:00",
 "alerts": {
 "brighton": "Dec 29: 3 of 12 lifts and 7 of 26 runs open.",
-"hike": "Dec 29: Friday looks cloudy and near 39. A little rain or snow is possible.",
+"hike": "Dec 29: Friday looks cloudy and near 41. No rain or snow in the forecast right now.",
 "boom": "Dec 29: The party is now listed as free.",
 "riley": "Dec 29: One list says $20 each and $60 a family. Check the price first."
 },
@@ -1194,7 +1194,7 @@
 "c": "Free",
 "k": "hlft",
 "u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
-"n": "A short walk through lit arches by the lake.",
+"n": "A short walk through lit arches by the lake. One list ends it Friday, so check before Saturday.",
 "ll": [
 42.47506,
 -82.88923
@@ -1263,7 +1263,7 @@
 "c": "Free",
 "k": "f",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Only if there’s enough snow. Check before you drive.",
+"n": "Highs near 40 and no snow in the forecast, so it may not open. Check before you drive.",
 "lab": "If it snows",
 "ll": [
 42.78608,
@@ -1284,7 +1284,7 @@
 "c": "Free",
 "k": "f",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Only if there’s enough snow. Check before you drive.",
+"n": "Highs near 40 and no snow in the forecast, so it may not open. Check before you drive.",
 "lab": "If it snows"
 },
 {
@@ -1801,7 +1801,7 @@
 "e": "14:00",
 "p": "Whitmore Lake High School",
 "m": 20,
-"c": "Check the price",
+"c": "$5 or less a person",
 "k": "hn",
 "u": "https://annarborwithkids.com/events/holiday-open-swim-2026-12-31/",
 "n": "Same hours on New Year’s Day."
@@ -2072,6 +2072,300 @@
 "k": "hsn",
 "u": "https://annarborwithkids.com/events/grumpelstiltskin-a-holiday-panto-2027-01-02/",
 "n": "The afternoon show is the easy one for kids. Again at 7 PM."
+},
+{
+"id": "ebuhr29",
+"t": "Outdoor open skate",
+"d": [
+"2026-12-29"
+],
+"s": "17:15",
+"e": "18:15",
+"p": "Buhr Park, Ann Arbor",
+"m": 10,
+"c": "Check the price",
+"k": "h",
+"u": "https://annarborwithkids.com/events/winter-break-open-skate-4-2026-12-29/",
+"n": "A short evening session. Weather permitting."
+},
+{
+"id": "ebuhr30",
+"t": "Outdoor open skate",
+"d": [
+"2026-12-30"
+],
+"s": "12:00",
+"e": "14:00",
+"p": "Buhr Park, Ann Arbor",
+"m": 10,
+"c": "Check the price",
+"k": "h",
+"u": "https://annarborwithkids.com/events/winter-break-open-skate-4-2026-12-30/",
+"n": "Weather permitting."
+},
+{
+"id": "estory30",
+"t": "Preschool storytime",
+"d": [
+"2026-12-30"
+],
+"s": "10:30",
+"e": "11:00",
+"p": "Malletts Creek Library, Ann Arbor",
+"m": 10,
+"c": "Free",
+"k": "fnt",
+"u": "https://annarborwithkids.com/events/",
+"n": "The regular Wednesday storytime."
+},
+{
+"id": "etotswim",
+"t": "Tot swim",
+"d": [
+"2026-12-30"
+],
+"s": "10:00",
+"e": "11:00",
+"p": "Saline Rec Center",
+"m": 18,
+"c": "Check the price",
+"k": "nt",
+"u": "https://annarborwithkids.com/events/"
+},
+{
+"id": "etottime",
+"t": "Tot time at the gym",
+"d": [
+"2026-12-30"
+],
+"s": "11:00",
+"e": "12:00",
+"p": "PAX Gymnastics, Chelsea",
+"m": 25,
+"c": "Check the price",
+"k": "nt",
+"u": "https://annarborwithkids.com/events/tot-time-2026-12-30/",
+"n": "Sign up ahead."
+},
+{
+"id": "eswim30",
+"t": "Family swim",
+"d": [
+"2026-12-30"
+],
+"s": "12:00",
+"e": "13:00",
+"p": "Goldfish Swim School, Ann Arbor",
+"m": 12,
+"c": "Check the price",
+"k": "nt",
+"u": "https://annarborwithkids.com/events/family-swim-2026-12-30/"
+},
+{
+"id": "emack30",
+"t": "Open swim at Mack Pool",
+"d": [
+"2026-12-30"
+],
+"s": "12:30",
+"e": "16:00",
+"p": "Mack Pool, Ann Arbor",
+"m": 8,
+"c": "Check the price",
+"k": "n",
+"u": "https://annarborwithkids.com/events/",
+"n": "The city’s indoor pool. Open again from 7:30 to 9 PM."
+},
+{
+"id": "estory31",
+"t": "Preschool storytime",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "11:30",
+"p": "Traverwood Library, Ann Arbor",
+"m": 12,
+"c": "Free",
+"k": "fnt",
+"u": "https://annarborwithkids.com/events/",
+"n": "The Pittsfield library has one at the same time."
+},
+{
+"id": "eflint",
+"t": "Noon Year’s Eve in Flint",
+"d": [
+"2026-12-31"
+],
+"s": "10:00",
+"e": "13:00",
+"p": "Flint Children’s Museum",
+"m": 60,
+"c": "$8 a person",
+"k": "hnt",
+"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/"
+},
+{
+"id": "edbutica",
+"t": "Arcade Noon Year’s Eve",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "14:00",
+"p": "Dave & Buster’s, Utica",
+"m": 70,
+"c": "Check the price",
+"k": "hn",
+"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
+"n": "There’s another family party from 4 to 7."
+},
+{
+"id": "eskateworld",
+"t": "Glow skating",
+"d": [
+"2026-12-31"
+],
+"s": "13:00",
+"e": "16:00",
+"p": "Skate World, Troy",
+"m": 55,
+"c": "Check the price",
+"k": "hn",
+"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
+"n": "An afternoon session for all ages."
+},
+{
+"id": "eluckynye",
+"t": "Family New Year’s Eve bowling",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "23:59",
+"p": "Lucky Strike, Ann Arbor",
+"m": 12,
+"c": "Check the price",
+"k": "hn",
+"u": "https://annarborwithkids.com/events/family-new-years-eve/",
+"n": "Runs until 1 AM, so go early with little ones. Book ahead."
+},
+{
+"id": "eluckynyd",
+"t": "Family New Year’s Day bowling",
+"d": [
+"2027-01-01"
+],
+"s": "11:00",
+"e": "23:00",
+"p": "Lucky Strike, Ann Arbor",
+"m": 12,
+"c": "Check the price",
+"k": "hn",
+"u": "https://annarborwithkids.com/events/family-new-years-day/",
+"n": "Open when a lot of places are closed. Book ahead."
+},
+{
+"id": "emarket",
+"t": "Ann Arbor Farmers Market",
+"d": [
+"2027-01-02"
+],
+"s": "08:00",
+"e": "15:00",
+"p": "Farmers Market, Ann Arbor",
+"m": 8,
+"c": "Free to browse",
+"k": "f",
+"u": "https://annarborwithkids.com/events/ann-arbor-farmers-market-3-2027-01-02/"
+},
+{
+"id": "ebnstory",
+"t": "Saturday storytime",
+"d": [
+"2027-01-02"
+],
+"s": "11:00",
+"e": "11:30",
+"p": "Barnes & Noble, Ann Arbor",
+"m": 12,
+"c": "Free",
+"k": "fnt",
+"u": "https://annarborwithkids.com/events/saturday-storytime-2027-01-02/",
+"n": "No end time is posted."
+},
+{
+"id": "eringhike",
+"t": "Ring in 2027 hike",
+"d": [
+"2027-01-02"
+],
+"s": "11:00",
+"e": "12:00",
+"p": "Sterling Heights Nature Center",
+"m": 65,
+"c": "Check the price",
+"k": "h",
+"u": "https://www.sterlingheights.gov/calendar.aspx?view=list&year=2027&month=1&CID=0"
+},
+{
+"id": "eopenswim2",
+"t": "Open swim",
+"d": [
+"2027-01-02"
+],
+"s": "12:00",
+"e": "15:00",
+"p": "Whitmore Lake High School",
+"m": 20,
+"c": "$5 or less a person",
+"k": "n",
+"u": "https://annarborwithkids.com/events/open-swim-19-2027-01-02/"
+},
+{
+"id": "emack2",
+"t": "Open swim at Mack Pool",
+"d": [
+"2027-01-02"
+],
+"s": "14:00",
+"e": "18:00",
+"p": "Mack Pool, Ann Arbor",
+"m": 8,
+"c": "Check the price",
+"k": "n",
+"u": "https://annarborwithkids.com/events/",
+"n": "The city’s indoor pool."
+},
+{
+"id": "ebuhr2",
+"t": "Outdoor open skate",
+"d": [
+"2027-01-02"
+],
+"s": "14:45",
+"e": "16:30",
+"p": "Buhr Park, Ann Arbor",
+"m": 10,
+"c": "Check the price",
+"k": "h",
+"u": "https://annarborwithkids.com/events/winter-break-open-skate-4-2027-01-02/",
+"n": "There’s an evening session from 7:30 to 8:45 too. Weather permitting."
+},
+{
+"id": "edodge",
+"t": "70s night on the ice",
+"d": [
+"2027-01-02"
+],
+"s": "19:00",
+"e": "21:00",
+"p": "Dodge Park Ice Rink, Sterling Heights",
+"m": 65,
+"c": "Up to $5",
+"k": "",
+"u": "https://www.sterlingheights.gov/calendar.aspx?view=list&year=2027&month=1&CID=0",
+"n": "Outdoors, so check the weather. A late one for little kids."
 }
 ]
 }
