@@ -87,6 +87,9 @@ a{color:inherit}:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}
 .row .top{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start}
 .row svg.ic{width:64px;height:64px;background:#dcebfd;border-radius:18px;padding:7px}.row h3{font-size:22px}
 .meta{margin:5px 0 0;font-weight:600;font-size:15px;color:var(--soft)}
+.ph{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--ice)}
+.band{overflow:hidden}.band:has(>.ph){padding-top:0}.band>.ph{margin-bottom:22px}.row>.ph{border-radius:18px;margin-bottom:16px;max-width:560px}
+.credit{color:var(--soft);font-size:15px;text-decoration:underline;text-underline-offset:3px;min-height:44px;margin-top:8px}
 .hook{margin:12px 0 0;max-width:58ch}.hint{margin:8px 0 0;font-size:15px;color:var(--soft);max-width:58ch}
 .open{display:flex;flex-wrap:wrap;gap:4px 14px;margin:12px 0 0;padding:0;list-style:none;font-size:15px}
 .open b{font-weight:700}
@@ -108,6 +111,7 @@ a{color:inherit}:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}
   <div class="week"><div class="wrap" id="week"></div></div>
   <div class="wrap tools"><span id="count"></span><label><input type="checkbox" id="fresh">Hide ones I voted on</label></div>
   <div id="list"></div>
+  <div class="wrap"><button class="credit" data-credits>Photo credits</button></div>
 </main>
 
 <style>
@@ -148,16 +152,56 @@ a{color:inherit}:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}
   <div class="pick2"><div class="wrap"><div class="say"><h2>Can’t decide?</h2><p>Spin and everyone’s phone lands on the same place. Votes make a slice bigger.</p></div>
     <div class="dial"><svg viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="158" fill="#14203a"/><g id="plate"></g><path d="M144 -4h32l-16 30z" fill="#14203a" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg><button id="spin">Spin</button></div>
     <div id="won" aria-live="polite"></div></div></div>
-  <div class="wrap"><div class="chips" id="meals"></div><div class="chips" id="sides"></div><div class="rows" id="eatList"></div></div>
+  <div class="wrap"><div class="chips" id="meals"></div><div class="chips" id="sides"></div><div class="rows" id="eatList"></div><button class="credit" data-credits>Photo credits</button></div>
 </main>
 <main id="plan" hidden><div class="wrap" id="planList"></div></main>
 
 <style>
+#map{position:fixed;inset:0 0 calc(67px + env(safe-area-inset-bottom));z-index:5;background:var(--snow);display:flex;flex-direction:column}
+body.mapping{overflow:hidden}
+#map .week{position:static;border:0;padding:calc(8px + env(safe-area-inset-top)) 0 0;flex:none}#map .day{min-height:46px;padding:4px 2px}
+#map .chips{padding-block:8px;flex:none}#map>.wrap{width:100%}#map .chips{gap:6px}#map .chip{display:inline-flex;align-items:center;gap:6px;padding:0 11px}
+#map .chip i{width:14px;height:14px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(20,32,58,.35);flex:none}
+#mapNote{padding-block:0 8px;font-size:15px;color:var(--soft);flex:none}
+.field{position:relative;flex:1;min-height:0;overflow:hidden}
+#mapBox{position:absolute;inset:0;isolation:isolate;background:var(--ice);font:inherit}
+#mapBox .leaflet-tile-pane{filter:saturate(.7)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #mapBox .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) saturate(.45) brightness(.95)}}
+:root[data-theme=dark] #mapBox .leaflet-tile-pane{filter:invert(1) hue-rotate(180deg) saturate(.45) brightness(.95)}
+#mapBox .leaflet-control-attribution{font-size:11px}
+#mapBox .leaflet-bar a{width:44px;height:44px;line-height:44px;font-size:22px;color:#14203a}
+.pn{cursor:pointer;color:#14203a}.pn .disc{position:absolute;inset:0;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 7px rgba(10,18,38,.45);display:grid;place-items:center;background:var(--red);--a:#fff;--b:#14203a;--c:#ffc93c}
+.pn .disc svg{width:27px;height:27px}
+.k-event .disc{background:#1f5fcb;--b:#c81e33}.k-food .disc{background:#ffc93c;--a:#14203a;--b:#c81e33;--c:#fff}.k-plan .disc{background:#14203a;--b:#c81e33}
+.pn .many{position:absolute;top:-5px;right:-7px;min-width:21px;height:21px;border-radius:11px;background:#fff;box-shadow:0 1px 3px rgba(10,18,38,.5);font:700 13px/21px Figtree,sans-serif;text-align:center;padding:0 5px}
+.pn .crewdots{position:absolute;left:50%;top:100%;transform:translate(-50%,-7px);display:flex;padding:2px 3px;gap:2px;border-radius:9px;background:#fff;box-shadow:0 1px 3px rgba(10,18,38,.4)}
+.pn .crewdots b{width:10px;height:10px;border-radius:50%;box-shadow:0 0 0 1px rgba(20,32,58,.3)}
+.pn.sel .disc{outline:4px solid #ffc93c}
+.pn.now .disc::before{content:"";position:absolute;inset:-3px;border-radius:50%;box-shadow:0 0 0 0 rgba(200,30,51,.7);animation:ping 2s infinite}
+@keyframes ping{70%,100%{box-shadow:0 0 0 16px rgba(200,30,51,0)}}
+.ball .disc{background:#fff;color:#14203a;font:400 21px "Bagel Fat One",Figtree,sans-serif;border-color:#1f5fcb}
+.leaflet-marker-icon:focus-visible{outline:3px solid #14203a;outline-offset:3px;border-radius:50%}
+.you{border-radius:50%;background:#1f5fcb;border:4px solid #fff;box-shadow:0 0 0 2px #1f5fcb,0 2px 8px rgba(10,18,38,.5)}
+#near{position:absolute;left:10px;top:10px;z-index:1;background:#fff;color:#14203a;font-weight:700;font-size:15px;min-height:44px;padding:0 16px;border-radius:22px;box-shadow:0 2px 7px rgba(10,18,38,.35)}
+#pin{position:absolute;inset:auto 0 0;max-height:62%;overflow:auto;overscroll-behavior:contain;background:var(--snow);border-radius:24px 24px 0 0;box-shadow:0 -4px 18px rgba(10,18,38,.25);z-index:2}
+#pin .head{position:sticky;top:0;z-index:1;background:var(--snow);display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:4px 10px;align-items:start;padding:16px 18px 4px}
+#pin h2{font-size:26px;padding-top:6px}#pin .x{width:44px;height:44px;border-radius:50%;background:var(--ice);font-size:24px;line-height:1}#pin .head .act{grid-column:1/-1;margin:0}
+#pin .body{padding:0 18px 12px}#pin .row:last-child{border:0}#pin .row{padding-top:14px}#pin .row [data-map],#pin .row .gr{display:none}
+@media(min-width:800px){#near{inset:auto 10px 30px auto}#pin{inset:0 auto 0 0;width:400px;max-height:none;border-radius:0}}
+</style>
+<main id="map" hidden>
+  <div class="week"><div class="wrap" id="mapWeek"></div></div>
+  <div class="wrap chips" id="layers"></div>
+  <div class="wrap" id="mapNote" role="status" hidden></div>
+  <div class="field"><div id="mapBox"></div><button id="near">Near me</button><section id="pin" aria-live="polite" hidden></section></div>
+</main>
+
+<style>
 .tabs{position:fixed;inset:auto 0 0;z-index:6;background:var(--snow);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom))}
-.tabs .wrap{display:grid;grid-template-columns:1fr 1.45fr .8fr 1fr 50px;gap:4px;max-width:560px;padding:0 10px}
-.tabs button{min-height:50px;border-radius:25px;font-weight:700;font-size:16px;white-space:nowrap}
+.tabs .wrap{display:grid;grid-template-columns:repeat(5,auto) 50px;justify-content:space-between;gap:2px;max-width:560px;padding:0 8px}
+.tabs button{min-height:50px;border-radius:25px;font-weight:700;font-size:clamp(13.500px,4vw,16px);white-space:nowrap;padding:0 clamp(4px,2.200vw,14px)}
 .tabs [aria-current=page]{background:var(--ice)}
-.tabs #add{background:var(--red);color:#fff;font-size:28px;line-height:1}
+.tabs #add{padding:0;background:var(--red);color:#fff;font-size:28px;line-height:1}
 dialog{border:0;padding:0;background:var(--snow);color:var(--ink);width:min(560px,100%);max-width:100%;margin:auto auto 0;border-radius:26px 26px 0 0;max-height:88dvh;overflow:auto}
 dialog::backdrop{background:rgba(10,18,38,.6)}
 @media(min-width:700px){dialog{margin:auto;border-radius:26px}}
@@ -175,7 +219,7 @@ dialog::backdrop{background:rgba(10,18,38,.6)}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 #burst{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:8}
 </style>
-<nav class="tabs" aria-label="Views"><div class="wrap"><button id="tIdeas" aria-current="page">Ideas</button><button id="tOn">What’s on</button><button id="tEat">Eat</button><button id="tPlan">Plan</button><button id="add" aria-label="Add an idea">+</button></div></nav>
+<nav class="tabs" aria-label="Views"><div class="wrap"><button id="tIdeas" aria-current="page">Ideas</button><button id="tOn">What’s on</button><button id="tEat">Eat</button><button id="tMap">Map</button><button id="tPlan">Plan</button><button id="add" aria-label="Add an idea">+</button></div></nav>
 <dialog id="dlg" aria-labelledby="dlgT"><div class="sheet" id="sheet"></div></dialog>
 <div id="toast" role="status"></div><canvas id="burst" aria-hidden="true"></canvas>
 
@@ -244,6 +288,36 @@ const FOOD=[
 {id:'jojo',k:'t',a:1,t:'JoJo\u2019s Shake Bar',m:'Downtown Detroit, 50 min',$:'$$',h:'Milkshakes with a whole dessert balanced on top. New Year\u2019s Eve has a kids\u2019 countdown at noon.',o:{d29:'Regular hours',d30:'Regular hours',d31:'Kids\u2019 countdown at noon',d1:'?'},q:'JoJos Shake Bar 88 W Columbia St Detroit'},
 {id:'chicken',k:'ld',a:2,t:'Frankenmuth chicken dinner',m:'Frankenmuth, 90 min',$:'$$',h:'Family-style platters that keep coming, in a town that looks like Bavaria. Goes with the Christmas store.',c:'Only makes sense on the Frankenmuth day.',o:{d29:'Regular hours',d30:'Regular hours',d31:'?',d1:'?'},q:'Zehnders of Frankenmuth'}
 ].map(f=>({...f,g:6}));
+/* pins: US Census geocoder. key: [lat, lng, name, event place name]. Keys match idea and restaurant ids where there is one. */
+const SPOT={
+handson:[42.28226,-83.74689,'Hands-On Museum','Hands-On Museum, Ann Arbor'],lib:[42.27853,-83.74607,'Downtown Library','Downtown Library, Ann Arbor'],traver:[42.30702,-83.71475,'Traverwood Library','Traverwood Library, Ann Arbor'],malletts:[42.24401,-83.71718,'Malletts Creek Library','Malletts Creek Library, Ann Arbor'],pitts:[42.23564,-83.75482,'Pittsfield Library','Pittsfield Library, Ann Arbor'],
+dino:[42.27868,-83.73659,'Museum of Natural History'],matthaei:[42.29961,-83.66613,'Matthaei Botanical Gardens','Matthaei Botanical Gardens, Ann Arbor'],sloth:[42.21411,-83.79738,'Creature Conservancy'],celtic:[42.21248,-83.79718,'County fairgrounds','County fairgrounds, Ann Arbor'],buhr:[42.24489,-83.71182,'Buhr Park','Buhr Park, Ann Arbor'],aacm:[42.29636,-83.73726,'African American Cultural Museum','African American Cultural Museum, Ann Arbor'],nova:[42.28160,-83.75242,'Theatre Nova','Theatre Nova, Ann Arbor'],launch:[42.24561,-83.75730,'Launch','Launch, Ann Arbor'],goldfish:[42.27210,-83.77545,'Goldfish Swim School','Goldfish Swim School, Ann Arbor'],hide:[42.25833,-83.73872,'Hide and Seek Play Cafe','Hide and Seek Play Cafe, Ann Arbor'],fairy:[42.27960,-83.74840,'Main Street, Ann Arbor'],
+blimpy:[42.27952,-83.74990,'Blimpy Burger'],igloo:[42.25745,-83.69944,'Bigalora'],gandy:[42.28778,-83.74355,'Gandy Dancer'],roadhouse:[42.28068,-83.78136,'Zingerman\u2019s Roadhouse'],deli:[42.28430,-83.74565,'Zingerman\u2019s Deli'],frita:[42.28045,-83.74878,'Frita Batidos'],jolly:[42.27937,-83.74850,'Jolly Pumpkin'],pizzahouse:[42.27475,-83.73465,'Pizza House'],metzger:[42.30313,-83.83899,'Metzger\u2019s'],dairy:[42.27398,-83.75018,'Washtenaw Dairy','Washtenaw Dairy, Ann Arbor'],
+ypsi:[42.24096,-83.61499,'Ypsilanti Library','Ypsilanti Library, Michigan Ave'],karts:[42.22937,-83.67994,'BIG: Best in Games','Best in Games, Ypsilanti'],dexlib:[42.33996,-83.88903,'Dexter Library','Dexter Library'],encore:[42.33446,-83.88287,'Encore Theatre','Encore Theatre, Dexter'],justplay:[42.33120,-83.87400,'Just Play','Just Play, Dexter'],sallib:[42.17777,-83.77433,'Saline Library','Saline Library'],s300:[42.18342,-83.76822,'Station 300','Station 300, Saline'],brighton:[42.54086,-83.81300,'Mt. Brighton'],hike:[42.51772,-83.69162,'Island Lake','Island Lake, Brighton'],hell:[42.43446,-83.98586,'Hell, Michigan'],
+trees:[42.36960,-83.46789,'Kellogg Park, Plymouth','Kellogg Park, Plymouth'],heritage:[42.29959,-83.48686,'Heritage Park, Canton','Heritage Park, Canton'],skatin:[42.35144,-83.45162,'Skatin Station','Skatin Station 2, Canton'],campd:[42.57926,-83.62932,'Camp Dearborn','Camp Dearborn, Milford'],novi:[42.46127,-83.46991,'Novi Ice Arena','Novi Ice Arena'],riley:[42.46365,-83.37364,'Riley Park, Farmington','Riley Park, Farmington'],kirksey:[42.39559,-83.36367,'Kirksey Rec Center','Kirksey Rec Center, Livonia'],
+ford:[42.30049,-83.23385,'Henry Ford Museum','Henry Ford Museum, Dearborn'],runway:[42.30442,-83.24849,'PEACE Park West','PEACE Park West, Dearborn'],alameer:[42.34428,-83.16725,'Al Ameer'],shatila:[42.34392,-83.18301,'Shatila Bakery'],
+zoo:[42.47493,-83.15795,'Detroit Zoo','Detroit Zoo, Royal Oak'],lca:[42.34195,-83.05433,'Little Caesars Arena','Little Caesars Arena, Detroit'],heli:[42.40819,-83.00185,'Detroit City Airport'],rink:[42.33234,-83.04720,'Campus Martius','Downtown Detroit'],maze:[42.35793,-83.06225,'Michigan Science Center'],dia:[42.35860,-83.06538,'Detroit Institute of Arts','Detroit Institute of Arts'],dcf:[42.34538,-83.01577,'Detroit City Fieldhouse','Detroit City Fieldhouse'],shrek:[42.33179,-83.04579,'Cosm Detroit','Cosm Detroit, Cadillac Square'],beacon:[42.33370,-83.05450,'Beacon Park','Beacon Park, Detroit'],buddys:[42.41896,-83.06390,'Buddy\u2019s Pizza'],coney:[42.33150,-83.04845,'Lafayette and American Coney'],jojo:[42.33774,-83.05329,'JoJo\u2019s Shake Bar'],
+marvin:[42.54419,-83.36070,'Marvin\u2019s'],tube:[42.60471,-83.21898,'Bowers Farm','Bloomfield Hills'],cran:[42.57899,-83.24112,'Cranbrook Institute of Science','Cranbrook Institute of Science'],slick:[42.55106,-83.16660,'Slick City','Slick City, Troy'],kura:[42.56221,-83.16229,'Kura'],meadow:[42.67227,-83.19371,'Meadow Brook Hall','Meadow Brook Hall, Rochester'],roch:[42.68077,-83.13370,'Main Street, Rochester','Main Street, Rochester'],brick:[42.70131,-83.30648,'LEGOLAND Discovery Center','LEGOLAND Discovery Center, Auburn Hills'],sealife:[42.70245,-83.30560,'SEA LIFE Michigan','SEA LIFE, Auburn Hills'],boom:[42.59891,-82.87800,'Discovery Center of Macomb','Discovery Center, Mount Clemens'],
+frank:[43.31296,-83.73706,'Bronner\u2019s'],chicken:[43.32740,-83.74029,'Zehnder\u2019s'],toledo:[41.61722,-83.58008,'Toledo Zoo','Toledo Zoo']};
+const AT={wings:'lca',hoops:'lca'},PLACE=Object.fromEntries(Object.entries(SPOT).filter(([,v])=>v[3]).map(([k,v])=>[v[3],k]));
+/* photos: Wikimedia Commons, cropped. id: [alt, author, license, file] */
+const PHOTO={
+heli:['Downtown Detroit and the river from the air','formulanone','CC BY-SA 2.0','Downtown Detroit Aerial - June 2016 (51146283173).jpg'],
+hell:['A boulder painted with Welcome to Hell','Notorious4life','CC0','Hell, Michigan (July 2023).jpg'],
+handson:['The museum\u2019s old brick firehouse and tower','Michael Barera','CC BY-SA 4.0','Ann Arbor August 2013 16 (Hands-On Museum).jpg'],
+fairy:['A tiny red fairy door in a shop wall on Main Street','Dwight Burdette','CC BY 3.0','Fairy door at Selo-Shevel Gallery Ann Arbor Michigan.JPG'],
+ford:['The giant Allegheny steam locomotive inside the museum','priceman 141','CC BY 2.0','Chesapeake & Ohio H-8 Class Steam Locomotive No. 1601 at Henry Ford Museum, February 2018.jpg'],
+rink:['The outdoor rink between downtown towers','Michael Barera','CC BY-SA 4.0','Detroit December 2021 63 (Campus Martius Park skating rink).jpg'],
+marvin:['Model planes and arcade machines inside Marvin\u2019s new home','42-BRT','CC BY-SA 4.0','Marvin\u2019s Marvelous Mechanical Museum (2026\u2013), interior, night of opening (5).jpg'],
+frank:['The front of Bronner\u2019s with its nativity scene','AndrewHorne','CC BY-SA 3.0','Bronner\u2019s Christmas Wonderland.JPG'],
+toledo:['A polar bear in Christmas lights at the Toledo Zoo sign','DreamingKoala','CC BY-SA 4.0','Toledo Zoo Lights Before Christmas.jpg'],
+gandy:['The stone train depot at night with snow on the roof','Dwight Burdette','CC BY 3.0','Michigan Central Railroad Depot After Dark, Ann Arbor, Michigan.JPG'],
+roadhouse:['Zingerman\u2019s Roadhouse and its sign','Dwight Burdette','CC BY 3.0','Zingerman\u2019s Roadhouse Ann Arbor.JPG'],
+deli:['The brick corner building of Zingerman\u2019s Deli','Michael Barera','CC BY-SA 4.0','Ann Arbor August 2013 23 (Zingerman\u2019s Deli).jpg'],
+alameer:['The front of Al Ameer in Dearborn','LittleT889','CC BY-SA 4.0','Al Ameer Restaurant.jpg'],
+chicken:['Zehnder\u2019s decorated with garlands and red bows in the snow','Crisco 1492','CC BY-SA 4.0','Zehnder\u2019s Chicken Restaurant, Frankenmuth, Michigan, 2015-01-11 01.jpg']};
+const pic=id=>PHOTO[id]?`<img class="ph" src="img/${id}.webp" width="800" height="450" loading="lazy" decoding="async" alt="${PHOTO[id][0]}">`:'';
+const DIR=q=>'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(q);
 const GROUPS=[['Big swings','Ideas nobody has on their list yet.'],['Close to Ann Arbor','All within about 30 miles.'],['Detroit and around','The big names, 35 to 55 minutes away.'],['Worth the drive','Make a day of it.'],['From the group','Added by us.']];
 const s=(d,w=4,c='a')=>`<path d="${d}" fill="none" stroke="var(--${c})" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`,p=(d,c='a')=>`<path d="${d}" fill="var(--${c})"/>`,o=(x,y,r,c='a')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="var(--${c})"/>`;
 const ICON={
@@ -359,8 +433,11 @@ const planBit=id=>{const l=S.plan?.[id],d=l&&DAYS.find(d=>d.id===l.d);return d?`
 function openHTML(i){if(i.own)return'';const ok=DAYS.filter(d=>i.o[d.id]&&i.o[d.id]!=='?'),q=DAYS.filter(d=>i.o[d.id]==='?'),by={};ok.forEach(d=>(by[i.o[d.id]]??=[]).push(d.dow));
   return'<ul class="open">'+Object.entries(by).map(([h,d])=>`<li><b>${d.join(', ')}</b> ${esc(h)}</li>`).join('')+(q.length?`<li><b>${q.map(d=>d.dow).join(', ')}</b> check hours</li>`:'')+'</ul>'}
 function card(i,cls){const v=S.votes?.[i.id]?.[me.id]||0,b=(n,t)=>`<button data-v="${n}" aria-pressed="${v===n}">${t}</button>`,ic=`<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${ICON[i.id]||ICON.own}</svg>`,tx=`<div><h3>${esc(i.t)}</h3><p class="meta">${esc(i.m)}${i.$?'<br>'+esc(i.$):''}</p></div>`;
-  const body=`<div class="top">${cls==='band'?tx+ic:ic+tx}</div><p class="hook">${esc(i.h)}</p>${i.c?`<p class="hint">${esc(i.c)}</p>`:''}${FEED.alerts?.[i.id]?`<p class="alert">${esc(FEED.alerts[i.id])}</p>`:''}${openHTML(i)}<div class="vote" role="group" aria-label="Your vote">${b(2,'Must do')}${b(1,'I\u2019m in')}${b(-1,'Skip')}</div><div class="who">${whoHTML(i.id)}</div><div class="act"><button data-day>${planBit(i.id)}</button>${i.u?`<a href="${esc(i.u)}" target="_blank" rel="noopener">Details</a>`:''}<a href="${esc(MAP(i.q))}" target="_blank" rel="noopener">Map</a></div>`;
-  return`<article class="${cls}" data-id="${esc(i.id)}">${cls==='band'?`<div class="wrap">${body}</div>`:body}</article>`}
+  const body=`<div class="top">${cls==='band'?tx+ic:ic+tx}</div><p class="hook">${esc(i.h)}</p>${i.c?`<p class="hint">${esc(i.c)}</p>`:''}${FEED.alerts?.[i.id]?`<p class="alert">${esc(FEED.alerts[i.id])}</p>`:''}${openHTML(i)}<div class="vote" role="group" aria-label="Your vote">${b(2,'Must do')}${b(1,'I\u2019m in')}${b(-1,'Skip')}</div><div class="who">${whoHTML(i.id)}</div><div class="act"><button data-day>${planBit(i.id)}</button>${i.u?`<a href="${esc(i.u)}" target="_blank" rel="noopener">Details</a>`:''}${look(i)}</div>`;
+  return`<article class="${cls}" data-id="${esc(i.id)}">${pic(i.id)}${cls==='band'?`<div class="wrap">${body}</div>`:body}</article>`}
+/* reviews and the in-app map. Google's terms don't allow copying reviews into this page, so it links to them. */
+const spotOf=i=>i.x&&PLACE[i.x.p]||AT[i.id]||(SPOT[i.id]?i.id:'');
+const look=(i,rv=1)=>(rv&&i.id!=='fairy'?`<a class="gr" href="${esc(MAP(i.q))}" target="_blank" rel="noopener">${i.own?'Google Maps':'Google reviews'}</a>`:'')+(spotOf(i)?'<button data-map>Map</button>':rv?'':`<a href="${esc(MAP(i.q))}" target="_blank" rel="noopener">Google Maps</a>`);
 let shown='';
 function renderIdeas(){
   const list=all().filter(i=>i.g<5&&(!day||i.o[day])&&!(fresh&&S.votes?.[i.id]?.[me.id]));
@@ -408,9 +485,11 @@ function renderPlan(){const top=all().map(i=>({i,n:score(i.id)})).filter(x=>x.n>
   `<div class="end"><button class="btn line" id="copy">Copy the plan as text</button></div>`}
 function planText(){return DAYS.map(d=>{const L=Object.entries(S.plan||{}).filter(([id,l])=>l&&l.d===d.id&&find(id)).sort((a,b)=>a[1].s-b[1].s);return d.long+'\n'+(L.length?L.map(([id,l])=>`  ${SLOTS[l.s]}: ${find(id).t} (${find(id).m})${l.bk?', '+l.bk+' is booking':''}`).join('\n'):'  Open')}).join('\n\n')}
 
-function paint(){renderHero();if(tab==='ideas')patchIdeas();else if(tab==='on')renderOn();else if(tab==='eat'){patchCards('#eatList');wheel()}else renderPlan()}
-const VIEWS={ideas:'tIdeas',on:'tOn',eat:'tEat',plan:'tPlan'};
-function go(t){tab=t;for(const v in VIEWS){$(v).hidden=v!==t;v===t?$(VIEWS[v]).setAttribute('aria-current','page'):$(VIEWS[v]).removeAttribute('aria-current')}({ideas:renderIdeas,on:renderOn,eat:renderEat,plan:renderPlan})[t]();scrollTo(0,document.querySelector('.hero').offsetHeight-40)}
+function paint(){renderHero();if(tab==='ideas')patchIdeas();else if(tab==='on')renderOn();else if(tab==='eat'){patchCards('#eatList');wheel()}else if(tab==='map'){pinsDraw();patchCards('#pin')}else renderPlan()}
+const VIEWS={ideas:'tIdeas',on:'tOn',eat:'tEat',map:'tMap',plan:'tPlan'};
+const RENDER={ideas:()=>renderIdeas(),on:()=>renderOn(),eat:()=>renderEat(),plan:()=>renderPlan(),map:()=>renderMap()};
+function go(t,keepLayers){if(t==='map'&&tab!=='map'&&!keepLayers){lay=new Set([{ideas:'idea',on:'event',eat:'food',plan:'plan'}[tab]]);mapDay=tab==='ideas'?day:tab==='on'?evDay(onDay)||'':'';spot=''}
+  tab=t;document.body.classList.toggle('mapping',t==='map');for(const v in VIEWS){$(v).hidden=v!==t;v===t?$(VIEWS[v]).setAttribute('aria-current','page'):$(VIEWS[v]).removeAttribute('aria-current')}RENDER[t]();if(t!=='map')scrollTo(0,document.querySelector('.hero').offsetHeight-40)}
 
 /* ---------- what's on: events.json, refreshed through the week ---------- */
 const at=(d,t)=>+new Date(`${d}T${t}:00-05:00`);
@@ -423,14 +502,14 @@ function renderOn(){
   const now=Date.now(),L=EV().filter(i=>i.x.d.includes(onDay)&&(!chip||(chip==='near'?i.x.m<=25:(i.x.k||'').includes(chip)))).map(i=>({i,a:at(onDay,i.x.s),b:at(onDay,i.x.e||i.x.s)})).sort((p,q)=>p.a-q.a||p.i.x.m-q.i.x.m);
   const live=L.filter(e=>e.a<=now&&e.b>now),next=L.filter(e=>e.a>now),over=L.filter(e=>e.b<=now),part=[['Morning',0,12],['Afternoon',12,17],['Evening',17,25]];
   const row=(e,off)=>{const i=e.i,v=S.votes?.[i.id]?.[me.id]>0,w=e.a>now?wait(e.a-now):'',d=evDay(onDay),lk=S.plan?.[i.id];
-    return`<div class="ev${off?' off':''}" data-id="${esc(i.id)}"><div class="tm"><b>${esc(i.x.lab||clock(i.x.s))}</b>${e.a<=now&&!off?'<small class="now">On now</small>':onDay===T&&w?`<small>in ${w}</small>`:i.x.lab||i.x.e==='23:59'?'':`<small>to ${clock(i.x.e)}</small>`}</div><div><h3>${esc(i.t)}</h3><p class="meta">${esc(i.m)}<br>${esc(i.$)}</p>${i.h?`<p class="hook">${esc(i.h)}</p>`:''}<div class="who">${whoHTML(i.id)}</div>${off?'':`<div class="act"><button data-in aria-pressed="${v}">${v?'You\u2019re in':'I\u2019m in'}</button>${d?`<button data-day="${d}">${lk?planBit(i.id):'Add to plan'}</button>`:''}${i.u?`<a href="${esc(i.u)}" target="_blank" rel="noopener">Details</a>`:''}<a href="${esc(MAP(i.q))}" target="_blank" rel="noopener">Map</a></div>`}</div></div>`};
+    return`<div class="ev${off?' off':''}" data-id="${esc(i.id)}"><div class="tm"><b>${esc(i.x.lab||clock(i.x.s))}</b>${e.a<=now&&!off?'<small class="now">On now</small>':onDay===T&&w?`<small>in ${w}</small>`:i.x.lab||i.x.e==='23:59'?'':`<small>to ${clock(i.x.e)}</small>`}</div><div><h3>${esc(i.t)}</h3><p class="meta">${esc(i.m)}<br>${esc(i.$)}</p>${i.h?`<p class="hook">${esc(i.h)}</p>`:''}<div class="who">${whoHTML(i.id)}</div>${off?'':`<div class="act"><button data-in aria-pressed="${v}">${v?'You\u2019re in':'I\u2019m in'}</button>${d?`<button data-day="${d}">${lk?planBit(i.id):'Add to plan'}</button>`:''}${i.u?`<a href="${esc(i.u)}" target="_blank" rel="noopener">Details</a>`:''}${look(i,0)}</div>`}</div></div>`};
   const box=(t,l,off)=>l.length?`<section><h2>${t}</h2><div class="evs">${l.map(e=>row(e,off)).join('')}</div></section>`:'';
   const hr=e=>+e.i.x.s.slice(0,2);
   $('onList').innerHTML=!FEED.events?.length?!tried?'<p class="empty">Loading this week\u2019s list\u2026</p>':'<p class="empty">Couldn\u2019t load this week\u2019s list. Check your signal and it\u2019ll try again.</p>':(box('Happening now',live)+part.map(([t,a,b])=>box(t,next.filter(e=>hr(e)>=a&&hr(e)<b))).join('')+box('Already over',over,1))||'<p class="empty">Nothing in this group for the day. Try Everything.</p>';
   if(FEED.checked){const c=new Date(FEED.checked),f=o=>new Intl.DateTimeFormat('en-US',{timeZone:'America/Detroit',...o}).format(c);$('checked').textContent=`Listings last checked ${f({weekday:'long'})} at ${f({hour:'numeric',minute:'2-digit'})}.`}}
 let etag='',tried=false;
 async function feed(){try{const r=await fetch('events.json?t='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json(),k=J(j);if(k===etag||!Array.isArray(j.events))return;const old=new Set((FEED.events||[]).map(x=>x.id)),had=old.size,n=j.events.filter(x=>!old.has(x.id)).length;etag=k;FEED=j;ls.set('feed',j);if(had&&n)toast(`${n} new thing${n===1?'':'s'} on the list`);tried=true;if(tab==='ideas')renderIdeas();paint()}catch{tried=true;if(tab==='on')renderOn()}}
-setInterval(feed,3e5);setInterval(()=>{if(tab==='on'&&!document.hidden)renderOn()},6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)feed()});
+setInterval(feed,3e5);setInterval(()=>{if(document.hidden)return;if(tab==='on')renderOn();if(tab==='map')pinsDraw()},6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)feed()});
 
 /* ---------- eat: vote, then spin one wheel together ---------- */
 const MEALS=[['','Any meal'],['b','Breakfast'],['l','Lunch'],['d','Dinner'],['t','Treat']],SIDES=[['','Anywhere'],['0','Ann Arbor'],['1','Detroit side']];
@@ -450,12 +529,55 @@ function wheel(){
     return`<path d="${d}" fill="${c[0]}"/><g transform="rotate(${m} 160 160)"><svg x="${160-big/2}" y="${18}" width="${big}" height="${big}" viewBox="0 0 64 64" style="--a:${c[1]};--b:${c[2]};--c:${c[3]}">${ICON[id]||ICON.own}</svg></g>`}).join('');
   const g=$('plate');g.innerHTML=svg;g.style.transition='none';
   $('spin').disabled=L.length<2;
-  const show=()=>{const f=sp&&find(sp.i);$('won').innerHTML=f?`<div data-id="${esc(f.id)}"><small>${esc(sp.by)}\u2019s spin landed on</small><h3>${esc(f.t)}</h3><p class="meta">${esc(f.m)}</p><div class="act"><button data-day>${planBit(f.id)}</button><a href="${esc(MAP(f.q))}" target="_blank" rel="noopener">Map</a></div></div>`:'<p class="hint">Nobody\u2019s spun yet. Vote first if you want to tip it your way.</p>'};
+  const show=()=>{const f=sp&&find(sp.i);$('won').innerHTML=f?`<div data-id="${esc(f.id)}"><small>${esc(sp.by)}\u2019s spin landed on</small><h3>${esc(f.t)}</h3><p class="meta">${esc(f.m)}</p><div class="act"><button data-day>${planBit(f.id)}</button>${look(f)}</div></div>`:'<p class="hint">Nobody\u2019s spun yet. Vote first if you want to tip it your way.</p>'};
   if(sp&&pos[sp.i]){const[x,y]=pos[sp.i],end=-(x+(y-x)*sp.a);
     if(fresh&&!calm){wheelT=sp.t;turning=true;$('won').innerHTML='<p class="hint">Round and round\u2026</p>';g.style.transform='rotate(0deg)';g.getBoundingClientRect();g.style.transition='transform 4.2s cubic-bezier(.12,.75,.12,1)';g.style.transform=`rotate(${end+2160}deg)`;setTimeout(()=>{turning=false;show()},4300);return}
     g.style.transform=`rotate(${end}deg)`}else g.style.transform='none';
   wheelT=Math.max(wheelT,sp?.t||1);show()}
 function spin(){named(()=>{const L=slices();if(L.length<2||turning)return;const sum=L.reduce((a,x)=>a+x[1],0),u=crypto.getRandomValues(new Uint32Array(2));let k=u[0]/2**32*sum,i=0;while(k>=L[i][1])k-=L[i++][1];wheelT=wheelT||1;put('spin',{i:L[i][0],l:L.map(x=>x.join(':')).join(','),by:me.n,t:Date.now(),a:.2+u[1]/2**32*.6})})}
+
+/* ---------- map: Leaflet, OpenStreetMap tiles, pins from the lists above ---------- */
+const LAYERS=[['idea','Ideas','#c81e33'],['event','What\u2019s on','#1f5fcb'],['food','Eat','#ffc93c'],['plan','Plan','#14203a']],HOME=[[42.12,-84.03],[42.74,-82.86]];
+let map=null,LF=null,pins=null,youDot=null,lay=new Set(['idea']),mapDay='',spot='',drawn='',tilesBad=false,wantSpot=null;
+const lib=()=>LF?Promise.resolve():new Promise((ok,no)=>{const c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='vendor/leaflet.css';j.src='vendor/leaflet.js';j.onload=()=>{LF=window.L;ok()};j.onerror=()=>{j.remove();no()};document.head.append(c,j)});
+function mapItems(){const now=Date.now(),out=[],got=new Set(),fits=i=>!mapDay||i.o[mapDay],add=(i,k)=>{const s=spotOf(i);if(!s||got.has(i.id))return;got.add(i.id);
+    const live=!!i.x&&i.x.d.some(d=>at(d,i.x.s)<=now&&at(d,i.x.e||i.x.s)>now);out.push({i,k,s,live})};
+  if(lay.has('plan'))Object.entries(S.plan||{}).forEach(([id,l])=>{const i=l&&find(id);if(i&&(!mapDay||l.d===mapDay))add(i,'plan')});
+  if(lay.has('idea'))IDEAS.filter(fits).forEach(i=>add(i,'idea'));
+  if(lay.has('event'))EV().filter(i=>i.x.d.some(d=>(!mapDay||evDay(d)===mapDay)&&at(d,i.x.e||i.x.s)>now)).forEach(i=>add(i,'event'));
+  if(lay.has('food'))FOOD.filter(fits).forEach(i=>add(i,'food'));
+  return out}
+const inCrew=X=>{const ids=new Set();X.forEach(x=>votesOf(x.i.id).forEach(([u,v])=>v>0&&ids.add(u)));return people().filter(q=>ids.has(q.id))};
+function pinsDraw(){if(!map)return;const by={},z=map.getZoom(),px=k=>map.project(SPOT[k].slice(0,2),z);mapItems().forEach(x=>(by[x.s]??=[]).push(x));
+  if(spot&&!by[spot])closeSpot();
+  const C=[];Object.keys(by).sort((a,b)=>(b===spot)-(a===spot)||inCrew(by[b]).length-inCrew(by[a]).length).forEach(k=>{const p=px(k),c=C.find(c=>c.k[0]!==spot&&Math.hypot(c.p.x-p.x,c.p.y-p.y)<46);c?c.k.push(k):C.push({p,k:[k]})});
+  const N=C.map(({k})=>{const X=by[k[0]];if(k.length>1)return{k,cls:'pn ball'+(k.some(q=>by[q].some(x=>x.live))?' now':''),ll:[k.reduce((a,q)=>a+SPOT[q][0],0)/k.length,k.reduce((a,q)=>a+SPOT[q][1],0)/k.length],t:k.length+' places here: '+k.map(q=>SPOT[q][2]).join(', '),h:`<span class="disc">${k.length}</span>`};
+    const who=inCrew(X),live=X.some(x=>x.live),f=X.find(x=>ICON[x.i.id])||X[0];
+    return{k,cls:`pn k-${X[0].k}${live?' now':''}${k[0]===spot?' sel':''}`,ll:SPOT[k[0]].slice(0,2),t:SPOT[k[0]][2]+(X.length>1?`, ${X.length} things`:'')+(live?', on now':'')+(who.length?', in: '+who.map(w=>w.n).join(', '):''),
+      h:`<span class="disc"><svg viewBox="0 0 64 64" aria-hidden="true">${ICON[f.i.id]||ICON.own}</svg></span>${X.length>1?`<span class="many">${X.length}</span>`:''}${who.length?`<span class="crewdots">${who.slice(0,5).map(w=>`<b style="background:${YARN[w.c%8]}"></b>`).join('')}</span>`:''}`}});
+  const sig=J([z,N]);note(by);if(sig===drawn)return;drawn=sig;pins.clearLayers();
+  N.forEach(n=>LF.marker(n.ll,{icon:LF.divIcon({className:n.cls,html:n.h,iconSize:[44,44],iconAnchor:[22,22]}),title:n.t,alt:n.t,zIndexOffset:n.k[0]===spot?900:n.k.length>1?0:200}).on('click',()=>{
+    if(n.k.length===1)return openSpot(n.k[0]);const b=LF.latLngBounds(n.k.map(q=>SPOT[q].slice(0,2))),q=Math.min(17,map.getBoundsZoom(b,false,LF.point(90,90)));q>map.getZoom()?map.setView(b.getCenter(),q):openSpot(n.k[0])}).addTo(pins))}
+function note(by){const n=Object.keys(by).length,own=lay.has('idea')&&Object.keys(S.ideas||{}).length,t=tilesBad?'The background map isn\u2019t loading, but the pins still work.':!lay.size?'Turn on a group above to see its pins.':!n&&lay.has('plan')&&lay.size===1?'Nothing\u2019s locked in for this yet. Turn on Ideas to see what\u2019s out there.':!n?'Nothing on the map for this day.':own?'Ideas you add yourselves don\u2019t get a pin.':'';$('mapNote').textContent=t;$('mapNote').hidden=!t}
+function openSpot(k){spot=k;const X=mapItems().filter(x=>x.s===k);if(!X.length)return closeSpot();const i=(X.find(x=>x.k!=='event')||X[0]).i,q=i.q;
+  $('pin').innerHTML=`<div class="head"><h2>${esc(SPOT[k][2])}</h2><button class="x" data-shut aria-label="Close">\u00d7</button><div class="act"><a href="${esc(DIR(q))}" target="_blank" rel="noopener">Directions</a>${k==='fairy'?'':`<a href="${esc(MAP(q))}" target="_blank" rel="noopener">Google reviews</a>`}</div></div><div class="body">${X.map(x=>card(x.i,'row')).join('')}</div>`;
+  $('pin').hidden=false;$('pin').scrollTop=0;pinsDraw();
+  const z=map.getZoom(),wide=innerWidth>=800,p=map.project(SPOT[k].slice(0,2),z).add(wide?[-200,0]:[0,$('pin').offsetHeight/2]);map.panTo(map.unproject(p,z),{animate:!calm})}
+function closeSpot(){if(!spot&&$('pin').hidden)return;spot='';$('pin').hidden=true;$('pin').innerHTML='';pinsDraw()}
+function mapBar(){const T=today();$('mapWeek').innerHTML=`<button class="day" data-md="" aria-pressed="${!mapDay}">All<small>days</small></button>`+DAYS.map(d=>`<button class="day${d.iso<T?' past':''}" data-md="${d.id}" aria-pressed="${mapDay===d.id}" aria-label="${d.long}">${d.iso===T?'Today':d.dow}<small>${d.n}</small></button>`).join('');
+  $('layers').innerHTML=LAYERS.map(([k,t,c])=>`<button class="chip" data-lay="${k}" aria-pressed="${lay.has(k)}"><i style="background:${c}"></i>${t}</button>`).join('')}
+async function renderMap(){mapBar();
+  try{await lib()}catch{$('mapNote').textContent='The map couldn\u2019t load. Check your signal, then tap Map again.';$('mapNote').hidden=false;return}
+  if(tab!=='map')return;
+  if(!map){map=LF.map('mapBox',{zoomControl:false,minZoom:7,maxZoom:18,zoomSnap:.5,zoomAnimation:!calm,fadeAnimation:!calm});map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');LF.control.zoom({position:'topright'}).addTo(map);
+    let good=0;LF.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'\u00a9 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'}).on('tileload',()=>{good++;if(tilesBad){tilesBad=false;pinsDraw()}}).on('tileerror',()=>{if(!good&&!tilesBad){tilesBad=true;pinsDraw()}}).addTo(map);
+    pins=LF.layerGroup().addTo(map);map.fitBounds(HOME);map.on('zoomend',pinsDraw).on('click',closeSpot);
+    map.on('locationfound',e=>{youDot?.remove();youDot=LF.marker(e.latlng,{icon:LF.divIcon({className:'you',iconSize:[20,20]}),title:'You are here',alt:'You are here',interactive:false,zIndexOffset:950}).addTo(map);map.setView(e.latlng,12)}).on('locationerror',()=>toast('Couldn\u2019t get your location. Check your browser\u2019s permission.'))}
+  map.invalidateSize();if(!spot)closeSpot();
+  if(wantSpot){const k=wantSpot;wantSpot=null;map.setView(SPOT[k].slice(0,2),14,{animate:false});openSpot(k)}else pinsDraw()}
+function showOnMap(id){const i=tab==='on'?EV().find(e=>e.id===id):find(id),k=i&&spotOf(i);if(!k)return;if(dlg.open)shut();lay=new Set([i.g===6?'food':i.g===5?'event':'idea']);mapDay='';wantSpot=k;go('map',1)}
+function credits(){const by=l=>l==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':'https://creativecommons.org/licenses/'+l.slice(3).toLowerCase().replace(' ','/')+'/';
+  sheet(`<h2 id="dlgT">Photo credits</h2><p>From Wikimedia Commons. All are cropped.</p>${Object.entries(PHOTO).map(([id,[,who,l,f]])=>`<p style="font-size:15px"><b style="color:var(--ink)">${esc(find(id)?.t)}</b><br><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/\u2019/g,"'").replace(/ /g,'_'))}" target="_blank" rel="noopener">Photo by ${esc(who)}</a>, <a href="${by(l)}" target="_blank" rel="noopener">${l}</a></p>`).join('')}<div class="end"><button class="btn" data-shut>Done</button></div>`)}
 
 /* ---------- sheets ---------- */
 const dlg=$('dlg'),sheet=h=>{$('sheet').innerHTML=h;if(!dlg.open)dlg.showModal();dlg.scrollTop=0},shut=()=>dlg.close();
@@ -463,7 +585,7 @@ dlg.addEventListener('click',e=>{if(e.target===dlg)shut()});
 function join(then){
   const others=people().filter(x=>x.id!==me.id),taken=new Set(others.map(x=>x.c));let c=me.c??([0,1,2,3,4,5,6,7].find(k=>!taken.has(k))??0);
   sheet(`<h2 id="dlgT">Who\u2019s voting?</h2><p>Your friends see your name next to your votes.</p><form id="jf"><label for="jn">First name</label><input type="text" id="jn" maxlength="20" autocomplete="given-name" value="${esc(me.n)}"><label>Pick your yarn</label><div class="pickrow">${YARN.map((y,k)=>`<button type="button" class="sw" data-c="${k}" aria-pressed="${k===c}" aria-label="${YN[k]}" style="background:${y}"></button>`).join('')}</div>${others.length?`<label>Already here on another phone?</label><div class="pickrow">${others.map(x=>`<button type="button" class="opt" data-as="${esc(x.id)}">I\u2019m ${esc(x.n)}</button>`).join('')}</div>`:''}<div class="end"><button class="btn">Start voting</button></div></form>`);
-  $('jf').onclick=e=>{const b=e.target.closest('[data-c],[data-as]');if(!b)return;if(b.dataset.as){const x=others.find(x=>x.id===b.dataset.as);me={id:x.id,n:x.n,c:x.c};ls.set('me',me);shut();({ideas:renderIdeas,on:renderOn,eat:renderEat,plan:renderPlan})[tab]();paint();then?.();return}c=+b.dataset.c;$('jf').querySelectorAll('[data-c]').forEach(q=>q.setAttribute('aria-pressed',+q.dataset.c===c))};
+  $('jf').onclick=e=>{const b=e.target.closest('[data-c],[data-as]');if(!b)return;if(b.dataset.as){const x=others.find(x=>x.id===b.dataset.as);me={id:x.id,n:x.n,c:x.c};ls.set('me',me);shut();RENDER[tab]();paint();then?.();return}c=+b.dataset.c;$('jf').querySelectorAll('[data-c]').forEach(q=>q.setAttribute('aria-pressed',+q.dataset.c===c))};
   $('jf').onsubmit=e=>{e.preventDefault();const n=$('jn').value.trim().slice(0,20);if(!n){$('jn').focus();return}me={...me,n,c};ls.set('me',me);put('people/'+me.id,{n,c});shut();then?.()}}
 const named=fn=>{if(me.n&&S.people?.[me.id])fn();else if(me.n){put('people/'+me.id,{n:me.n,c:me.c??0});fn()}else join(fn)};
 function vote(id,v){named(()=>{const old=S.votes?.[id]?.[me.id]||0,nv=old===v?null:v,was=everyone(id);put(`votes/${id}/${me.id}`,nv);if(!was&&everyone(id))cheer(id)})}
@@ -483,7 +605,8 @@ let tt;function toast(t){$('toast').textContent=t;$('toast').classList.add('on')
 
 /* ---------- events ---------- */
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const box=b.closest('[data-id]'),id=box?.dataset.id;
-  if(b.dataset.v&&id)vote(id,+b.dataset.v);else if('in'in b.dataset){const c=S.votes?.[id]?.[me.id];vote(id,c>0?c:1)}else if(b.dataset.on){onDay=b.dataset.on;renderOn()}else if('chip'in b.dataset){chip=b.dataset.chip;renderOn()}else if('meal'in b.dataset){meal=b.dataset.meal;renderEat()}else if('side'in b.dataset){side=b.dataset.side;renderEat()}else if(b.id==='spin')spin();else if('book'in b.dataset)named(()=>{const l={...S.plan[id]};if(l.bk)delete l.bk;else l.bk=me.n;put('plan/'+id,l)});
+  if('map'in b.dataset&&id)showOnMap(id);else if('shut'in b.dataset){dlg.open?shut():closeSpot()}else if('credits'in b.dataset)credits();else if('md'in b.dataset){mapDay=b.dataset.md;mapBar();if(spot)closeSpot();pinsDraw()}else if(b.dataset.lay){const k=b.dataset.lay;lay.has(k)?lay.delete(k):lay.add(k);mapBar();if(spot)closeSpot();pinsDraw()}else if(b.id==='near'){closeSpot();map?.locate({timeout:12000})}
+  else if(b.dataset.v&&id)vote(id,+b.dataset.v);else if('in'in b.dataset){const c=S.votes?.[id]?.[me.id];vote(id,c>0?c:1)}else if(b.dataset.on){onDay=b.dataset.on;renderOn()}else if('chip'in b.dataset){chip=b.dataset.chip;renderOn()}else if('meal'in b.dataset){meal=b.dataset.meal;renderEat()}else if('side'in b.dataset){side=b.dataset.side;renderEat()}else if(b.id==='spin')spin();else if('book'in b.dataset)named(()=>{const l={...S.plan[id]};if(l.bk)delete l.bk;else l.bk=me.n;put('plan/'+id,l)});
   else if('off'in b.dataset)put('plan/'+id,null);else if(b.dataset.lock){const[d,k]=b.dataset.lock.split(',');named(()=>put('plan/'+id,{d,s:+k,by:me.n}))}
   else if('day'in b.dataset&&id)daySheet(id,b.dataset.day||'');else if(b.id==='copy')navigator.clipboard?.writeText(planText()).then(()=>toast('Plan copied'),()=>sheet(`<h2 id="dlgT">The plan</h2><p style="white-space:pre-wrap">${esc(planText())}</p>`))});
 $('week').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;day=b.dataset.d;renderWeek();renderIdeas();const y=document.querySelector('.hero').offsetHeight;if(scrollY>y)scrollTo(0,y+1)};
