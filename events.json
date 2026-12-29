@@ -1,7 +1,10 @@
 {
-"checked": "2026-12-28T16:35:00-05:00",
+"checked": "2026-12-29T11:59:43-05:00",
 "alerts": {
-"brighton": "Dec 28: 3 of 12 lifts open, and tickets are limited."
+"brighton": "Dec 29: 3 of 12 lifts and 7 of 26 runs open.",
+"hike": "Dec 29: Friday looks cloudy and near 39. A little rain or snow is possible.",
+"boom": "Dec 29: The party is now listed as free.",
+"riley": "Dec 29: One list says $20 each and $60 a family. Check the price first."
 },
 "events": [
 {
@@ -17,7 +20,7 @@
 "e": "21:00",
 "p": "Detroit Zoo, Royal Oak",
 "m": 50,
-"c": "$17 to $25 online, $8 parking",
+"c": "$17 to $25 online, $27 at the gate, $8 parking",
 "k": "hlt",
 "u": "https://detroitzoo.org/",
 "n": "Dark on New Year’s Day.",
@@ -247,7 +250,7 @@
 "e": "15:00",
 "p": "Cranbrook Institute of Science",
 "m": 55,
-"c": "With admission",
+"c": "$19 adults, $15 ages 2 to 12, under 2 free",
 "k": "n",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
 "n": "Experiments and building projects next to the dinosaurs."
@@ -701,7 +704,7 @@
 "c": "$18",
 "k": "hnt",
 "u": "https://annarborwithkids.com/events/new-year-at-just-play",
-"n": "Balloons fall at 11 and 2.",
+"n": "Balloons fall at 11 for ages 5 and under, and at 2 for bigger kids.",
 "i": "justplay"
 },
 {
@@ -800,7 +803,7 @@
 "e": "13:00",
 "p": "LEGOLAND Discovery Center, Auburn Hills",
 "m": 55,
-"c": "With admission",
+"c": "From $24.99",
 "k": "hnt",
 "u": "https://www.legolanddiscoverycenter.com/michigan/",
 "n": "Be inside by 11:45.",
@@ -891,8 +894,8 @@
 "e": "21:15",
 "p": "Discovery Center, Mount Clemens",
 "m": 75,
-"c": "Check the price",
-"k": "h",
+"c": "Free",
+"k": "hf",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "Party from 4, fireworks over Main Street at 9.",
 "i": "boom"
@@ -926,7 +929,8 @@
 "c": "$10 each, $30 a family",
 "k": "h",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
-"i": "riley"
+"i": "riley",
+"n": "Kids’ ball drop at 9. One list says $20 each and $60 a family, so check the price."
 },
 {
 "id": "erun",
@@ -1221,7 +1225,7 @@
 "e": "21:00",
 "p": "Detroit Zoo, Royal Oak",
 "m": 50,
-"c": "$17 to $25 online, $8 parking",
+"c": "$17 to $25 online, $27 at the gate, $8 parking",
 "k": "hl",
 "u": "https://detroitzoo.org/",
 "i": "zoo"
@@ -1717,14 +1721,357 @@
 "d": [
 "2027-01-02"
 ],
-"s": "13:00",
-"e": "15:30",
+"s": "15:30",
+"e": "18:00",
 "p": "Little Caesars Arena, Detroit",
 "m": 50,
 "c": "Tickets vary",
 "k": "n",
 "u": "https://www.nhl.com/redwings/schedule",
-"n": "An afternoon game, so an easier one for kids."
+"n": "Now listed at 3:30 PM. Some ticket pages still say 1, so check yours."
+},
+{
+"id": "estem29",
+"t": "Winter Break STEM",
+"d": [
+"2026-12-29"
+],
+"s": "14:00",
+"e": "15:00",
+"p": "Ypsilanti Library, Superior",
+"m": 18,
+"c": "Free",
+"k": "fn",
+"u": "https://annarborwithkids.com/events/winter-break-stem-2/",
+"n": "Check the age range."
+},
+{
+"id": "estem30",
+"t": "Winter Break STEM",
+"d": [
+"2026-12-30"
+],
+"s": "12:00",
+"e": "13:00",
+"p": "Ypsilanti Library, Whittaker Road",
+"m": 18,
+"c": "Free",
+"k": "fn",
+"u": "https://annarborwithkids.com/events/winter-break-stem-5/",
+"n": "Check the age range."
+},
+{
+"id": "edragon",
+"t": "Clothespin dragonflies",
+"d": [
+"2026-12-30"
+],
+"s": "14:00",
+"e": "15:00",
+"p": "Westgate Library, Ann Arbor",
+"m": 8,
+"c": "Free",
+"k": "fn",
+"u": "https://annarborwithkids.com/events/clothespin-dragonflies/",
+"n": "Check the grade range."
+},
+{
+"id": "eypsiart",
+"t": "Winter Break Art",
+"d": [
+"2026-12-30"
+],
+"s": "14:00",
+"e": "15:00",
+"p": "Ypsilanti Library, Superior",
+"m": 18,
+"c": "Free",
+"k": "fn",
+"u": "https://annarborwithkids.com/events/winter-break-art-2/",
+"n": "Check the age range."
+},
+{
+"id": "eopenswim",
+"t": "Holiday open swim",
+"d": [
+"2026-12-31",
+"2027-01-01"
+],
+"s": "12:00",
+"e": "14:00",
+"p": "Whitmore Lake High School",
+"m": 20,
+"c": "Check the price",
+"k": "hn",
+"u": "https://annarborwithkids.com/events/holiday-open-swim-2026-12-31/",
+"n": "Same hours on New Year’s Day."
+},
+{
+"id": "eplayhouse",
+"t": "Morning New Year’s party",
+"d": [
+"2026-12-31"
+],
+"s": "10:00",
+"e": "12:00",
+"p": "Playhouse Paradise, Chesterfield",
+"m": 80,
+"c": "$16.50 a child",
+"k": "hnt",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/"
+},
+{
+"id": "eusa",
+"t": "Morning roller skating party",
+"d": [
+"2026-12-31"
+],
+"s": "10:00",
+"e": "13:00",
+"p": "United Skates of America, Lincoln Park",
+"m": 40,
+"c": "$15.99",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "There are $20 sessions at 2 and 6:30 PM too."
+},
+{
+"id": "eurban",
+"t": "Trampoline park balloon drop",
+"d": [
+"2026-12-31"
+],
+"s": "10:00",
+"e": "12:00",
+"p": "Urban Air, Commerce Township",
+"m": 45,
+"c": "With an Unlimited Play ticket",
+"k": "hn",
+"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
+"n": "Balloons fall at noon."
+},
+{
+"id": "erochplay",
+"t": "Noon countdown at Rochester Play",
+"d": [
+"2026-12-31"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Rochester Play, Rochester",
+"m": 60,
+"c": "Admission plus $5 a child",
+"k": "hnt",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "Be there by 11:45. It often sells out, so reserve first."
+},
+{
+"id": "efascin",
+"t": "Noon Year’s Eve for little kids",
+"d": [
+"2026-12-31"
+],
+"s": "10:30",
+"e": "12:30",
+"p": "Fascination Factory, Birmingham",
+"m": 50,
+"c": "Check the price",
+"k": "hnt",
+"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
+"n": "For ages 7 and under."
+},
+{
+"id": "etrenton",
+"t": "Noon Year’s Eve in Trenton",
+"d": [
+"2026-12-31"
+],
+"s": "10:30",
+"e": "12:30",
+"p": "Trenton Cultural Center",
+"m": 45,
+"c": "$5 residents, $7 everyone else",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "The drop is at noon. No end time is posted."
+},
+{
+"id": "edblivonia",
+"t": "Arcade Noon Year’s Eve",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "14:00",
+"p": "Dave & Buster’s, Livonia",
+"m": 30,
+"c": "From $29.99, buy ahead",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "There’s another family party from 4 to 7."
+},
+{
+"id": "eclarklib",
+"t": "Library balloon drop at noon",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "12:00",
+"p": "Clarkston Independence Library",
+"m": 60,
+"c": "Check the price",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "You have to register, and space is limited."
+},
+{
+"id": "ezapcanton",
+"t": "Balloon drop at 4 PM",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "17:00",
+"p": "Zap Zone, Canton",
+"m": 25,
+"c": "$23 to $36",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "The party runs late, but the 4 PM drop is the early one."
+},
+{
+"id": "enewrink",
+"t": "Roller skating New Year’s bash",
+"d": [
+"2026-12-31"
+],
+"s": "13:00",
+"e": "17:00",
+"p": "The New Rink, Shelby Township",
+"m": 65,
+"c": "$15, skates extra",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "Another one runs 6 to 10 PM for $20."
+},
+{
+"id": "etroycc",
+"t": "New Year’s Eve Day Out",
+"d": [
+"2026-12-31"
+],
+"s": "15:00",
+"e": "18:00",
+"p": "Troy Community Center",
+"m": 55,
+"c": "$5 residents, $7.50 everyone else",
+"k": "hn",
+"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
+"n": "Pay at the door. No need to register."
+},
+{
+"id": "eriverside",
+"t": "Early evening roller skating",
+"d": [
+"2026-12-31"
+],
+"s": "17:30",
+"e": "19:30",
+"p": "Riverside Arena, Livonia",
+"m": 35,
+"c": "$12 with skates",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/"
+},
+{
+"id": "ewyan",
+"t": "Ball drop at 8 PM",
+"d": [
+"2026-12-31"
+],
+"s": "18:00",
+"e": "20:00",
+"p": "District 142, Wyandotte",
+"m": 45,
+"c": "$16.04",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/"
+},
+{
+"id": "ecakepop",
+"t": "Cake pop animals",
+"d": [
+"2027-01-02"
+],
+"s": "13:00",
+"e": "14:00",
+"p": "Downtown Library, Ann Arbor",
+"m": 8,
+"c": "Free",
+"k": "fn",
+"u": "https://annarborwithkids.com/events/cake-pop-animals/",
+"n": "Check the grade range."
+},
+{
+"id": "estickpaint",
+"t": "Sticker painting",
+"d": [
+"2027-01-02"
+],
+"s": "15:00",
+"e": "16:00",
+"p": "Malletts Creek Library, Ann Arbor",
+"m": 10,
+"c": "Free",
+"k": "fn",
+"u": "https://annarborwithkids.com/events/sticker-painting/",
+"n": "Check the grade range."
+},
+{
+"id": "ediabag",
+"t": "Paper bag sculptures",
+"d": [
+"2027-01-02"
+],
+"s": "12:00",
+"e": "16:00",
+"p": "Detroit Institute of Arts",
+"m": 45,
+"c": "Check the price",
+"k": "n",
+"u": "https://www.yahoo.com/lifestyle/food-drink/articles/things-years-day-weekend-metro-120147824.html",
+"n": "Drop in any time from noon to 4."
+},
+{
+"id": "einn2",
+"t": "Irving Berlin’s Holiday Inn",
+"d": [
+"2027-01-02"
+],
+"s": "14:00",
+"e": "16:30",
+"p": "Encore Theatre, Dexter",
+"m": 18,
+"c": "$25 to $63",
+"k": "hsng",
+"u": "https://annarborwithkids.com/events/disneys-frozen-2027-01-02/",
+"n": "There’s a 7 PM show too. Better for older kids."
+},
+{
+"id": "epanto2",
+"t": "Grumpelstiltskin, a holiday panto",
+"d": [
+"2027-01-02"
+],
+"s": "15:00",
+"e": "17:00",
+"p": "Theatre Nova, Ann Arbor",
+"m": 10,
+"c": "$35 adults, $15 kids",
+"k": "hsn",
+"u": "https://annarborwithkids.com/events/grumpelstiltskin-a-holiday-panto-2027-01-02/",
+"n": "The afternoon show is the easy one for kids. Again at 7 PM."
 }
 ]
 }
