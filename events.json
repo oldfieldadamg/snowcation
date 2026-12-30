@@ -1,8 +1,8 @@
 {
-"checked": "2026-12-29T16:00:45-05:00",
+"checked": "2026-12-30T06:55:43-05:00",
 "alerts": {
 "brighton": "Dec 29: 3 of 12 lifts and 7 of 26 runs open.",
-"hike": "Dec 29: Friday looks cloudy and near 41. No rain or snow in the forecast right now.",
+"hike": "Dec 30: Friday looks cloudy and in the low 40s, with a 30% chance of a few rain or snow showers.",
 "boom": "Dec 29: The party is now listed as free.",
 "riley": "Dec 29: One list says $20 each and $60 a family. Check the price first."
 },
@@ -116,7 +116,7 @@
 "c": "$23 adults, $13 ages 3 to 12, online only",
 "k": "hl",
 "u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
-"n": "Walk the grounds of a mansion. Check entry times.",
+"n": "Walk the grounds of a mansion. One list says entry starts at 5:30, so check your time slot.",
 "lab": "Evening"
 },
 {
@@ -228,7 +228,8 @@
 "2026-12-29",
 "2026-12-30",
 "2026-12-31",
-"2027-01-01"
+"2027-01-01",
+"2027-01-02"
 ],
 "s": "10:00",
 "e": "18:00",
@@ -553,7 +554,8 @@
 "m": 18,
 "c": "Free",
 "k": "fn",
-"u": "https://annarborwithkids.com/events/games-and-snacks"
+"u": "https://annarborwithkids.com/events/games-and-snacks",
+"n": "Sign up ahead."
 },
 {
 "id": "einn",
@@ -613,7 +615,7 @@
 "c": "$37 adults, $27.75 ages 5 to 11, under 5 free",
 "k": "hnt",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
-"n": "Kids stomp bubble wrap at noon.",
+"n": "Kids stomp bubble wrap at noon and again at 2.",
 "i": "ford"
 },
 {
@@ -776,7 +778,7 @@
 "c": "From $29.99",
 "k": "hn",
 "u": "https://annarborwithkids.com/events/early-new-years-eve-celebration",
-"n": "Go-karts, laser tag and bumper cars.",
+"n": "Go-karts, laser tag and bumper cars. Balloons fall at 4.",
 "i": "karts"
 },
 {
@@ -945,7 +947,7 @@
 "c": "Free",
 "k": "hfg",
 "u": "https://annarborwithkids.com/events/a-very-nice-run",
-"n": "An easygoing run that starts at the donut shop."
+"n": "An easygoing run that starts at the donut shop. Sign up ahead."
 },
 {
 "id": "ehands1",
@@ -1058,7 +1060,8 @@
 "2026-12-29",
 "2026-12-30",
 "2026-12-31",
-"2027-01-01"
+"2027-01-01",
+"2027-01-02"
 ],
 "s": "09:30",
 "e": "17:00",
@@ -1067,7 +1070,7 @@
 "c": "With museum admission",
 "k": "n",
 "u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
-"n": "NASA’s Artemis rockets in bricks, with tables to build your own."
+"n": "NASA’s Artemis rockets in bricks, with tables to build your own. One list ends it Friday, so check before Saturday."
 },
 {
 "id": "evanh",
@@ -1093,15 +1096,15 @@
 "2026-12-29",
 "2026-12-30"
 ],
-"s": "09:00",
-"e": "17:00",
+"s": "15:00",
+"e": "19:00",
 "p": "Wright Museum, Detroit",
 "m": 45,
 "c": "Free",
 "k": "hfn",
-"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
-"n": "Performances and crafts through the day. Check the museum’s schedule.",
-"lab": "All day",
+"u": "https://www.thewright.org/events/kwanzaa-celebrating-60-years-history-legacy-and-culture",
+"n": "Wednesday has family crafts at 3, a film at 4, and poetry, song and dance at 6. Check the schedule before you go.",
+"lab": "Crafts at 3, show at 6",
 "ll": [
 42.35841,
 -83.06095
@@ -1284,7 +1287,7 @@
 "c": "Free",
 "k": "f",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Highs near 40 and no snow in the forecast, so it may not open. Check before you drive.",
+"n": "Low 40s, with only a few showers possible Friday, so it may not open. Check before you drive.",
 "lab": "If it snows"
 },
 {
@@ -1923,7 +1926,7 @@
 "c": "Check the price",
 "k": "hn",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
-"n": "You have to register, and space is limited."
+"n": "For ages 6 to 12. You have to register, and space is limited."
 },
 {
 "id": "ezapcanton",
@@ -1968,7 +1971,7 @@
 "c": "$5 residents, $7.50 everyone else",
 "k": "hn",
 "u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
-"n": "Pay at the door. No need to register."
+"n": "For ages 3 to 12. Pay at the door. No need to register."
 },
 {
 "id": "eriverside",
@@ -2366,6 +2369,158 @@
 "k": "",
 "u": "https://www.sterlingheights.gov/calendar.aspx?view=list&year=2027&month=1&CID=0",
 "n": "Outdoors, so check the weather. A late one for little kids."
+},
+{
+"id": "ebabygroup",
+"t": "Baby playgroup",
+"d": [
+"2026-12-30"
+],
+"s": "10:30",
+"e": "11:30",
+"p": "Pittsfield Library, Ann Arbor",
+"m": 12,
+"c": "Free",
+"k": "fnt",
+"u": "https://annarborwithkids.com/events/",
+"n": "The Westgate library has one at the same time."
+},
+{
+"id": "eroyalrink",
+"t": "Outdoor rink in Royal Oak",
+"d": [
+"2026-12-30",
+"2027-01-02"
+],
+"s": "12:00",
+"e": "17:00",
+"p": "Centennial Commons, Royal Oak",
+"m": 50,
+"c": "Check the price",
+"k": "h",
+"u": "https://dometrodetroit.com/this-weekend",
+"n": "Check the closing time and the weather before you go.",
+"lab": "From noon"
+},
+{
+"id": "emaybury",
+"t": "First Day Hike at Maybury",
+"d": [
+"2027-01-01"
+],
+"s": "10:00",
+"e": "11:30",
+"p": "Maybury State Park, Northville",
+"m": 30,
+"c": "Free with a state park pass",
+"k": "hf",
+"u": "https://www.michigan.gov/dnr/things-to-do/calendar/2027/01/01/maybury-state-park---first-day-hike",
+"n": "Guided, with a paved route or a dirt trail. No need to register."
+},
+{
+"id": "edicks",
+"t": "Noon Year’s Eve with a climbing wall",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "13:00",
+"p": "Dick’s House of Sport, Novi",
+"m": 30,
+"c": "Free climbing",
+"k": "hn",
+"u": "https://www.clickondetroit.com/news/local/2026/12/29/new-years-eve-in-metro-detroit-events-for-everyone/",
+"n": "Coloring, a DJ and a countdown at noon."
+},
+{
+"id": "ezapbright",
+"t": "Early New Year’s party at Zap Zone",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "17:00",
+"p": "Zap Zone, Brighton",
+"m": 30,
+"c": "Check the price",
+"k": "hn",
+"u": "https://www.clickondetroit.com/news/local/2026/12/29/new-years-eve-in-metro-detroit-events-for-everyone/",
+"n": "Arcade games and a balloon drop at 4."
+},
+{
+"id": "ebigfarm",
+"t": "Early New Year’s party",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "17:00",
+"p": "Best in Games, Farmington",
+"m": 35,
+"c": "$23 to $34",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "The balloons fall at 4."
+},
+{
+"id": "ebigster",
+"t": "Early New Year’s party",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "17:00",
+"p": "Best in Games, Sterling Heights",
+"m": 65,
+"c": "$29 to $45",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "The balloons fall at 4."
+},
+{
+"id": "eclassic",
+"t": "New Year’s Eve bowling by the lane",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "14:30",
+"p": "Classic Lanes, Rochester Hills",
+"m": 60,
+"c": "From $95 a lane, up to 6 people",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "More sessions start at 3:30 and 7."
+},
+{
+"id": "epinz",
+"t": "Roll in the New Year",
+"d": [
+"2026-12-31"
+],
+"s": "12:30",
+"e": "23:59",
+"p": "Pinz Bowling, South Lyon",
+"m": 25,
+"c": "Check the price",
+"k": "hn",
+"u": "https://annarborwithkids.com/events/roll-in-the-new-year/",
+"n": "Runs until midnight, so go early with little ones. Book ahead."
+},
+{
+"id": "ejojo",
+"t": "Noon countdown at a milkshake bar",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "13:00",
+"p": "JoJo’s Shake Bar, Detroit",
+"m": 50,
+"c": "Check the price",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "No end time is posted."
 }
 ]
 }
