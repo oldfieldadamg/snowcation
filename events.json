@@ -1,10 +1,10 @@
 {
-"checked": "2026-12-30T06:55:43-05:00",
+"checked": "2026-12-30T11:54:55-05:00",
 "alerts": {
-"brighton": "Dec 29: 3 of 12 lifts and 7 of 26 runs open.",
+"brighton": "Dec 30: 3 of 12 lifts and 4 of 25 runs open. Tickets are limited.",
 "hike": "Dec 30: Friday looks cloudy and in the low 40s, with a 30% chance of a few rain or snow showers.",
 "boom": "Dec 29: The party is now listed as free.",
-"riley": "Dec 29: One list says $20 each and $60 a family. Check the price first."
+"riley": "Dec 30: Lists still disagree on the price. One says $10 each, another says $20."
 },
 "events": [
 {
@@ -202,7 +202,8 @@
 "c": "$16, under 2 free",
 "k": "hnt",
 "u": "https://annarborwithkids.com/events/hands-on-holidays-2026-12-29",
-"i": "handson"
+"i": "handson",
+"n": "A model train exhibit all day. Saturday has live music from 11 to 1."
 },
 {
 "id": "ebowers",
@@ -690,7 +691,7 @@
 "c": "$16, under 2 free",
 "k": "hnt",
 "u": "https://annarborwithkids.com/events/hands-on-holidays-2026-12-31",
-"n": "On the hour from 11 to 4.",
+"n": "On the hour from 11 to 4. Face painting until 3.",
 "i": "handson"
 },
 {
@@ -1569,7 +1570,8 @@
 "ll": [
 42.72542,
 -83.42985
-]
+],
+"n": "It usually sells out, so get tickets first. Open play follows from 1 to 4."
 },
 {
 "id": "eartn",
@@ -1587,7 +1589,8 @@
 "ll": [
 42.42986,
 -83.48563
-]
+],
+"n": "Register ahead. One list says 11 to 2, so check the time."
 },
 {
 "id": "eswag",
@@ -1911,7 +1914,7 @@
 "c": "From $29.99, buy ahead",
 "k": "hn",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
-"n": "There’s another family party from 4 to 7."
+"n": "There’s another family party from 4 to 7. No balloon drop is listed."
 },
 {
 "id": "eclarklib",
@@ -2206,7 +2209,8 @@
 "m": 60,
 "c": "$8 a person",
 "k": "hnt",
-"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/"
+"u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
+"n": "You have to register ahead."
 },
 {
 "id": "edbutica",
@@ -2221,7 +2225,7 @@
 "c": "Check the price",
 "k": "hn",
 "u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
-"n": "There’s another family party from 4 to 7."
+"n": "There’s another family party from 4 to 7. No balloon drop is listed."
 },
 {
 "id": "eskateworld",
@@ -2521,6 +2525,112 @@
 "k": "hn",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "No end time is posted."
+},
+{
+"id": "edino",
+"t": "Dinosaurs at the U-M museum",
+"d": [
+"2026-12-30",
+"2027-01-02"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Museum of Natural History, Ann Arbor",
+"m": 8,
+"c": "Free",
+"k": "fnt",
+"u": "https://lsa.umich.edu/ummnh/visitors/visitor-info.html",
+"n": "Closed Thursday and Friday. Check the site before you go.",
+"i": "dino"
+},
+{
+"id": "esnobiz",
+"t": "Noon balloon drop at Sno Biz",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "13:00",
+"p": "Sno Biz Delight, Taylor",
+"m": 40,
+"c": "Free, treats $4 to $7",
+"k": "hfn",
+"u": "https://littleguidedetroit.com/kid-friendly-new-years-eve-events-in-metro-detroit-2026/",
+"n": "You have to register ahead."
+},
+{
+"id": "ezaptaylor",
+"t": "Balloon drop at 4 PM",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "17:00",
+"p": "Zap Zone, Taylor",
+"m": 40,
+"c": "$23 to $36",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "The party runs late, but the 4 PM drop is the early one."
+},
+{
+"id": "ezapwaterford",
+"t": "Balloon drop at 4 PM",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "17:00",
+"p": "Zap Zone, Waterford",
+"m": 55,
+"c": "$23 to $36",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "The party runs late, but the 4 PM drop is the early one."
+},
+{
+"id": "ebraille",
+"t": "All about braille",
+"d": [
+"2027-01-02"
+],
+"s": "13:00",
+"e": "14:00",
+"p": "Westgate Library, Ann Arbor",
+"m": 8,
+"c": "Free, grades K to 5",
+"k": "fn",
+"u": "https://annarborwithkids.com/events/all-about-braille/"
+},
+{
+"id": "ebarnmovie",
+"t": "Movie night at the barn",
+"d": [
+"2027-01-02"
+],
+"s": "17:30",
+"e": "20:00",
+"p": "Sage & Saddle, Ann Arbor",
+"m": 20,
+"c": "$15 each, 4 for $50, 2 and under free",
+"k": "t",
+"u": "https://annarborwithkids.com/events/movie-night-at-the-barn/",
+"n": "A G-rated horse movie, under 90 minutes. Only 80 seats, so book ahead."
+},
+{
+"id": "estahls",
+"t": "Old cars and music machines",
+"d": [
+"2027-01-02"
+],
+"s": "11:00",
+"e": "16:00",
+"p": "Stahls Motors & Music, Chesterfield",
+"m": 80,
+"c": "Free",
+"k": "fn",
+"u": "https://www.stahlsauto.com/visit/",
+"n": "Call first to be sure it’s open on the holiday weekend."
 }
 ]
 }
