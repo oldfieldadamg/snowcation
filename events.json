@@ -1,10 +1,11 @@
 {
-"checked": "2026-12-30T11:54:55-05:00",
+"checked": "2026-12-30T15:56:03-05:00",
 "alerts": {
 "brighton": "Dec 30: 3 of 12 lifts and 4 of 25 runs open. Tickets are limited.",
 "hike": "Dec 30: Friday looks cloudy and in the low 40s, with a 30% chance of a few rain or snow showers.",
 "boom": "Dec 29: The party is now listed as free.",
-"riley": "Dec 30: Lists still disagree on the price. One says $10 each, another says $20."
+"riley": "Dec 30: Lists still disagree on the price. One says $10 each, another says $20.",
+"belle": "Dec 30: One guide says the old aquarium is closed Thursday and Friday, then open Saturday from 10 to 4."
 },
 "events": [
 {
@@ -2222,7 +2223,7 @@
 "e": "14:00",
 "p": "Dave & Buster’s, Utica",
 "m": 70,
-"c": "Check the price",
+"c": "From $29.99, buy ahead",
 "k": "hn",
 "u": "https://www.oaklandcountymoms.com/new-years-eve-events-metro-detroit-26583/",
 "n": "There’s another family party from 4 to 7. No balloon drop is listed."
@@ -2631,6 +2632,52 @@
 "k": "fn",
 "u": "https://www.stahlsauto.com/visit/",
 "n": "Call first to be sure it’s open on the holiday weekend."
+},
+{
+"id": "eaquarium",
+"t": "The old aquarium on Belle Isle",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Belle Isle Aquarium, Detroit",
+"m": 55,
+"c": "Free, $5 gift suggested, plus a state park pass",
+"k": "fnt",
+"u": "https://www.belleisleconservancy.org/",
+"n": "Close to the nature center, so you can do both. Check the site before you go.",
+"i": "belle"
+},
+{
+"id": "eescape",
+"t": "Bowling and laser tag by the lane",
+"d": [
+"2026-12-31"
+],
+"s": "12:00",
+"e": "14:30",
+"p": "Escape Entertainment Center, Troy",
+"m": 55,
+"c": "$150 a lane, $220 for a VIP lane",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/",
+"n": "You have to register ahead."
+},
+{
+"id": "eclawbank",
+"t": "Build a claw machine bank",
+"d": [
+"2027-01-02"
+],
+"s": "09:00",
+"e": "12:00",
+"p": "Home Depot stores, metro Detroit",
+"m": 12,
+"c": "Free",
+"k": "fn",
+"u": "https://thekrazycouponlady.com/tips/store-hacks/home-depot-kids-workshop-kits",
+"n": "Best for ages 5 to 12. Sign up online for a one-hour slot, and check that your store has it."
 }
 ]
 }
