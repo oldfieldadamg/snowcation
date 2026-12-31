@@ -1,14 +1,14 @@
 {
-"checked": "2026-12-31T12:00:20-05:00",
+"checked": "2026-12-31T15:53:01-05:00",
 "alerts": {
 "brighton": "Dec 31: Still 3 of 12 lifts and 4 of 25 runs open. Tickets are limited. Check the count before you go.",
-"hike": "Dec 31: Friday looks mostly cloudy and in the low 40s, with a 20% chance of a light shower in the morning.",
-"boom": "Dec 31: Still listed as free, with small fireworks at 9 PM.",
-"riley": "Dec 31: Lists still disagree on the price. Two say $10 each, another says $20. No rental skates, just some to borrow.",
+"hike": "Dec 31: Friday looks partly sunny, with a high near 43.",
+"boom": "Dec 31: Kids’ night runs 4 to 8:30, then the kids’ ball drop and fireworks at 9. The big fireworks are at midnight.",
+"riley": "Dec 31: Still on for 7:30 tonight. Lists disagree on the price, $10 or $20 each. To ask, call (248) 474-5500. No rental skates, just some to borrow.",
 "belle": "Dec 30: One guide says the old aquarium is closed Thursday and Friday, then open Saturday from 10 to 4.",
 "frank": "Dec 31: Bronner’s is open 9 to 4 Thursday, closed Friday, and open 9 to 5:30 Saturday.",
 "bake": "Dec 31: Open 7 to 5 Thursday and 8 to 5 Friday.",
-"roadhouse": "Dec 31: For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
+"roadhouse": "Dec 31: Open until 9 tonight and 9 AM to 10 PM Friday. For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
 "buddys": "Dec 31: Buddy’s takes groups of 8 or more. Call the one you pick to check seating and holiday hours.",
 "buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours.",
 "garage": "Dec 31: Open 11 to 8 Thursday and noon to 8 Friday.",
@@ -20,7 +20,9 @@
 "trees": "Goes well with: a day at Just Play in Livonia.",
 "brick": "Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
 "nite": "Goes well with: an early dinner at Zingerman’s Roadhouse.",
-"igloo": "Dec 31: Bigalora’s last booking Thursday is 8:30 PM. It isn’t taking bookings for Friday."
+"igloo": "Dec 31: Bigalora’s last booking Thursday is 8:30 PM. It isn’t taking bookings for Friday.",
+"celtic": "Dec 31: Mostly cloudy tonight, then clearing. It drops to about 27, so bundle up.",
+"tube": "Dec 31: The county says it’s closed Thursday and Friday. Saturday hours are noon to 10. Book tubing ahead."
 },
 "events": [
 {
@@ -218,9 +220,9 @@
 "m": 8,
 "c": "$16, under 2 free",
 "k": "hnt",
-"u": "https://annarborwithkids.com/events/hands-on-holidays-2026-12-29",
+"u": "https://discoverscienceandnature.org/holiday",
 "i": "handson",
-"n": "A model train exhibit all day. Saturday has live music from 11 to 1."
+"n": "A model train exhibit all day. Saturday has live music from 11 to 1, and the museum is open 10 to 5."
 },
 {
 "id": "ebowers",
@@ -916,8 +918,8 @@
 "m": 75,
 "c": "Free",
 "k": "hf",
-"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
-"n": "Party from 4, fireworks over Main Street at 9.",
+"u": "https://www.wxyz.com/mount-clemens-prepares-for-thousands-to-ring-in-2027-with-fireworks-family-fun",
+"n": "Face painting, balloon artists and movies from 4 to 8:30. Kids’ ball drop at 9, then fireworks.",
 "i": "boom"
 },
 {
@@ -948,7 +950,7 @@
 "m": 35,
 "c": "$10 each, $30 a family",
 "k": "h",
-"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"u": "https://events.getlocalhop.com/nye-enchanted-skate/event/ZojmkSStey/",
 "i": "riley",
 "n": "Kids’ ball drop at 9. No rental skates, just some to borrow. One list says $20 each and $60 a family, so check the price."
 },
@@ -974,13 +976,13 @@
 "2027-01-01"
 ],
 "s": "12:00",
-"e": "16:00",
+"e": "17:00",
 "p": "Hands-On Museum, Ann Arbor",
 "m": 8,
 "c": "$16, under 2 free",
 "k": "hnt",
-"u": "https://annarborwithkids.com/events/hands-on-holidays-2027-01-01",
-"n": "Puppet shows at 1, 2 and 3. One list says it opens at 11, so check the time.",
+"u": "https://discoverscienceandnature.org/holiday",
+"n": "The museum opens at noon on New Year’s Day. Puppet shows at 1, 2 and 3.",
 "i": "handson"
 },
 {
@@ -1215,7 +1217,7 @@
 "c": "Free",
 "k": "hlft",
 "u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
-"n": "A short walk through lit arches by the lake. One list ends it Friday, so check before Saturday.",
+"n": "A short walk through lit arches by the lake. One list ends it Friday and another says Jan 26, so check before Saturday.",
 "ll": [
 42.47506,
 -82.88923
@@ -1305,7 +1307,7 @@
 "c": "Free",
 "k": "f",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Low 40s, with only a few showers possible Friday, so it may not open. Check before you drive.",
+"n": "Low 40s and no snow in the forecast, so it may not open. Check before you drive.",
 "lab": "If it snows"
 },
 {
@@ -1735,8 +1737,8 @@
 "m": 55,
 "c": "Free entry, tubing $17 to $19, skates $6 to $8",
 "k": "h",
-"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Skating, a bunny slide and tubing. Book tubing ahead.",
+"u": "https://www.oaklandcountymi.gov/community/oakland-county-parks/winter-park",
+"n": "Skating, a bunny slide and tubing. Tubing is for ages 5 and up, 46 inches or taller. Book it ahead.",
 "i": "tube"
 },
 {
@@ -3233,6 +3235,129 @@
 "k": "fnt",
 "u": "https://annarborwithkids.com/articles/whats-open-closed-new-years-eve-new-years-day/",
 "n": "An easy indoor stop on a day when a lot of places are closed."
+},
+{
+"id": "ecran2",
+"t": "Dinosaurs and hands-on science",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "17:00",
+"p": "Cranbrook Institute of Science",
+"m": 55,
+"c": "$19 adults, $15 ages 2 to 12, under 2 free",
+"k": "n",
+"u": "https://science.cranbrook.edu/visit",
+"n": "Closed Thursday and Friday, then back to regular hours. Planetarium shows are $6 more."
+},
+{
+"id": "emisci2",
+"i": "maze",
+"t": "Get lost in a cardboard Detroit",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Michigan Science Center, Detroit",
+"m": 45,
+"c": "$24, under 3 free",
+"k": "n",
+"u": "https://www.mi-sci.org/visit/",
+"n": "Closed New Year’s Day. These are the regular Saturday hours, so check before you go.",
+"ll": [
+42.35793,
+-83.06225
+]
+},
+{
+"id": "edbliv31",
+"t": "Early evening arcade party",
+"d": [
+"2026-12-31"
+],
+"s": "16:00",
+"e": "19:00",
+"p": "Dave & Buster’s, Livonia",
+"m": 30,
+"c": "From $29.99, buy ahead",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "No balloon drop is listed."
+},
+{
+"id": "edbut31",
+"t": "Early evening arcade party",
+"d": [
+"2026-12-31"
+],
+"s": "16:00",
+"e": "19:00",
+"p": "Dave & Buster’s, Utica",
+"m": 70,
+"c": "From $29.99, buy ahead",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "No balloon drop is listed."
+},
+{
+"id": "eskatin31",
+"t": "Roller skating, evening session",
+"d": [
+"2026-12-31"
+],
+"s": "18:00",
+"e": "22:00",
+"p": "Skatin Station 2, Canton",
+"m": 25,
+"c": "$20 each, $60 for a family of 4",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "Indoors, and one of the closer ones tonight."
+},
+{
+"id": "enewrink31",
+"t": "Roller skating, evening session",
+"d": [
+"2026-12-31"
+],
+"s": "18:00",
+"e": "22:00",
+"p": "The New Rink, Shelby Township",
+"m": 65,
+"c": "$20 each, $60 for a family of 4",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940"
+},
+{
+"id": "eusa31",
+"t": "Roller skating, evening session",
+"d": [
+"2026-12-31"
+],
+"s": "18:30",
+"e": "21:30",
+"p": "United Skates of America, Lincoln Park",
+"m": 40,
+"c": "$20",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940"
+},
+{
+"id": "eclassic31",
+"t": "Bowling by the lane, evening session",
+"d": [
+"2026-12-31"
+],
+"s": "19:00",
+"e": "21:30",
+"p": "Classic Lanes, Rochester Hills",
+"m": 60,
+"c": "$105 a lane",
+"k": "hn",
+"u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
+"n": "To book, call (248) 852-9100."
 }
 ]
 }
