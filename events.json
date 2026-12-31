@@ -10,7 +10,9 @@
 "bake": "Dec 31: Open 7 to 5 Thursday and 8 to 5 Friday.",
 "roadhouse": "Dec 31: For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
 "buddys": "Dec 31: Buddy’s takes groups of 8 or more. Call the one you pick to check seating and holiday hours.",
-"buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours."
+"buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours.",
+"garage": "Dec 31: Open 11 to 8 Thursday and noon to 8 Friday.",
+"ford": "Dec 31: For car fans, there’s a hall of 22 race cars, a racer-building table and a pit crew challenge."
 },
 "events": [
 {
@@ -2947,6 +2949,88 @@
 "k": "n",
 "u": "https://www.fordpiquetteplant.org/visit/",
 "n": "Ford’s early factory, now full of old cars. Closed Thursday and Friday."
+},
+{
+"id": "eracecars",
+"t": "Race cars and a pit crew challenge",
+"d": [
+"2026-12-31",
+"2027-01-01",
+"2027-01-02"
+],
+"s": "09:30",
+"e": "17:00",
+"p": "Henry Ford Museum, Dearborn",
+"m": 35,
+"c": "With museum admission",
+"k": "n",
+"u": "https://www.thehenryford.org/visit/venues/henry-ford-museum-of-american-innovation/driven-to-win-racing-in-america",
+"n": "A hall of 22 race cars. Kids can build a small racer and test it. The big simulators are for ages 12 and up.",
+"i": "ford"
+},
+{
+"id": "erouge",
+"t": "Ford Rouge truck plant tour",
+"d": [
+"2026-12-31",
+"2027-01-02"
+],
+"s": "09:30",
+"e": "17:00",
+"p": "Ford Rouge Factory, Dearborn",
+"m": 35,
+"c": "From $24, under 5 free",
+"k": "n",
+"u": "https://www.thehenryford.org/visit/venues/ford-rouge-factory-tour",
+"n": "The line is stopped through Jan 3, so no trucks are being built. The bus leaves from the Henry Ford Museum."
+},
+{
+"id": "egm",
+"t": "Race cars and a driving simulator downtown",
+"d": [
+"2026-12-31",
+"2027-01-02"
+],
+"s": "11:00",
+"e": "19:00",
+"p": "Entrance One at Hudson’s, Detroit",
+"m": 50,
+"c": "Free",
+"k": "hfn",
+"u": "https://www.gm.com/company/entrance-one",
+"n": "GM’s showroom on Woodward, near the Campus Martius rink. No holiday hours are posted, so check first."
+},
+{
+"id": "eahf",
+"t": "Automotive Hall of Fame",
+"d": [
+"2026-12-31",
+"2027-01-02"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Automotive Hall of Fame, Dearborn",
+"m": 35,
+"c": "$10 adults, $4 ages 5 to 12",
+"k": "n",
+"u": "https://www.motorcities.org/locations/automotive-hall-of-fame",
+"n": "Close to the Henry Ford Museum. It closes for some holidays, so call first: (313) 240-4000."
+},
+{
+"id": "eypsiauto",
+"t": "Old cars in a restored Hudson dealership",
+"d": [
+"2026-12-31",
+"2027-01-02"
+],
+"s": "13:00",
+"e": "16:00",
+"p": "Automotive Heritage Museum, Ypsilanti",
+"m": 18,
+"c": "Check the price",
+"k": "n",
+"u": "https://www.motorcities.org/locations/ypsilanti-automotive-heritage-museum",
+"n": "A small museum in Depot Town. No holiday hours are posted, so call first: (734) 482-5200."
 }
 ]
 }
