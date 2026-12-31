@@ -66,11 +66,10 @@ a{color:inherit}:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}
 
 <style>
 .week{position:sticky;top:0;z-index:5;background:var(--snow);padding:8px 0;border-bottom:1px solid var(--line)}
-.week .wrap{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+.week .wrap{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px}
 .day{border-radius:14px;padding:7px 2px;text-align:center;font-weight:700;font-size:15px;line-height:1.2;min-height:58px;background:var(--ice)}
 .day small{display:block;font-weight:500;font-size:13px;color:var(--soft)}
 .day[aria-pressed=true]{background:var(--pick);color:var(--onpick)}.day[aria-pressed=true] small{color:inherit}
-.day.past{opacity:.45}
 .tools{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:12px 4px;font-size:15px;color:var(--soft)}
 .tools label{display:flex;gap:8px;align-items:center;min-height:44px;font-weight:600;color:var(--ink)}
 .tools input{width:22px;height:22px;accent-color:#1f5fcb}
@@ -242,6 +241,10 @@ dialog::backdrop{background:rgba(10,18,38,.6)}
 const local=/^(localhost|127\.)/.test(location.hostname),qs=new URLSearchParams(location.search);
 const DB=(local&&qs.get('db'))||'https://snowcation-6983d-default-rtdb.firebaseio.com';
 const DAYS=[{id:'d29',dow:'Tue',n:'29',long:'Tuesday, Dec 29',iso:'2026-12-29',hi:36,lo:26,sky:'Cloudy'},{id:'d30',dow:'Wed',n:'30',long:'Wednesday, Dec 30',iso:'2026-12-30',hi:40,lo:20,sky:'Some cloud'},{id:'d31',dow:'Thu',n:'31',long:'New Year\u2019s Eve',iso:'2026-12-31',hi:39,lo:19,sky:'Clouding over'},{id:'d1',dow:'Fri',n:'1',long:'New Year\u2019s Day',iso:'2027-01-01',hi:38,lo:28,sky:'Cloudy'},{id:'d2',dow:'Sat',n:'2',long:'Saturday, Jan 2',iso:'2027-01-02',note:'Travel day, so mornings only.'}];
+const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Detroit'}).format(new Date());
+/* days that are over stay hidden, so today is always first. Once the week is done, show it all again. */
+const ahead=()=>{const t=today(),L=DAYS.filter(d=>d.iso>=t);return L.length?L:DAYS};
+const dayName=d=>d.iso===today()?'Today':d.dow;
 const SLOTS=['Morning','Afternoon','Evening'];
 const YARN=['#e5344a','#ffc93c','#ffffff','#ff8fb8','#35c2b4','#ff8a3d','#bba4ff','#9fd0ff'],YN=['red','yellow','white','pink','teal','orange','lilac','ice blue'];
 const MAP=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
@@ -631,7 +634,7 @@ const ROOM=/^snow-[a-z0-9]{14}$/;
 let room=location.hash.slice(1),newBoard=false;
 if(!ROOM.test(room)){room=ls.get('room');if(!ROOM.test(room||'')){room='snow-'+rnd(14);newBoard=true}try{history.replaceState(null,'','#'+room)}catch{}}
 ls.set('room',room);
-let onDay='',kinds=new Set(),area='',meal='',hunt='',wheelT=0,me=ls.get('me')||{id:'p'+rnd(8),n:'',c:null},tab='ideas',day='',fresh=false,status='',es=null,retry=0,seen=false;
+let onDay='',kinds=new Set(),area='',meal='',hunt='',wheelT=0,me=ls.get('me')||{id:'p'+rnd(8),n:'',c:null},tab='ideas',day=ahead()[0].iso===today()?ahead()[0].id:'',fresh=false,status='',es=null,retry=0,seen=false;
 const blank=()=>({people:{},votes:{},ideas:{},plan:{},spin:null});
 let S={...blank(),...(ls.get(room)||{})},pend=ls.get(room+':p')||{};
 const keep=()=>{ls.set(room,S);ls.set(room+':p',pend)};
@@ -681,6 +684,8 @@ function news(path,data){if(path==='/spin'&&data){if(data.by!==me.n||tab!=='eat'
   else if(k[0]==='ideas'&&k.length===2&&data&&data.by!==me.n)toast(`${data.by} added \u201c${data.t}\u201d`)}
 addEventListener('online',connect);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&(!es||es.readyState===2))connect()});
 
+let lastDay=today();
+function rollDay(){const t=today();if(t===lastDay)return;lastDay=t;const U=ahead();if(day&&!U.some(d=>d.id===day))day=U[0].id;if(mapDay&&!U.some(d=>d.id===mapDay))mapDay=U[0].id;renderWeek();if(tab==='map')mapBar();RENDER[tab==='map'?'ideas':tab]()}
 /* ---------- filters: one set for every tab. Event tags: h seasonal, f free, l lights, t under 5s, n indoors, g older kids ---------- */
 const KINDS=[['k','Kid-friendly'],['t','Under 5s'],['n','Indoors'],['f','Free'],['l','Lights'],['h','Seasonal']];
 const has=(i,c)=>i.x?c==='k'?!(i.x.k||'').includes('g'):(i.x.k||'').includes(c):(i.f||'').includes(c);
@@ -700,8 +705,8 @@ learn(FEED);
 const whoHTML=id=>{const V=S.votes?.[id]||{},P=people().filter(x=>V[x.id]).sort((a,b)=>V[b.id]-V[a.id]);
   return(everyone(id)?'<span class="all">Everyone\u2019s in!</span>':'')+P.map(x=>`<span class="${V[x.id]<0?'no':''}"><i class="yarn" style="background:${YARN[x.c%8]}"></i>${esc(x.n)}${V[x.id]>1?', must do':''}</span>`).join('')};
 const planBit=id=>{const l=S.plan?.[id],d=l&&DAYS.find(d=>d.id===l.d);return d?`Locked in: ${d.dow} ${SLOTS[l.s].toLowerCase()}`:'Add to a day'};
-function openHTML(i){if(i.own)return'';const ok=DAYS.filter(d=>i.o[d.id]&&i.o[d.id]!=='?'),q=DAYS.filter(d=>i.o[d.id]==='?'),by={};ok.forEach(d=>(by[i.o[d.id]]??=[]).push(d.dow));
-  return'<ul class="open">'+Object.entries(by).map(([h,d])=>`<li><b>${d.join(', ')}</b> ${esc(h)}</li>`).join('')+(q.length?`<li><b>${q.map(d=>d.dow).join(', ')}</b> check hours</li>`:'')+'</ul>'}
+function openHTML(i){if(i.own)return'';const ok=ahead().filter(d=>i.o[d.id]&&i.o[d.id]!=='?'),q=ahead().filter(d=>i.o[d.id]==='?'),by={};ok.forEach(d=>(by[i.o[d.id]]??=[]).push(dayName(d)));
+  return'<ul class="open">'+Object.entries(by).map(([h,d])=>`<li><b>${d.join(', ')}</b> ${esc(h)}</li>`).join('')+(q.length?`<li><b>${q.map(dayName).join(', ')}</b> check hours</li>`:'')+'</ul>'}
 function card(i,cls){const v=S.votes?.[i.id]?.[me.id]||0,b=(n,t)=>`<button data-v="${n}" aria-pressed="${v===n}">${t}</button>`,ic=`<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${ICON[i.id]||ICON.own}</svg>`,tx=`<div><h3>${esc(i.t)}</h3><p class="meta">${esc(i.m)}${i.$?'<br>'+esc(i.$):''}</p></div>`;
   const body=`<div class="top">${cls==='band'?tx+ic:ic+tx}</div><p class="hook">${esc(i.h)}</p>${i.c?`<p class="hint">${esc(i.c)}</p>`:''}${FEED.alerts?.[i.id]?`<p class="alert">${esc(FEED.alerts[i.id])}</p>`:''}${openHTML(i)}<div class="vote" role="group" aria-label="Your vote">${b(2,'Must do')}${b(1,'I\u2019m in')}${b(-1,'Skip')}</div><div class="who">${whoHTML(i.id)}</div><div class="act"><button data-day>${planBit(i.id)}</button>${i.u?`<a href="${esc(i.u)}" target="_blank" rel="noopener">Details</a>`:''}${look(i)}</div>`;
   return`<article class="${cls}" data-id="${esc(i.id)}">${pic(i.id)}${cls==='band'?`<div class="wrap">${body}</div>`:body}</article>`}
@@ -711,16 +716,15 @@ const look=(i,rv=1)=>(rv&&i.id!=='fairy'?`<a class="gr" href="${esc(MAP(i.q))}" 
 let shown='';
 function renderIdeas(){
   $('ideaKinds').innerHTML=kindChips();$('ideaAreas').innerHTML=areaChips();
-  const list=all().filter(i=>i.g<5&&(!day||i.o[day])&&passes(i)&&!(fresh&&S.votes?.[i.id]?.[me.id]));
+  const list=all().filter(i=>i.g<5&&(day?i.o[day]:ahead().some(d=>i.o[d.id]))&&passes(i)&&!(fresh&&S.votes?.[i.id]?.[me.id]));
   $('list').innerHTML=GROUPS.map(([t,d],g)=>{const L=list.filter(i=>i.g===g);if(!L.length)return'';
     return`<section><div class="wrap sec"><h2>${t}</h2><p>${d}</p></div>${g===0?`<div class="bands">${L.map(i=>card(i,'band')).join('')}</div>`:`<div class="wrap rows">${L.map(i=>card(i,'row')).join('')}</div>`}</section>`}).join('')||`<p class="wrap empty">${fresh?'You\u2019ve voted on everything here. Open the plan to see what\u2019s winning.':area||kinds.size?'Nothing fits all of those filters.':'Nothing for this day yet. Add one with the plus button.'}</p>`;
   shown=Object.keys(S.ideas||{}).join();const D=DAYS.find(d=>d.id===day);
-  $('count').innerHTML=`${list.length} idea${list.length===1?'':'s'}${D?' for '+D.dow:''}${clearBit()}`}
+  $('count').innerHTML=`${list.length} idea${list.length===1?'':'s'}${D?' for '+(D.iso===today()?'today':D.dow):''}${clearBit()}`}
 const patchIdeas=()=>shown!==Object.keys(S.ideas||{}).join()?renderIdeas():patchCards('#list');
 function patchCards(root){document.querySelectorAll(root+' article[data-id],#sheet article[data-id]').forEach(a=>{const id=a.dataset.id,v=S.votes?.[id]?.[me.id]||0;a.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v===v));const w=a.querySelector('.who'),h=whoHTML(id);if(w.dataset.h!==h){w.dataset.h=h;w.innerHTML=h}a.querySelector('[data-day]').textContent=planBit(id)})}
-const today=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/Detroit'}).format(new Date());
-function renderWeek(){const now=today();
-  $('week').innerHTML=`<button class="day" data-d="" aria-pressed="${!day}">All<small>days</small></button>`+DAYS.map(d=>`<button class="day${d.iso<now?' past':''}" data-d="${d.id}" aria-pressed="${day===d.id}" aria-label="${d.long}${d.hi!=null?', high '+d.hi:''}">${d.dow}<small>${d.hi!=null?d.hi+'\u00b0':d.n}</small></button>`).join('')}
+function renderWeek(){
+  $('week').innerHTML=ahead().map(d=>`<button class="day" data-d="${d.id}" aria-pressed="${day===d.id}" aria-label="${d.long}${d.hi!=null?', high '+d.hi:''}">${dayName(d)}<small>${d.hi!=null?d.hi+'\u00b0':d.n}</small></button>`).join('')+`<button class="day" data-d="" aria-pressed="${!day}">All<small>days</small></button>`}
 
 /* ---------- hero: crew, mitten ---------- */
 const CELLS=(()=>{const L=[];for(let r=0;r<34;r++)for(let c=0;c<26;c++){const x=c+.5,y=r+.5;let k='';
@@ -746,15 +750,15 @@ function renderHero(){
 
 /* ---------- plan ---------- */
 function renderPlan(){const top=all().map(i=>({i,n:score(i.id)})).filter(x=>x.n>0&&!S.plan?.[x.i.id]).sort((a,b)=>b.n-a.n);
-  $('planList').innerHTML=DAYS.map(d=>{const L=Object.entries(S.plan||{}).filter(([id,l])=>l&&l.d===d.id&&find(id)).sort((a,b)=>a[1].s-b[1].s),used=new Set(L.filter(x=>find(x[0]).g!==6).map(x=>x[1].s));
+  $('planList').innerHTML=ahead().map(d=>{const L=Object.entries(S.plan||{}).filter(([id,l])=>l&&l.d===d.id&&find(id)).sort((a,b)=>a[1].s-b[1].s),used=new Set(L.filter(x=>find(x[0]).g!==6).map(x=>x[1].s));
     const pen=DRAFT.filter(([id,dd,sl])=>dd===d.id&&!S.plan?.[id]&&!used.has(sl));
     const open=top.filter(x=>x.i.o[d.id]),lead=[...open.filter(x=>x.i.g!==6).slice(0,3),...open.filter(x=>x.i.g===6).slice(0,1)];
-    return`<section class="pd"><h2>${d.long}</h2>${d.hi!=null?`<p class="wx">High ${d.hi}\u00b0, low ${d.lo}\u00b0. ${d.sky}.</p>`:''}${d.note?`<p class="wx">${d.note}</p>`:''}`+
+    return`<section class="pd"><h2>${d.iso===today()?'Today, ':''}${d.long}</h2>${d.hi!=null?`<p class="wx">High ${d.hi}\u00b0, low ${d.lo}\u00b0. ${d.sky}.</p>`:''}${d.note?`<p class="wx">${d.note}</p>`:''}`+
     [...L.map(([id,l])=>{const i=find(id);return[l.s,`<div class="lock" data-id="${esc(id)}"><span class="slot">${SLOTS[l.s]}</span><div><h3>${esc(i.t)}</h3><p>${esc(i.m)}${i.o[d.id]!=='?'?'<br>'+esc(i.o[d.id]):'<br>Check hours before you go'}</p><p>${l.bk?`${esc(l.bk)} has the booking.`:`Locked in by ${esc(l.by)}.`}</p><div class="act"><button data-book>${l.bk?'Not booked after all':'I\u2019ll book it'}</button><button data-day>Move</button><button data-off>Take it off</button></div></div></div>`]}),
     ...pen.map(([id,,sl])=>{const i=find(id);return[sl,`<div class="lock pen" data-id="${id}"><span class="slot">${SLOTS[sl]}</span><div><h3>${esc(i.t)}</h3><p>Penciled in from the first draft of the week.</p><div class="act"><button data-lock="${d.id},${sl}">Lock it in</button></div></div></div>`]})].sort((x,y)=>x[0]-y[0]).map(x=>x[1]).join('')+
     (lead.length?`<div class="lead"><small>Most wanted that\u2019s open or worth checking</small>${lead.map(x=>`<div data-id="${esc(x.i.id)}"><span><b>${esc(x.i.t)}</b><small>${votesOf(x.i.id).filter(v=>v[1]>0).length} in, ${votesOf(x.i.id).filter(v=>v[1]>1).length} must do</small></span><button class="btn" data-day="${d.id}">Lock in</button></div>`).join('')}</div>`:'')+'</section>'}).join('')+
   `<div class="end"><button class="btn line" id="copy">Copy the plan as text</button></div>`}
-function planText(){return DAYS.map(d=>{const L=Object.entries(S.plan||{}).filter(([id,l])=>l&&l.d===d.id&&find(id)).sort((a,b)=>a[1].s-b[1].s);return d.long+'\n'+(L.length?L.map(([id,l])=>`  ${SLOTS[l.s]}: ${find(id).t} (${find(id).m})${l.bk?', '+l.bk+' is booking':''}`).join('\n'):'  Open')}).join('\n\n')}
+function planText(){return ahead().map(d=>{const L=Object.entries(S.plan||{}).filter(([id,l])=>l&&l.d===d.id&&find(id)).sort((a,b)=>a[1].s-b[1].s);return d.long+'\n'+(L.length?L.map(([id,l])=>`  ${SLOTS[l.s]}: ${find(id).t} (${find(id).m})${l.bk?', '+l.bk+' is booking':''}`).join('\n'):'  Open')}).join('\n\n')}
 
 function paint(){renderHero();if(tab==='ideas')patchIdeas();else if(tab==='on')renderOn();else if(tab==='eat'){patchCards('#eatList');wheel()}else if(tab==='map'){pinsDraw();patchCards('#pin')}else renderPlan()}
 const VIEWS={ideas:'tIdeas',on:'tOn',eat:'tEat',map:'tMap',plan:'tPlan'};
@@ -766,8 +770,8 @@ function go(t,keepLayers){if(t==='map'&&tab!=='map'&&!keepLayers){lay=new Set([{
 const at=(d,t)=>+new Date(`${d}T${t}:00-05:00`);
 const wait=ms=>{const m=Math.round(ms/6e4);return m<60?m+' min':m<600?Math.floor(m/60)+' hr'+(m%60>9?' '+m%60+' min':''):''};
 function renderOn(){
-  const T=today(),D=['2026-12-28',...DAYS.map(d=>d.iso)];if(!onDay)onDay=T<D[0]?D[0]:T>D[5]?D[5]:T;
-  $('onWeek').innerHTML=D.map(d=>{const x=DAYS.find(k=>k.iso===d);return`<button class="day${d<T?' past':''}" data-on="${d}" aria-pressed="${d===onDay}">${d===T?'Today':x?x.dow:'Mon'}<small>${+d.slice(8)}</small></button>`}).join('');
+  const T=today(),D=ahead().map(d=>d.iso);if(!D.includes(onDay))onDay=D[0];
+  $('onWeek').innerHTML=ahead().map(x=>`<button class="day" data-on="${x.iso}" aria-pressed="${x.iso===onDay}">${dayName(x)}<small>${x.n}</small></button>`).join('');
   $('chips').innerHTML=kindChips([KINDS[5],...KINDS.slice(0,5)]);$('onAreas').innerHTML=areaChips();
   const now=Date.now(),L=EV().filter(i=>i.x.d.includes(onDay)&&passes(i)).map(i=>({i,a:at(onDay,i.x.s),b:at(onDay,i.x.e||i.x.s)})).sort((p,q)=>p.a-q.a||p.i.x.m-q.i.x.m);
   const live=L.filter(e=>e.a<=now&&e.b>now),next=L.filter(e=>e.a>now),over=L.filter(e=>e.b<=now),part=[['Morning',0,12],['Afternoon',12,17],['Evening',17,25]];
@@ -779,7 +783,7 @@ function renderOn(){
   if(FEED.checked){const c=new Date(FEED.checked),f=o=>new Intl.DateTimeFormat('en-US',{timeZone:'America/Detroit',...o}).format(c);$('checked').innerHTML=`${L.length} thing${L.length===1?'':'s'}. Listings last checked ${f({weekday:'long'})} at ${f({hour:'numeric',minute:'2-digit'})}.${clearBit()}`}}
 let etag='',tried=false;
 async function feed(){try{const r=await fetch('events.json?t='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!r.ok)throw 0;const j=await r.json(),k=J(j);if(k===etag||!Array.isArray(j.events))return;const old=new Set((FEED.events||[]).map(x=>x.id)),had=old.size,n=j.events.filter(x=>!old.has(x.id)).length;etag=k;learn(j);FEED=j;ls.set('feed',j);if(had&&n)toast(`${n} new thing${n===1?'':'s'} on the list`);tried=true;if(tab==='ideas')renderIdeas();paint()}catch{tried=true;if(tab==='on')renderOn()}}
-setInterval(feed,3e5);setInterval(()=>{if(document.hidden)return;if(tab==='on')renderOn();if(tab==='map')pinsDraw()},6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden)feed()});
+setInterval(feed,3e5);setInterval(()=>{if(document.hidden)return;rollDay();if(tab==='on')renderOn();if(tab==='map')pinsDraw()},6e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden){rollDay();feed()}});
 
 /* ---------- eat: vote, then spin one wheel together ---------- */
 const MEALS=[['','Any meal'],['b','Breakfast'],['l','Lunch'],['d','Dinner'],['t','Treat']];
@@ -820,9 +824,9 @@ function spin(){named(()=>{const L=slices();if(L.length<2||turning)return;const 
 const LAYERS=[['idea','Ideas','#c81e33'],['event','What\u2019s on','#1f5fcb'],['food','Eat','#ffc93c'],['plan','Plan','#14203a']],HOME=[[42.12,-84.03],[42.74,-82.86]];
 let map=null,LF=null,pins=null,youDot=null,lay=new Set(['idea']),mapDay='',spot='',drawn='',tilesBad=false,wantSpot=null,fitMap=false;
 const lib=()=>LF?Promise.resolve():new Promise((ok,no)=>{const c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='vendor/leaflet.css';j.src='vendor/leaflet.js';j.onload=()=>{LF=window.L;ok()};j.onerror=()=>{j.remove();no()};document.head.append(c,j)});
-function mapItems(){const now=Date.now(),out=[],got=new Set(),fits=i=>!mapDay||i.o[mapDay],add=(i,k)=>{const s=spotOf(i);if(!s||got.has(i.id))return;got.add(i.id);
+function mapItems(){const now=Date.now(),out=[],got=new Set(),U=ahead(),fits=i=>mapDay?i.o[mapDay]:U.some(d=>i.o[d.id]),add=(i,k)=>{const s=spotOf(i);if(!s||got.has(i.id))return;got.add(i.id);
     const live=!!i.x&&i.x.d.some(d=>at(d,i.x.s)<=now&&at(d,i.x.e||i.x.s)>now);out.push({i,k,s,live})};
-  if(lay.has('plan'))Object.entries(S.plan||{}).forEach(([id,l])=>{const i=l&&find(id);if(i&&(!mapDay||l.d===mapDay))add(i,'plan')});
+  if(lay.has('plan'))Object.entries(S.plan||{}).forEach(([id,l])=>{const i=l&&find(id);if(i&&(mapDay?l.d===mapDay:U.some(d=>d.id===l.d)))add(i,'plan')});
   if(lay.has('idea'))IDEAS.filter(i=>fits(i)&&passes(i)).forEach(i=>add(i,'idea'));
   if(lay.has('event'))EV().filter(i=>passes(i)&&i.x.d.some(d=>(!mapDay||evDay(d)===mapDay)&&at(d,i.x.e||i.x.s)>now)).forEach(i=>add(i,'event'));
   if(lay.has('food'))FOOD.filter(i=>fits(i)&&passes(i)).forEach(i=>add(i,'food'));
@@ -846,7 +850,7 @@ function openSpot(k,K=[k]){const many=K.length>1;$('pin').classList.remove('foun
 function centerSpot(){const z=map.getZoom(),wide=innerWidth>=800,p=map.project(SPOT[spot].slice(0,2),z).add(wide?[-200,0]:[0,$('pin').offsetHeight/2]);map.panTo(map.unproject(p,z),{animate:!calm})}
 function keepSpot(){pinsDraw();if(!spot)return;const p=map.latLngToContainerPoint(SPOT[spot].slice(0,2)),q=map.getSize(),wide=innerWidth>=800;if(p.x<(wide?430:24)||p.x>q.x-24||p.y<24||p.y>q.y-(wide?24:$('pin').offsetHeight+24))centerSpot()}
 function closeSpot(){if(!spot&&$('pin').hidden)return;$('pin').classList.remove('found');spot='';$('pin').hidden=true;$('pin').innerHTML='';pinsDraw()}
-function mapBar(){const T=today();$('mapWeek').innerHTML=`<button class="day" data-md="" aria-pressed="${!mapDay}">All<small>days</small></button>`+DAYS.map(d=>`<button class="day${d.iso<T?' past':''}" data-md="${d.id}" aria-pressed="${mapDay===d.id}" aria-label="${d.long}">${d.iso===T?'Today':d.dow}<small>${d.n}</small></button>`).join('');
+function mapBar(){$('mapWeek').innerHTML=ahead().map(d=>`<button class="day" data-md="${d.id}" aria-pressed="${mapDay===d.id}" aria-label="${d.long}">${dayName(d)}<small>${d.n}</small></button>`).join('')+`<button class="day" data-md="" aria-pressed="${!mapDay}">All<small>days</small></button>`;
   $('layers').innerHTML=LAYERS.map(([k,t,c])=>`<button class="chip" data-lay="${k}" aria-pressed="${lay.has(k)}"><i style="background:${c}"></i>${t}</button>`).join('')+`<button class="chip" data-filt aria-pressed="${!!(area||kinds.size)}">Filter${area||kinds.size?' ('+(kinds.size+(area?1:0))+')':''}</button>`}
 function filterSheet(){const n=new Set(mapItems().map(x=>x.s)).size;sheet(`<h2 id="dlgT">Filter the map</h2><label>What kind?</label><div class="pickrow">${kindChips()}</div><label>Which area?</label><div class="pickrow">${areaChips()}</div><div class="end"><button class="btn line" data-clear>Clear</button><button class="btn" data-shut>Show ${n} place${n===1?'':'s'}</button></div>`)}
 function toArea(){if(!map)return;const L=area&&[...new Set(mapItems().map(x=>x.s))].map(k=>SPOT[k].slice(0,2));map.fitBounds(area?L.length?L:Object.keys(IN).filter(k=>IN[k]===area).map(k=>SPOT[k].slice(0,2)):HOME,{maxZoom:14,padding:[34,34],animate:!calm})}
@@ -899,8 +903,8 @@ function join(then){
   $('jf').onsubmit=e=>{e.preventDefault();const n=$('jn').value.trim().slice(0,20);if(!n){$('jn').focus();return}me={...me,n,c};ls.set('me',me);put('people/'+me.id,{n,c});shut();then?.()}}
 const named=fn=>{if(me.n&&S.people?.[me.id])fn();else if(me.n){put('people/'+me.id,{n:me.n,c:me.c??0});fn()}else join(fn)};
 function vote(id,v){named(()=>{const old=S.votes?.[id]?.[me.id]||0,nv=old===v?null:v,was=everyone(id);put(`votes/${id}/${me.id}`,nv);if(!was&&everyone(id))cheer(id)})}
-function daySheet(id,pre){named(()=>{const i=find(id),l=S.plan?.[id];let d=pre||l?.d||(day&&i.o[day]?day:tab==='on'&&i.o[evDay(onDay)]?evDay(onDay):DAYS.find(x=>i.o[x.id])?.id),k=l?.s??slotOf(i)(d);
-  const draw=()=>{sheet(`<h2 id="dlgT">${esc(i.t)}</h2><label>Which day?</label><div class="pickrow">${DAYS.map(x=>`<button class="opt" data-d="${x.id}" aria-pressed="${x.id===d}" ${i.o[x.id]?'':'disabled'}>${x.dow} ${x.n}<small>${i.o[x.id]?i.o[x.id]==='?'?'Check hours':esc(i.o[x.id]):'Doesn\u2019t fit'}</small></button>`).join('')}</div><label>When?</label><div class="pickrow">${SLOTS.map((x,n)=>`<button class="opt" data-s="${n}" aria-pressed="${n===k}">${x}</button>`).join('')}</div><div class="end"><button class="btn line" data-x>Cancel</button><button class="btn" data-ok>Lock it in</button></div>`)};draw();
+function daySheet(id,pre){named(()=>{const i=find(id),l=S.plan?.[id];const U=ahead();let d=pre||(U.some(x=>x.id===l?.d)?l.d:day&&tab!=='on'&&i.o[day]?day:tab==='on'&&i.o[evDay(onDay)]?evDay(onDay):U.find(x=>i.o[x.id])?.id||U[0].id),k=l?.s??slotOf(i)(d);
+  const draw=()=>{sheet(`<h2 id="dlgT">${esc(i.t)}</h2><label>Which day?</label><div class="pickrow">${U.map(x=>`<button class="opt" data-d="${x.id}" aria-pressed="${x.id===d}" ${i.o[x.id]?'':'disabled'}>${dayName(x)} ${x.n}<small>${i.o[x.id]?i.o[x.id]==='?'?'Check hours':esc(i.o[x.id]):'Doesn\u2019t fit'}</small></button>`).join('')}</div><label>When?</label><div class="pickrow">${SLOTS.map((x,n)=>`<button class="opt" data-s="${n}" aria-pressed="${n===k}">${x}</button>`).join('')}</div><div class="end"><button class="btn line" data-x>Cancel</button><button class="btn" data-ok>Lock it in</button></div>`)};draw();
   $('sheet').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.d){d=b.dataset.d;draw()}else if(b.dataset.s){k=+b.dataset.s;draw()}else if('x'in b.dataset){$('sheet').onclick=null;shut()}else if('ok'in b.dataset){$('sheet').onclick=null;shut();put('plan/'+id,{d,s:k,by:me.n,...(i.g===5?{t:i.t.slice(0,120)}:{}),...(l?.bk?{bk:l.bk}:{})});toast('Locked in')}}})}
 dlg.addEventListener('close',()=>{if(!dlg.open)$('sheet').onclick=null});
 function addSheet(){named(()=>{sheet(`<h2 id="dlgT">Add an idea</h2><form id="af"><label for="at">What should we do?</label><input type="text" id="at" maxlength="80"><label for="aw">Where? (optional)</label><input type="text" id="aw" maxlength="80"><label for="au">Link (optional)</label><input type="url" id="au" maxlength="300" placeholder="https://"><div class="end"><button type="button" class="btn line" id="ax">Cancel</button><button class="btn">Add it</button></div></form>`);

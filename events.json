@@ -3046,7 +3046,7 @@
 "2026-12-31",
 "2027-01-01"
 ],
-"s": "05:00",
+"s": "05:02",
 "e": "18:30",
 "lab": "Best by 11 AM",
 "p": "Henry Ford Museum, Dearborn",
@@ -3078,7 +3078,7 @@
 "d": [
 "2026-12-31"
 ],
-"s": "05:02",
+"s": "05:03",
 "e": "17:00",
 "lab": "Best by 11 AM",
 "p": "Detroit Institute of Arts",
@@ -3094,7 +3094,7 @@
 "d": [
 "2026-12-31"
 ],
-"s": "05:03",
+"s": "05:04",
 "e": "18:30",
 "lab": "Best by 11 AM",
 "p": "Just Play, Livonia",
@@ -3110,7 +3110,7 @@
 "d": [
 "2026-12-31"
 ],
-"s": "05:04",
+"s": "05:05",
 "e": "17:00",
 "lab": "Best by 11 AM",
 "p": "LEGOLAND Discovery Center, Auburn Hills",
@@ -3127,7 +3127,7 @@
 "2026-12-31",
 "2027-01-02"
 ],
-"s": "05:05",
+"s": "05:06",
 "e": "21:00",
 "lab": "Start at 3 PM",
 "p": "Detroit Zoo, Royal Oak",
@@ -3168,6 +3168,22 @@
 "k": "n",
 "u": "https://easternmarket.org/events/saturday-market/2027-01-02/",
 "n": "Browse the market early, then the Ford Piquette Plant when it opens at 10."
+},
+{
+"id": "ecomboa2ny",
+"t": "Combo: museum, deli, midnight at 7 PM",
+"d": [
+"2026-12-31"
+],
+"s": "05:00",
+"e": "21:00",
+"lab": "Best by 1 PM",
+"p": "Hands-On Museum, Ann Arbor",
+"m": 8,
+"c": "Museum tickets, lunch and $20 a car",
+"k": "h",
+"u": "https://annarborwithkids.com/events/new-years-eve-celtic-style",
+"n": "Hands-On Museum countdowns, Zingerman’s Deli before 4, then the Celtic party at the fairgrounds from 5. Dublin’s midnight is 7 PM here."
 }
 ]
 }
