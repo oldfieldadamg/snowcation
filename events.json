@@ -5,7 +5,8 @@
 "hike": "Dec 31: Friday looks mostly dry and in the low 40s, with a 20% chance of a stray rain or snow shower.",
 "boom": "Dec 31: Still listed as free, with small fireworks at 9 PM.",
 "riley": "Dec 31: Lists still disagree on the price. Two say $10 each, another says $20. No rental skates, just some to borrow.",
-"belle": "Dec 30: One guide says the old aquarium is closed Thursday and Friday, then open Saturday from 10 to 4."
+"belle": "Dec 30: One guide says the old aquarium is closed Thursday and Friday, then open Saturday from 10 to 4.",
+"frank": "Dec 31: Bronner’s is open 9 to 4 Thursday, closed Friday, and open 9 to 5:30 Saturday."
 },
 "events": [
 {
@@ -2710,6 +2711,38 @@
 "k": "n",
 "u": "https://www.oaklandcountymoms.com/weekend-events-metro-detroit-26719/",
 "n": "For ages 5 to 12. Ask if the yearly fee applies to a one-time visit."
+},
+{
+"id": "efrank31",
+"t": "Bronner’s, the giant Christmas store",
+"d": [
+"2026-12-31"
+],
+"s": "09:00",
+"e": "16:00",
+"p": "Bronner’s, Frankenmuth",
+"m": 90,
+"c": "Free to browse",
+"k": "hfnt",
+"u": "https://www.bronners.com/store-hours",
+"i": "frank",
+"n": "Closes early, at 4, on New Year’s Eve. Closed New Year’s Day."
+},
+{
+"id": "efrank2",
+"t": "Bronner’s, the giant Christmas store",
+"d": [
+"2027-01-02"
+],
+"s": "09:00",
+"e": "17:30",
+"p": "Bronner’s, Frankenmuth",
+"m": 90,
+"c": "Free to browse",
+"k": "hfnt",
+"u": "https://www.bronners.com/store-hours",
+"i": "frank",
+"n": "Shorter January hours start now. Paint-n-Go runs 10:30 to 4:30."
 }
 ]
 }
