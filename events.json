@@ -12,7 +12,14 @@
 "buddys": "Dec 31: Buddy’s takes groups of 8 or more. Call the one you pick to check seating and holiday hours.",
 "buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours.",
 "garage": "Dec 31: Open 11 to 8 Thursday and noon to 8 Friday.",
-"ford": "Dec 31: For car fans, there’s a hall of 22 race cars, a racer-building table and a pit crew challenge."
+"ford": "Goes well with: dinner at Ford’s Garage, then the Sonic Runway after dark. Car fans, look for the hall of 22 race cars.",
+"runway": "Goes well with: the Henry Ford Museum by day and dinner at Ford’s Garage.",
+"handson": "Goes well with: Zingerman’s Deli, which closes at 4, then Zingerman’s Bakehouse, which closes at 5.",
+"zoo": "Goes well with: skating at the outdoor rink in downtown Royal Oak first.",
+"rink": "Goes well with: the art museum, then lunch at Detroit Shipping Company.",
+"trees": "Goes well with: a day at Just Play in Livonia.",
+"brick": "Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
+"nite": "Goes well with: an early dinner at Zingerman’s Roadhouse."
 },
 "events": [
 {
@@ -3039,9 +3046,9 @@
 "2026-12-31",
 "2027-01-01"
 ],
-"s": "11:00",
+"s": "05:00",
 "e": "18:30",
-"lab": "Start by 11",
+"lab": "Best by 11 AM",
 "p": "Henry Ford Museum, Dearborn",
 "m": 35,
 "c": "Museum tickets plus dinner",
@@ -3055,9 +3062,9 @@
 "d": [
 "2026-12-31"
 ],
-"s": "11:00",
+"s": "05:01",
 "e": "17:00",
-"lab": "Start by 11",
+"lab": "Best by noon",
 "p": "Hands-On Museum, Ann Arbor",
 "m": 8,
 "c": "Museum tickets plus lunch",
@@ -3071,9 +3078,9 @@
 "d": [
 "2026-12-31"
 ],
-"s": "11:00",
+"s": "05:02",
 "e": "17:00",
-"lab": "Start at 11",
+"lab": "Best by 11 AM",
 "p": "Detroit Institute of Arts",
 "m": 45,
 "c": "Museum and skating tickets plus lunch",
@@ -3087,9 +3094,9 @@
 "d": [
 "2026-12-31"
 ],
-"s": "11:00",
+"s": "05:03",
 "e": "18:30",
-"lab": "Start by 11",
+"lab": "Best by 11 AM",
 "p": "Just Play, Livonia",
 "m": 30,
 "c": "Play tickets, then $15 a person",
@@ -3103,15 +3110,15 @@
 "d": [
 "2026-12-31"
 ],
-"s": "11:00",
+"s": "05:04",
 "e": "17:00",
-"lab": "Start by 11",
+"lab": "Best by 11 AM",
 "p": "LEGOLAND Discovery Center, Auburn Hills",
 "m": 55,
 "c": "Tickets for each, plus dinner",
 "k": "hnt",
 "u": "https://www.legolanddiscoverycenter.com/michigan/",
-"n": "LEGOLAND confetti at noon, SEA LIFE, then Rainforest Cafe, all at one mall. Check SEA LIFE and dinner hours."
+"n": "LEGOLAND, SEA LIFE, then Rainforest Cafe, all at one mall. Be inside by 11:45 for the noon confetti. Check hours."
 },
 {
 "id": "ecomboro",
@@ -3120,9 +3127,9 @@
 "2026-12-31",
 "2027-01-02"
 ],
-"s": "15:00",
+"s": "05:05",
 "e": "21:00",
-"lab": "Start around 3",
+"lab": "Start at 3 PM",
 "p": "Detroit Zoo, Royal Oak",
 "m": 50,
 "c": "Skating from $10, zoo $17 to $25 online",
@@ -3136,7 +3143,7 @@
 "d": [
 "2027-01-01"
 ],
-"s": "12:00",
+"s": "05:01",
 "e": "20:00",
 "lab": "Start at noon",
 "p": "Hands-On Museum, Ann Arbor",
@@ -3152,9 +3159,9 @@
 "d": [
 "2027-01-02"
 ],
-"s": "09:00",
+"s": "05:00",
 "e": "12:00",
-"lab": "Start by 9",
+"lab": "Start by 9 AM",
 "p": "Eastern Market, Detroit",
 "m": 50,
 "c": "Free market, $25 adults and $10 kids at the plant",
