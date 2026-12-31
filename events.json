@@ -1,8 +1,8 @@
 {
-"checked": "2026-12-31T06:55:32-05:00",
+"checked": "2026-12-31T12:00:20-05:00",
 "alerts": {
-"brighton": "Dec 30: 3 of 12 lifts and 4 of 25 runs open. Tickets are limited. Check today’s count before you go.",
-"hike": "Dec 31: Friday looks mostly dry and in the low 40s, with a 20% chance of a stray rain or snow shower.",
+"brighton": "Dec 31: Still 3 of 12 lifts and 4 of 25 runs open. Tickets are limited. Check the count before you go.",
+"hike": "Dec 31: Friday looks mostly cloudy and in the low 40s, with a 20% chance of a light shower in the morning.",
 "boom": "Dec 31: Still listed as free, with small fireworks at 9 PM.",
 "riley": "Dec 31: Lists still disagree on the price. Two say $10 each, another says $20. No rental skates, just some to borrow.",
 "belle": "Dec 30: One guide says the old aquarium is closed Thursday and Friday, then open Saturday from 10 to 4.",
@@ -19,7 +19,8 @@
 "rink": "Goes well with: the art museum, then lunch at Detroit Shipping Company.",
 "trees": "Goes well with: a day at Just Play in Livonia.",
 "brick": "Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
-"nite": "Goes well with: an early dinner at Zingerman’s Roadhouse."
+"nite": "Goes well with: an early dinner at Zingerman’s Roadhouse.",
+"igloo": "Dec 31: Bigalora’s last booking Thursday is 8:30 PM. It isn’t taking bookings for Friday."
 },
 "events": [
 {
@@ -161,7 +162,8 @@
 "2026-12-29",
 "2026-12-30",
 "2026-12-31",
-"2027-01-01"
+"2027-01-01",
+"2027-01-02"
 ],
 "s": "17:15",
 "e": "22:00",
@@ -978,7 +980,7 @@
 "c": "$16, under 2 free",
 "k": "hnt",
 "u": "https://annarborwithkids.com/events/hands-on-holidays-2027-01-01",
-"n": "Puppet shows at 1, 2 and 3.",
+"n": "Puppet shows at 1, 2 and 3. One list says it opens at 11, so check the time.",
 "i": "handson"
 },
 {
@@ -1731,7 +1733,7 @@
 "e": "22:00",
 "p": "Bloomfield Hills",
 "m": 55,
-"c": "Free entry, tubing $17 to $19",
+"c": "Free entry, tubing $17 to $19, skates $6 to $8",
 "k": "h",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
 "n": "Skating, a bunny slide and tubing. Book tubing ahead.",
@@ -2386,7 +2388,7 @@
 "e": "21:00",
 "p": "Dodge Park Ice Rink, Sterling Heights",
 "m": 65,
-"c": "Up to $5",
+"c": "$5, free for residents, skates $5",
 "k": "",
 "u": "https://www.sterlingheights.gov/calendar.aspx?view=list&year=2027&month=1&CID=0",
 "n": "Outdoors, so check the weather. A late one for little kids."
@@ -3184,6 +3186,53 @@
 "k": "h",
 "u": "https://annarborwithkids.com/events/new-years-eve-celtic-style",
 "n": "Hands-On Museum countdowns, Zingerman’s Deli before 4, then the Celtic party at the fairgrounds from 5. Dublin’s midnight is 7 PM here."
+},
+{
+"id": "emartius2",
+"t": "Skating at Campus Martius",
+"d": [
+"2027-01-01",
+"2027-01-02"
+],
+"s": "11:00",
+"e": "23:59",
+"p": "Downtown Detroit",
+"m": 50,
+"c": "$14 adults, $10 kids, $5 skates",
+"k": "h",
+"u": "https://downtowndetroit.org/news-insights/the-rink-at-campus-martius-park-presented-by-lexus-kicks-off-2026-27-season-nov-21-22/",
+"n": "Open until midnight both nights. Walk-up tickets are limited, so buy ahead.",
+"i": "rink"
+},
+{
+"id": "eholly",
+"t": "Ride the free Holly Trolley",
+"d": [
+"2027-01-02"
+],
+"s": "12:00",
+"e": "20:00",
+"p": "Downtown Detroit",
+"m": 50,
+"c": "Free",
+"k": "hft",
+"u": "https://littleguidedetroit.com/new-free-holiday-activities-in-downtown-detroit-for-families-in-2026/",
+"n": "Comes about every 15 minutes. It stops at the Campus Martius rink and the holiday market on Nick Gilbert Way."
+},
+{
+"id": "eschuler",
+"t": "Browse a big bookstore on New Year’s Day",
+"d": [
+"2027-01-01"
+],
+"s": "11:00",
+"e": "19:00",
+"p": "Schuler Books, Ann Arbor",
+"m": 8,
+"c": "Free to browse",
+"k": "fnt",
+"u": "https://annarborwithkids.com/articles/whats-open-closed-new-years-eve-new-years-day/",
+"n": "An easy indoor stop on a day when a lot of places are closed."
 }
 ]
 }
