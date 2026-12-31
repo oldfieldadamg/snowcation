@@ -6,7 +6,11 @@
 "boom": "Dec 31: Still listed as free, with small fireworks at 9 PM.",
 "riley": "Dec 31: Lists still disagree on the price. Two say $10 each, another says $20. No rental skates, just some to borrow.",
 "belle": "Dec 30: One guide says the old aquarium is closed Thursday and Friday, then open Saturday from 10 to 4.",
-"frank": "Dec 31: Bronner’s is open 9 to 4 Thursday, closed Friday, and open 9 to 5:30 Saturday."
+"frank": "Dec 31: Bronner’s is open 9 to 4 Thursday, closed Friday, and open 9 to 5:30 Saturday.",
+"bake": "Dec 31: Open 7 to 5 Thursday and 8 to 5 Friday.",
+"roadhouse": "Dec 31: For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
+"buddys": "Dec 31: Buddy’s takes groups of 8 or more. Call the one you pick to check seating and holiday hours.",
+"buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours."
 },
 "events": [
 {
@@ -2743,6 +2747,206 @@
 "u": "https://www.bronners.com/store-hours",
 "i": "frank",
 "n": "Shorter January hours start now. Paint-n-Go runs 10:30 to 4:30."
+},
+{
+"id": "ezing31",
+"t": "Zingerman’s bakery, coffee and candy",
+"d": [
+"2026-12-31"
+],
+"s": "07:00",
+"e": "17:00",
+"p": "Plaza Drive, Ann Arbor",
+"m": 12,
+"c": "Free to browse",
+"k": "fnt",
+"u": "https://www.zingermansbakehouse.com/contact/",
+"n": "The coffee bar, the candy shop and the creamery are steps away. Coffee and candy usually close at 4.",
+"i": "bake"
+},
+{
+"id": "ezing1",
+"t": "Zingerman’s bakery, coffee and candy",
+"d": [
+"2027-01-01"
+],
+"s": "08:00",
+"e": "17:00",
+"p": "Plaza Drive, Ann Arbor",
+"m": 12,
+"c": "Free to browse",
+"k": "fnt",
+"u": "https://www.zingermansbakehouse.com/contact/",
+"n": "The coffee bar, the candy shop and the creamery are steps away. Coffee and candy usually close at 4.",
+"i": "bake"
+},
+{
+"id": "ezing2",
+"t": "Zingerman’s bakery, coffee and candy",
+"d": [
+"2027-01-02"
+],
+"s": "07:00",
+"e": "19:00",
+"p": "Plaza Drive, Ann Arbor",
+"m": 12,
+"c": "Free to browse",
+"k": "fnt",
+"u": "https://www.zingermansbakehouse.com/contact/",
+"n": "The coffee bar, the candy shop and the creamery are steps away. Coffee and candy usually close at 4.",
+"i": "bake"
+},
+{
+"id": "elooney",
+"t": "Looney Tunes on the big screen",
+"d": [
+"2026-12-31"
+],
+"s": "13:00",
+"e": "14:15",
+"p": "Detroit Institute of Arts",
+"m": 45,
+"c": "With admission",
+"k": "nt",
+"u": "https://dia.org/events/new-years-eve-matinee-looney-tunes-classics?event_date=2026-12-31",
+"n": "An easy add after the puppet karaoke and noon countdown. About 75 minutes."
+},
+{
+"id": "epmover",
+"t": "Ride the People Mover",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "23:45",
+"p": "Downtown Detroit",
+"m": 50,
+"c": "Free",
+"k": "fnt",
+"u": "https://quarterdetroit.com/holidays/new-years-eve/?lang=en",
+"n": "A little train that loops above downtown, near the Campus Martius rink. Closed New Year’s Day."
+},
+{
+"id": "eship31",
+"t": "Detroit Shipping Company food hall",
+"d": [
+"2026-12-31",
+"2027-01-02"
+],
+"s": "12:00",
+"e": "23:59",
+"p": "Detroit Shipping Company, Detroit",
+"m": 47,
+"c": "Pay by the dish",
+"k": "n",
+"u": "https://www.detroitshippingcompany.com/",
+"n": "A food hall built from shipping containers. Everyone picks their own, so it’s easy for a big group. Go early with kids."
+},
+{
+"id": "eship1",
+"t": "Detroit Shipping Company food hall",
+"d": [
+"2027-01-01"
+],
+"s": "13:00",
+"e": "23:59",
+"p": "Detroit Shipping Company, Detroit",
+"m": 47,
+"c": "Pay by the dish",
+"k": "n",
+"u": "https://www.detroitshippingcompany.com/",
+"n": "A food hall built from shipping containers. One page says it opens at noon and another says 1."
+},
+{
+"id": "eking",
+"t": "Four stories of used books",
+"d": [
+"2026-12-31",
+"2027-01-02"
+],
+"s": "09:30",
+"e": "17:30",
+"p": "John K. King Books, Detroit",
+"m": 47,
+"c": "Free to browse",
+"k": "fn",
+"u": "https://www.johnkingbooksdetroit.com/contact-locations",
+"n": "A huge old bookstore downtown. No New Year’s hours are posted, so call before you drive."
+},
+{
+"id": "eeastern",
+"t": "Eastern Market on Saturday",
+"d": [
+"2027-01-02"
+],
+"s": "06:00",
+"e": "16:00",
+"p": "Eastern Market, Detroit",
+"m": 50,
+"c": "Free to browse",
+"k": "ft",
+"u": "https://easternmarket.org/events/saturday-market/2027-01-02/",
+"n": "All the sheds are open. Saturday is the big market day, and weekdays are mostly just the shops."
+},
+{
+"id": "emotown",
+"t": "Tour the Motown Museum",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "18:00",
+"p": "Motown Museum, Detroit",
+"m": 47,
+"c": "$25 adults, $21.50 ages 5 to 17",
+"k": "n",
+"u": "https://www.motownmuseum.org/event/tours-are-back/",
+"n": "Hitsville U.S.A. is giving tours again. They take an hour and can sell out, so book first. The last one starts at 5."
+},
+{
+"id": "ehistory",
+"t": "Walk the Streets of Old Detroit",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "17:00",
+"p": "Detroit Historical Museum",
+"m": 47,
+"c": "$15 adults, $8 ages 6 to 12, under 6 free",
+"k": "n",
+"u": "https://www.detroithistorical.org/visit/detroit-historical-museum",
+"n": "Old city streets rebuilt indoors, plus a car exhibit. Closed Thursday and Friday."
+},
+{
+"id": "edossin",
+"t": "Great Lakes ships on Belle Isle",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "17:00",
+"p": "Dossin Great Lakes Museum, Detroit",
+"m": 55,
+"c": "$5, under 6 free, plus a state park pass",
+"k": "n",
+"u": "https://www.detroithistorical.org/visit/dossin-great-lakes-museum",
+"n": "See a real pilot house and a racing boat. On the same island as the old aquarium. Closed Thursday and Friday."
+},
+{
+"id": "epiquette",
+"t": "Where the Model T was born",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "16:00",
+"p": "Ford Piquette Plant, Detroit",
+"m": 47,
+"c": "$25 adults, $10 ages 5 to 17, under 5 free",
+"k": "n",
+"u": "https://www.fordpiquetteplant.org/visit/",
+"n": "Ford’s early factory, now full of old cars. Closed Thursday and Friday."
 }
 ]
 }
