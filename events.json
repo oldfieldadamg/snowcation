@@ -3031,6 +3031,136 @@
 "k": "n",
 "u": "https://www.motorcities.org/locations/ypsilanti-automotive-heritage-museum",
 "n": "A small museum in Depot Town. No holiday hours are posted, so call first: (734) 482-5200."
+},
+{
+"id": "ecombocars",
+"t": "Combo: race cars, burgers, light tunnel",
+"d": [
+"2026-12-31",
+"2027-01-01"
+],
+"s": "11:00",
+"e": "18:30",
+"lab": "Start by 11",
+"p": "Henry Ford Museum, Dearborn",
+"m": 35,
+"c": "Museum tickets plus dinner",
+"k": "hl",
+"u": "https://www.thehenryford.org/visit/venues/henry-ford-museum-of-american-innovation/driven-to-win-racing-in-america",
+"n": "Henry Ford Museum, dinner at Ford’s Garage, then the free Sonic Runway after dark. All three are in Dearborn."
+},
+{
+"id": "ecomboa2",
+"t": "Combo: museum, deli, bakery",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "17:00",
+"lab": "Start by 11",
+"p": "Hands-On Museum, Ann Arbor",
+"m": 8,
+"c": "Museum tickets plus lunch",
+"k": "hnt",
+"u": "https://annarborwithkids.com/events/hands-on-holidays-2026-12-31",
+"n": "Hands-On Museum countdowns, Zingerman’s Deli before 4, then Zingerman’s Bakehouse before 5. The easy one."
+},
+{
+"id": "ecombodet",
+"t": "Combo: puppets, food hall, skating",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "17:00",
+"lab": "Start at 11",
+"p": "Detroit Institute of Arts",
+"m": 45,
+"c": "Museum and skating tickets plus lunch",
+"k": "h",
+"u": "https://dia.org/events/puppet-karaoke-detroit",
+"n": "Puppet karaoke and a noon countdown at the art museum, Detroit Shipping Company for lunch, then Campus Martius."
+},
+{
+"id": "ecomboplay",
+"t": "Combo: big slides, swim party, lit trees",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "18:30",
+"lab": "Start by 11",
+"p": "Just Play, Livonia",
+"m": 30,
+"c": "Play tickets, then $15 a person",
+"k": "hlt",
+"u": "https://littleguidedetroit.com/kid-friendly-new-years-eve-events-in-metro-detroit-2026/",
+"n": "Balloons at noon at Just Play, the Kirksey swim party at 3, then Plymouth’s Walk of Trees. Register for Kirksey first."
+},
+{
+"id": "ecombomall",
+"t": "Combo: Lego, aquarium, jungle dinner",
+"d": [
+"2026-12-31"
+],
+"s": "11:00",
+"e": "17:00",
+"lab": "Start by 11",
+"p": "LEGOLAND Discovery Center, Auburn Hills",
+"m": 55,
+"c": "Tickets for each, plus dinner",
+"k": "hnt",
+"u": "https://www.legolanddiscoverycenter.com/michigan/",
+"n": "LEGOLAND confetti at noon, SEA LIFE, then Rainforest Cafe, all at one mall. Check SEA LIFE and dinner hours."
+},
+{
+"id": "ecomboro",
+"t": "Combo: outdoor rink and zoo lights",
+"d": [
+"2026-12-31",
+"2027-01-02"
+],
+"s": "15:00",
+"e": "21:00",
+"lab": "Start around 3",
+"p": "Detroit Zoo, Royal Oak",
+"m": 50,
+"c": "Skating from $10, zoo $17 to $25 online",
+"k": "hl",
+"u": "https://www.therinkatroyaloak.com/rink-hours",
+"n": "Skate in downtown Royal Oak, then see Wild Lights from 5. Both are in Royal Oak. Buy zoo tickets first."
+},
+{
+"id": "ecombofri",
+"t": "Combo: museum, barbecue, speedway lights",
+"d": [
+"2027-01-01"
+],
+"s": "12:00",
+"e": "20:00",
+"lab": "Start at noon",
+"p": "Hands-On Museum, Ann Arbor",
+"m": 8,
+"c": "Museum tickets, dinner and $37 a car",
+"k": "hl",
+"u": "https://www.ticketsignup.io/w/NiteLitesshow",
+"n": "Hands-On Museum, an early dinner at Zingerman’s Roadhouse, then 6.5 miles of lights at the speedway from 5:30."
+},
+{
+"id": "ecombosat",
+"t": "Combo: Eastern Market and the Model T",
+"d": [
+"2027-01-02"
+],
+"s": "09:00",
+"e": "12:00",
+"lab": "Start by 9",
+"p": "Eastern Market, Detroit",
+"m": 50,
+"c": "Free market, $25 adults and $10 kids at the plant",
+"k": "n",
+"u": "https://easternmarket.org/events/saturday-market/2027-01-02/",
+"n": "Browse the market early, then the Ford Piquette Plant when it opens at 10."
 }
 ]
 }
