@@ -1,5 +1,5 @@
 {
-"checked": "2027-01-01T10:56:44-05:00",
+"checked": "2027-01-01T11:12:03-05:00",
 "alerts": {
 "brighton": "Dec 31: 3 of 12 lifts and 4 of 25 runs were open. No new count is up yet for Friday, so check before you go. Tickets are limited.",
 "hike": "Jan 1: Some sun, then clouds, with a high near 43. Mostly dry, with a small chance of sprinkles or flurries late in the day.",
@@ -1002,7 +1002,8 @@
 "c": "Free with a state park pass, $17 there",
 "k": "hf",
 "u": "https://annarborwithkids.com/events/first-day-hike",
-"i": "hike"
+"i": "hike",
+"n": "It’s 5 miles, with an easy way out at 2.5, so it’s long for little legs. Meet at the Kent Lake Beach lot by 12:45."
 },
 {
 "id": "einn1",
@@ -3471,7 +3472,7 @@
 "c": "State park pass, then ice cream",
 "k": "hlf",
 "u": "https://annarborwithkids.com/events/first-day-hike",
-"n": "The hike runs 1 to 3. Washtenaw Dairy is open until 6, and the Walk of Trees in Plymouth is free after dark."
+"n": "The hike starts at 1 and is long: 5 miles, or 2.5 if you leave early. Washtenaw Dairy is open until 6, then the trees in Plymouth."
 }
 ]
 }
