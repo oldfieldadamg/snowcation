@@ -1,5 +1,5 @@
 {
-"checked": "2027-01-01T11:12:03-05:00",
+"checked": "2027-01-01T11:38:37-05:00",
 "alerts": {
 "brighton": "Dec 31: 3 of 12 lifts and 4 of 25 runs were open. No new count is up yet for Friday, so check before you go. Tickets are limited.",
 "hike": "Jan 1: Some sun, then clouds, with a high near 43. Mostly dry, with a small chance of sprinkles or flurries late in the day.",
@@ -24,7 +24,10 @@
 "dairy": "Jan 1: Open 8 to 6 today.",
 "pizzahouse": "Jan 1: Listed as open today with regular hours.",
 "peppa": "Jan 1: Open 10 to 5 today, last entry 3:30.",
-"rain": "Jan 1: The mall closes at 6 today. Fridays here usually run 11 to 9, so call to be sure: (248) 333-0280."
+"rain": "Jan 1: The mall closes at 6 today. Fridays here usually run 11 to 9, so call to be sure: (248) 333-0280.",
+"shrek": "Jan 1: The dome is showing college football today, not Shrek. Shrek is listed for Saturday morning, but check the time and seats on its site.",
+"maze": "Jan 1: Closed today. Regular Saturday hours are 10 to 4.",
+"oac": "Jan 1: Closed today. Open Saturday from 9:30 to 4, with an indoor snowball fight at 10:30 and 1:30."
 },
 "events": [
 {
@@ -1384,7 +1387,7 @@
 "c": "$7 adults, $5 ages 2 to 12",
 "k": "nt",
 "u": "https://www.michigan.gov/oac",
-"n": "There’s a 35-foot tree to climb through too. Closed Thursday and Friday.",
+"n": "There’s a 35-foot tree to climb through too. Saturday has an indoor snowball fight at 10:30 and 1:30. Closed New Year’s Day.",
 "i": "oac"
 },
 {
@@ -3473,6 +3476,36 @@
 "k": "hlf",
 "u": "https://annarborwithkids.com/events/first-day-hike",
 "n": "The hike starts at 1 and is long: 5 miles, or 2.5 if you leave early. Washtenaw Dairy is open until 6, then the trees in Plymouth."
+},
+{
+"id": "eslick1",
+"t": "Giant indoor slides",
+"d": [
+"2027-01-01"
+],
+"s": "13:00",
+"e": "21:00",
+"p": "Slick City, Troy",
+"m": 55,
+"c": "$27.99 for 90 minutes, from $14.99 under 4",
+"k": "nt",
+"u": "https://slickcity.com/mi-troy/calendar/",
+"n": "The big slides are for ages 4 and up. Ages 5 and under get their own play area. Socks are $3.99."
+},
+{
+"id": "eslick2",
+"t": "Giant indoor slides",
+"d": [
+"2027-01-02"
+],
+"s": "10:00",
+"e": "21:00",
+"p": "Slick City, Troy",
+"m": 55,
+"c": "$27.99 for 90 minutes, from $14.99 under 4",
+"k": "nt",
+"u": "https://slickcity.com/mi-troy/calendar/",
+"n": "The big slides are for ages 4 and up. Ages 5 and under get their own play area. Socks are $3.99."
 }
 ]
 }
