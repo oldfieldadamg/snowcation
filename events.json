@@ -1,5 +1,5 @@
 {
-"checked": "2027-01-01T06:59:27-05:00",
+"checked": "2027-01-01T10:56:44-05:00",
 "alerts": {
 "brighton": "Dec 31: 3 of 12 lifts and 4 of 25 runs were open. No new count is up yet for Friday, so check before you go. Tickets are limited.",
 "hike": "Jan 1: Some sun, then clouds, with a high near 43. Mostly dry, with a small chance of sprinkles or flurries late in the day.",
@@ -9,20 +9,22 @@
 "roadhouse": "Jan 1: Open 9 AM to 10 PM today. For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
 "buddys": "Dec 31: Buddy’s takes groups of 8 or more. Call the one you pick to check seating and holiday hours.",
 "buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours.",
-"garage": "Dec 31: Open noon to 8 Friday.",
-"ford": "Goes well with: dinner at Ford’s Garage, then the Sonic Runway after dark. Car fans, look for the hall of 22 race cars.",
+"garage": "Jan 1: Open noon to 8 today. To ask about a big table, call (313) 752-3673.",
+"ford": "Jan 1: Open 9:30 to 5 today. Goes well with: dinner at Ford’s Garage, then the Sonic Runway after dark. Car fans, look for the hall of 22 race cars.",
 "runway": "Goes well with: the Henry Ford Museum by day and dinner at Ford’s Garage.",
 "handson": "Goes well with: Zingerman’s Deli, then Zingerman’s Bakehouse. On Friday the deli closes at 4 and the bakehouse at 5.",
-"zoo": "Goes well with: skating at the outdoor rink in downtown Royal Oak first.",
-"rink": "Goes well with: the art museum, then lunch at Detroit Shipping Company.",
-"trees": "Goes well with: a day at Just Play in Livonia.",
-"brick": "Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
+"zoo": "Jan 1: The zoo is closed today. On Saturday it goes well with skating in downtown Royal Oak first.",
+"rink": "Jan 1: Open 11 to midnight today. On Saturday it closes from 1 to 4 for a private event. The art museum is closed today.",
+"trees": "Jan 1: The trees are up through Monday. Goes well with: a First Day Hike and a stop at Washtenaw Dairy.",
+"brick": "Jan 1: Open 10 to 5 today, last entry 3:30. Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
 "nite": "Goes well with: an early dinner at Zingerman’s Roadhouse.",
 "igloo": "Jan 1: Bigalora is listed as open today, but it isn’t taking bookings.",
 "tube": "Jan 1: Closed today. Saturday hours are noon to 10. Book tubing ahead.",
 "deli": "Jan 1: Open 11 to 4 today.",
 "dairy": "Jan 1: Open 8 to 6 today.",
-"pizzahouse": "Jan 1: Listed as open today with regular hours."
+"pizzahouse": "Jan 1: Listed as open today with regular hours.",
+"peppa": "Jan 1: Open 10 to 5 today, last entry 3:30.",
+"rain": "Jan 1: The mall closes at 6 today. Fridays here usually run 11 to 9, so call to be sure: (248) 333-0280."
 },
 "events": [
 {
@@ -52,7 +54,8 @@
 "2026-12-29",
 "2026-12-30",
 "2026-12-31",
-"2027-01-01"
+"2027-01-01",
+"2027-01-02"
 ],
 "s": "17:15",
 "e": "22:00",
@@ -60,8 +63,8 @@
 "m": 35,
 "c": "Free",
 "k": "hlft",
-"u": "https://littleguidedetroit.com/map/9-free-holiday-light-displays-festive-places-to-visit-in-metro-detroit-with-kids-2026/",
-"n": "A 150-foot light tunnel that reacts to noise.",
+"u": "https://dearborn.gov/Explore/Events/wanderlights",
+"n": "A 150-foot light tunnel that reacts to noise, plus a light show every hour.",
 "lab": "After dark",
 "i": "runway"
 },
@@ -73,16 +76,17 @@
 "2026-12-29",
 "2026-12-30",
 "2026-12-31",
-"2027-01-01"
+"2027-01-01",
+"2027-01-02"
 ],
 "s": "17:15",
 "e": "22:00",
 "p": "Kellogg Park, Plymouth",
 "m": 25,
-"c": "Check the price",
-"k": "hlt",
-"u": "https://littleguidedetroit.com/map/9-free-holiday-light-displays-festive-places-to-visit-in-metro-detroit-with-kids-2026/",
-"n": "Dozens of trees, each with its own theme.",
+"c": "Free",
+"k": "hflt",
+"u": "https://business.plymouthmich.org/communityevents/Details/walk-of-trees-2026-1949348?sourceTypeId=Website",
+"n": "Dozens of trees, each with its own theme. Open around the clock.",
 "lab": "After dark",
 "i": "trees"
 },
@@ -252,13 +256,13 @@
 "2027-01-02"
 ],
 "s": "10:00",
-"e": "18:00",
+"e": "17:00",
 "p": "SEA LIFE, Auburn Hills",
 "m": 55,
 "c": "With admission",
 "k": "hnt",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Follow the elf through the aquarium. Check New Year’s hours."
+"n": "Follow the elf through the aquarium. Friday hours are 10 to 5, with last entry at 4. Saturday runs until 6."
 },
 {
 "id": "ecran",
@@ -2425,7 +2429,7 @@
 "c": "$10 to $12, skates $5",
 "k": "h",
 "u": "https://www.therinkatroyaloak.com/rink-hours",
-"n": "It’s $12 after 5 and on weekends. Kids’ rental skates start at size 9. Weather can change the hours."
+"n": "Lists put Friday’s opening at 11, noon or 2, so check first. It’s $12 after 5 and on weekends. Kids’ rental skates start at size 9."
 },
 {
 "id": "emaybury",
@@ -3052,13 +3056,13 @@
 ],
 "s": "05:02",
 "e": "18:30",
-"lab": "Best by 11 AM",
+"lab": "Start by 1 PM",
 "p": "Henry Ford Museum, Dearborn",
 "m": 35,
 "c": "Museum tickets plus dinner",
 "k": "hl",
 "u": "https://www.thehenryford.org/visit/venues/henry-ford-museum-of-american-innovation/driven-to-win-racing-in-america",
-"n": "Henry Ford Museum, dinner at Ford’s Garage, then the free Sonic Runway after dark. All three are in Dearborn."
+"n": "Henry Ford Museum until 5, dinner at Ford’s Garage before it closes at 8, then the free Sonic Runway. All three are in Dearborn."
 },
 {
 "id": "ecomboa2",
@@ -3203,7 +3207,7 @@
 "c": "$14 adults, $10 kids, $5 skates",
 "k": "h",
 "u": "https://downtowndetroit.org/news-insights/the-rink-at-campus-martius-park-presented-by-lexus-kicks-off-2026-27-season-nov-21-22/",
-"n": "Open until midnight both nights. Walk-up tickets are limited, so buy ahead.",
+"n": "Open until midnight, but closed Saturday from 1 to 4 for a private event. Walk-up tickets are limited, so buy ahead.",
 "i": "rink"
 },
 {
@@ -3373,6 +3377,101 @@
 "k": "n",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
 "n": "For ages 5 to 12, so the grown-ups get a break. Ask about open spots first."
+},
+{
+"id": "epolar",
+"t": "The Polar Express in 3D, last day",
+"d": [
+"2027-01-01"
+],
+"s": "10:00",
+"e": "17:00",
+"lab": "Check showtimes",
+"p": "Henry Ford Museum, Dearborn",
+"m": 35,
+"c": "$11 adults, $8.50 kids 11 and under",
+"k": "hnt",
+"u": "https://www.thehenryford.org/visit/giant-screen-experience/films/",
+"n": "On the giant screen at the museum. Showtimes are on its site."
+},
+{
+"id": "elodge1",
+"t": "Holiday market and a heated tent",
+"d": [
+"2027-01-01"
+],
+"s": "11:00",
+"e": "18:00",
+"p": "Cadillac Square, Detroit",
+"m": 50,
+"c": "Free to browse",
+"k": "hf",
+"u": "https://downtowndetroit.org/event/downtown-detroit-markets-the-cadillac-lodge/2027-01-01/",
+"n": "Little shops with toys and kids’ books, next to the Campus Martius rink."
+},
+{
+"id": "elego1",
+"i": "brick",
+"t": "LEGOLAND Discovery Center",
+"d": [
+"2027-01-01"
+],
+"s": "10:00",
+"e": "17:00",
+"p": "Great Lakes Crossing, Auburn Hills",
+"m": 55,
+"c": "Check the price",
+"k": "nt",
+"u": "https://www.legolanddiscoverycenter.com/michigan/plan-your-day/before-you-visit/opening-times/",
+"n": "Last entry is 3:30. SEA LIFE and Peppa Pig are in the same mall, and both close at 5 too."
+},
+{
+"id": "ecombomall1",
+"t": "Combo: Lego, aquarium, two light shows",
+"d": [
+"2027-01-01"
+],
+"s": "05:03",
+"e": "18:30",
+"lab": "Start by 1 PM",
+"p": "Great Lakes Crossing, Auburn Hills",
+"m": 55,
+"c": "Tickets for each, plus dinner. The lights are free.",
+"k": "hlt",
+"u": "https://www.legolanddiscoverycenter.com/michigan/plan-your-day/before-you-visit/opening-times/",
+"n": "LEGOLAND, then SEA LIFE before 4. Next, Innovation Hills from 5 to 8 and the lights on Main Street in Rochester."
+},
+{
+"id": "ecombodet1",
+"t": "Combo: food hall, skating, city lights",
+"d": [
+"2027-01-01"
+],
+"s": "05:04",
+"e": "19:00",
+"lab": "Start at 1 PM",
+"p": "Detroit Shipping Company, Detroit",
+"m": 47,
+"c": "Lunch, then $14 adults, $10 kids, $5 skates",
+"k": "hl",
+"u": "https://downtowndetroit.org/experience-downtown/things-to-do/the-rink/",
+"n": "Lunch at 1, the heated market tent before 6, skating at Campus Martius, then the free lights at Beacon Park."
+},
+{
+"id": "ecombohike",
+"t": "Combo: winter hike, ice cream, lit trees",
+"d": [
+"2027-01-01"
+],
+"s": "05:05",
+"e": "18:00",
+"lab": "Start at 1 PM",
+"p": "Island Lake, Brighton",
+"m": 25,
+"c": "State park pass, then ice cream",
+"k": "hlf",
+"u": "https://annarborwithkids.com/events/first-day-hike",
+"n": "The hike runs 1 to 3. Washtenaw Dairy is open until 6, and the Walk of Trees in Plymouth is free after dark."
 }
 ]
 }
