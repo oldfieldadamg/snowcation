@@ -1,28 +1,28 @@
 {
-"checked": "2026-12-31T15:53:01-05:00",
+"checked": "2027-01-01T06:59:27-05:00",
 "alerts": {
-"brighton": "Dec 31: Still 3 of 12 lifts and 4 of 25 runs open. Tickets are limited. Check the count before you go.",
-"hike": "Dec 31: Friday looks partly sunny, with a high near 43.",
-"boom": "Dec 31: Kids’ night runs 4 to 8:30, then the kids’ ball drop and fireworks at 9. The big fireworks are at midnight.",
-"riley": "Dec 31: Still on for 7:30 tonight. Lists disagree on the price, $10 or $20 each. To ask, call (248) 474-5500. No rental skates, just some to borrow.",
-"belle": "Dec 30: One guide says the old aquarium is closed Thursday and Friday, then open Saturday from 10 to 4.",
-"frank": "Dec 31: Bronner’s is open 9 to 4 Thursday, closed Friday, and open 9 to 5:30 Saturday.",
-"bake": "Dec 31: Open 7 to 5 Thursday and 8 to 5 Friday.",
-"roadhouse": "Dec 31: Open until 9 tonight and 9 AM to 10 PM Friday. For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
+"brighton": "Dec 31: 3 of 12 lifts and 4 of 25 runs were open. No new count is up yet for Friday, so check before you go. Tickets are limited.",
+"hike": "Jan 1: Some sun, then clouds, with a high near 43. Mostly dry, with a small chance of sprinkles or flurries late in the day.",
+"belle": "Dec 30: One guide says the old aquarium is closed Friday, then open Saturday from 10 to 4.",
+"frank": "Dec 31: Bronner’s is closed Friday and open 9 to 5:30 Saturday.",
+"bake": "Dec 31: Open 8 to 5 Friday.",
+"roadhouse": "Jan 1: Open 9 AM to 10 PM today. For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
 "buddys": "Dec 31: Buddy’s takes groups of 8 or more. Call the one you pick to check seating and holiday hours.",
 "buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours.",
-"garage": "Dec 31: Open 11 to 8 Thursday and noon to 8 Friday.",
+"garage": "Dec 31: Open noon to 8 Friday.",
 "ford": "Goes well with: dinner at Ford’s Garage, then the Sonic Runway after dark. Car fans, look for the hall of 22 race cars.",
 "runway": "Goes well with: the Henry Ford Museum by day and dinner at Ford’s Garage.",
-"handson": "Goes well with: Zingerman’s Deli, which closes at 4, then Zingerman’s Bakehouse, which closes at 5.",
+"handson": "Goes well with: Zingerman’s Deli, then Zingerman’s Bakehouse. On Friday the deli closes at 4 and the bakehouse at 5.",
 "zoo": "Goes well with: skating at the outdoor rink in downtown Royal Oak first.",
 "rink": "Goes well with: the art museum, then lunch at Detroit Shipping Company.",
 "trees": "Goes well with: a day at Just Play in Livonia.",
 "brick": "Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
 "nite": "Goes well with: an early dinner at Zingerman’s Roadhouse.",
-"igloo": "Dec 31: Bigalora’s last booking Thursday is 8:30 PM. It isn’t taking bookings for Friday.",
-"celtic": "Dec 31: Mostly cloudy tonight, then clearing. It drops to about 27, so bundle up.",
-"tube": "Dec 31: The county says it’s closed Thursday and Friday. Saturday hours are noon to 10. Book tubing ahead."
+"igloo": "Jan 1: Bigalora is listed as open today, but it isn’t taking bookings.",
+"tube": "Jan 1: Closed today. Saturday hours are noon to 10. Book tubing ahead.",
+"deli": "Jan 1: Open 11 to 4 today.",
+"dairy": "Jan 1: Open 8 to 6 today.",
+"pizzahouse": "Jan 1: Listed as open today with regular hours."
 },
 "events": [
 {
@@ -1089,8 +1089,8 @@
 "m": 35,
 "c": "With museum admission",
 "k": "n",
-"u": "https://littleguidedetroit.com/things-to-do-with-toddlers-preschoolers-in-metro-detroit-this-week-december-28-january-1/",
-"n": "NASA’s Artemis rockets in bricks, with tables to build your own. One list ends it Friday, so check before Saturday."
+"u": "https://www.thehenryford.org/visit/things-to-do/calendar/artemis-adventure-with-lego-bricks",
+"n": "NASA’s Artemis rockets in bricks, with tables to build your own. It runs through Sunday."
 },
 {
 "id": "evanh",
@@ -2651,7 +2651,7 @@
 "c": "Free",
 "k": "fn",
 "u": "https://www.stahlsauto.com/visit/",
-"n": "Call first to be sure it’s open on the holiday weekend."
+"n": "Kids can sit in some of the cars. One January guide lists this Saturday, but call first to be sure it’s open."
 },
 {
 "id": "eaquarium",
@@ -3358,6 +3358,21 @@
 "k": "hn",
 "u": "https://metrodetroitmommy.com/metro-detroit-family-new-years-eve-events/?eID=16940",
 "n": "To book, call (248) 852-9100."
+},
+{
+"id": "egabby",
+"t": "Gabby’s Dollhouse art morning",
+"d": [
+"2027-01-02"
+],
+"s": "09:00",
+"e": "12:00",
+"p": "KidCreate Studio, Wixom",
+"m": 33,
+"c": "Check the price",
+"k": "n",
+"u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
+"n": "For ages 5 to 12, so the grown-ups get a break. Ask about open spots first."
 }
 ]
 }
