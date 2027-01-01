@@ -1,8 +1,8 @@
 {
-"checked": "2027-01-01T11:38:37-05:00",
+"checked": "2027-01-01T11:50:19-05:00",
 "alerts": {
-"brighton": "Dec 31: 3 of 12 lifts and 4 of 25 runs were open. No new count is up yet for Friday, so check before you go. Tickets are limited.",
-"hike": "Jan 1: Some sun, then clouds, with a high near 43. Mostly dry, with a small chance of sprinkles or flurries late in the day.",
+"brighton": "Jan 1: 3 of 12 lifts and 6 of 26 runs are open. Tickets are limited, so buy before you drive.",
+"hike": "Jan 1: Mostly cloudy with a high near 43 and light wind. No rain or snow in the latest forecast.",
 "belle": "Dec 30: One guide says the old aquarium is closed Friday, then open Saturday from 10 to 4.",
 "frank": "Dec 31: Bronner’s is closed Friday and open 9 to 5:30 Saturday.",
 "bake": "Dec 31: Open 8 to 5 Friday.",
@@ -13,7 +13,7 @@
 "ford": "Jan 1: Open 9:30 to 5 today. Goes well with: dinner at Ford’s Garage, then the Sonic Runway after dark. Car fans, look for the hall of 22 race cars.",
 "runway": "Goes well with: the Henry Ford Museum by day and dinner at Ford’s Garage.",
 "handson": "Goes well with: Zingerman’s Deli, then Zingerman’s Bakehouse. On Friday the deli closes at 4 and the bakehouse at 5.",
-"zoo": "Jan 1: The zoo is closed today. On Saturday it goes well with skating in downtown Royal Oak first.",
+"zoo": "Jan 1: The zoo is closed today. Wild Lights has two nights left, Saturday and Sunday. On Saturday it goes well with skating in downtown Royal Oak first.",
 "rink": "Jan 1: Open 11 to midnight today. On Saturday it closes from 1 to 4 for a private event. The art museum is closed today.",
 "trees": "Jan 1: The trees are up through Monday. Goes well with: a First Day Hike and a stop at Washtenaw Dairy.",
 "brick": "Jan 1: Open 10 to 5 today, last entry 3:30. Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
@@ -25,7 +25,7 @@
 "pizzahouse": "Jan 1: Listed as open today with regular hours.",
 "peppa": "Jan 1: Open 10 to 5 today, last entry 3:30.",
 "rain": "Jan 1: The mall closes at 6 today. Fridays here usually run 11 to 9, so call to be sure: (248) 333-0280.",
-"shrek": "Jan 1: The dome is showing college football today, not Shrek. Shrek is listed for Saturday morning, but check the time and seats on its site.",
+"shrek": "Jan 1: The dome is showing college football today, not Shrek. Saturday has a 10:30 AM show on its site. Check for seats before you plan on it.",
 "maze": "Jan 1: Closed today. Regular Saturday hours are 10 to 4.",
 "oac": "Jan 1: Closed today. Open Saturday from 9:30 to 4, with an indoor snowball fight at 10:30 and 1:30."
 },
@@ -1259,7 +1259,8 @@
 "c": "$17 to $25 online, $27 at the gate, $8 parking",
 "k": "hl",
 "u": "https://detroitzoo.org/",
-"i": "zoo"
+"i": "zoo",
+"n": "Next to last night. The zoo’s page lists both 9 and 10:30 as closing time, so plan on 9."
 },
 {
 "id": "ezooday",
@@ -1352,7 +1353,7 @@
 "c": "Free, skates $3 to $5",
 "k": "ft",
 "u": "https://littleguidedetroit.com/top-things-to-do-in-january-with-kids-in-metro-detroit-2027/",
-"n": "Weather permitting."
+"n": "Closed New Year’s Day. Warm days can close the ice, and Saturday will be near 41, so check before you drive."
 },
 {
 "id": "ebelle",
@@ -2401,7 +2402,7 @@
 "c": "$5, free for residents, skates $5",
 "k": "",
 "u": "https://www.sterlingheights.gov/calendar.aspx?view=list&year=2027&month=1&CID=0",
-"n": "Outdoors, so check the weather. A late one for little kids."
+"n": "Outdoors, so check the weather. A late one for little kids, but the rink opens at 11 AM."
 },
 {
 "id": "ebabygroup",
@@ -3506,6 +3507,37 @@
 "k": "nt",
 "u": "https://slickcity.com/mi-troy/calendar/",
 "n": "The big slides are for ages 4 and up. Ages 5 and under get their own play area. Socks are $3.99."
+},
+{
+"id": "eshrek2",
+"t": "Shrek inside the dome",
+"d": [
+"2027-01-02"
+],
+"s": "10:30",
+"e": "12:30",
+"p": "Cosm Detroit, Cadillac Square",
+"m": 50,
+"c": "Check the price",
+"k": "snt",
+"u": "https://www.cosm.com/detroit/events/shrek-in-shared-reality-det-2027-01-02-1030",
+"n": "Seats may be tight. Resale sites were asking over $200 each, so look on Cosm’s own site first.",
+"i": "shrek"
+},
+{
+"id": "edodgeday",
+"t": "Outdoor rink in Sterling Heights",
+"d": [
+"2027-01-02"
+],
+"s": "11:00",
+"e": "22:00",
+"p": "Dodge Park Ice Rink, Sterling Heights",
+"m": 65,
+"c": "$5, free for residents, skates $5",
+"k": "h",
+"u": "https://www.sterlingheights.gov/1650/Dodge-Park-Ice-Rink",
+"n": "Closed New Year’s Day. Warm days can close the ice, so call the rink line first: (586) 446-2711."
 }
 ]
 }
