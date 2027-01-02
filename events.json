@@ -1,33 +1,28 @@
 {
-"checked": "2027-01-01T15:59:19-05:00",
+"checked": "2027-01-02T06:54:07-05:00",
 "alerts": {
-"brighton": "Jan 1: 3 of 12 lifts and 6 of 26 runs are open. Friday night skiing is listed until 10. Tickets are limited, so buy before you drive.",
-"hike": "Jan 1: About 28 tonight. Saturday looks mostly sunny, near 40, with light wind and no snow in the forecast.",
-"belle": "Dec 30: One guide says the old aquarium is closed Friday, then open Saturday from 10 to 4.",
-"frank": "Jan 1: Bronner’s is closed today and open 9 to 5:30 Saturday.",
-"bake": "Jan 1: Open until 5 today, then 7 to 7 Saturday.",
-"roadhouse": "Jan 1: Open 9 AM to 10 PM today. For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
+"brighton": "Jan 2: No lift count is up yet this morning. On Friday, 3 of 12 lifts and 6 of 26 runs were open. Tickets are limited, so buy before you drive.",
+"hike": "Jan 2: Partly sunny and near 40, with light wind and no rain or snow in the forecast. About 24 tonight.",
+"belle": "Dec 30: One guide says the old aquarium is open Saturday from 10 to 4.",
+"frank": "Jan 2: Bronner’s is open 9 to 5:30 today.",
+"bake": "Jan 2: Open 7 to 7 today.",
+"roadhouse": "For a big group, book ahead at (734) 663-3663. Parties of 5 or more need a credit card.",
 "buddys": "Dec 31: Buddy’s takes groups of 8 or more. Call the one you pick to check seating and holiday hours.",
 "buddya": "Dec 31: Buddy’s takes groups of 8 or more. Call to check seating and holiday hours.",
-"garage": "Jan 1: Open noon to 8 today. To ask about a big table, call (313) 752-3673.",
-"ford": "Jan 1: Open 9:30 to 5 today. Goes well with: dinner at Ford’s Garage, then the Sonic Runway after dark. Car fans, look for the hall of 22 race cars.",
+"garage": "To ask about a big table, call (313) 752-3673.",
+"ford": "Jan 2: Open 9:30 to 5 today. Goes well with: dinner at Ford’s Garage, then the Sonic Runway after dark. Car fans, look for the hall of 22 race cars.",
 "runway": "Goes well with: the Henry Ford Museum by day and dinner at Ford’s Garage.",
-"handson": "Jan 1: Open until 5 today, then 10 to 5 Saturday. Goes well with: Zingerman’s Deli, then Zingerman’s Bakehouse.",
-"zoo": "Jan 1: The zoo is closed today. Wild Lights has two nights left, Saturday and Sunday. On Saturday it goes well with skating in downtown Royal Oak first.",
-"rink": "Jan 1: Open 11 to midnight today. On Saturday it closes from 1 to 4 for a private event. The art museum is closed today.",
-"trees": "Jan 1: The trees are up through Monday. Goes well with: a First Day Hike and a stop at Washtenaw Dairy.",
-"brick": "Jan 1: Open 10 to 5 today, last entry 3:30. Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
+"handson": "Jan 2: Open 10 to 5 today. Goes well with: Zingerman’s Deli, then Zingerman’s Bakehouse.",
+"zoo": "Jan 2: The zoo is open again today. Wild Lights has two nights left, tonight and Sunday. Tonight it goes well with skating in downtown Royal Oak first.",
+"rink": "Jan 2: Closed from 1 to 4 today for a private event, then open until midnight.",
+"trees": "Jan 2: The trees are up through Monday. Goes well with: a stop at Washtenaw Dairy.",
+"brick": "Goes well with: SEA LIFE and Rainforest Cafe in the same mall.",
 "nite": "Goes well with: an early dinner at Zingerman’s Roadhouse.",
-"igloo": "Jan 1: Bigalora is listed as open today, but it isn’t taking bookings.",
-"tube": "Jan 1: Closed today. Saturday hours are noon to 10. Book tubing ahead.",
-"deli": "Jan 1: Closed for the day at 4.",
-"dairy": "Jan 1: Open 8 to 6 today.",
-"pizzahouse": "Jan 1: Listed as open today with regular hours.",
-"peppa": "Jan 1: Open 10 to 5 today, last entry 3:30.",
-"rain": "Jan 1: The mall closes at 6 today. Fridays here usually run 11 to 9, so call to be sure: (248) 333-0280.",
-"shrek": "Jan 1: The dome is showing college football today, not Shrek. Saturday has a 10:30 AM show on its site. Check for seats before you plan on it.",
-"maze": "Jan 1: Closed today. Regular Saturday hours are 10 to 4.",
-"oac": "Jan 1: Closed today. Open Saturday from 9:30 to 4, with an indoor snowball fight at 10:30 and 1:30."
+"tube": "Jan 2: Open noon to 10 today. Book tubing ahead. To check on the snow and ice, call (248) 858-0383.",
+"rain": "Holiday hours can shift, so call to be sure: (248) 333-0280.",
+"shrek": "Jan 2: A 10:30 AM show is listed for today. Check for seats before you drive.",
+"maze": "Jan 2: Regular Saturday hours are 10 to 4.",
+"oac": "Jan 2: Open 9:30 to 4 today, with an indoor snowball fight at 10:30 and 1:30."
 },
 "events": [
 {
@@ -259,13 +254,13 @@
 "2027-01-02"
 ],
 "s": "10:00",
-"e": "17:00",
+"e": "18:00",
 "p": "SEA LIFE, Auburn Hills",
 "m": 55,
 "c": "With admission",
 "k": "hnt",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Follow the elf through the aquarium. Friday hours are 10 to 5, with last entry at 4. Saturday runs until 6."
+"n": "Follow the elf through the aquarium. Saturday hours are 10 to 6."
 },
 {
 "id": "ecran",
@@ -1224,8 +1219,8 @@
 "m": 65,
 "c": "Free",
 "k": "hlft",
-"u": "https://www.oaklandcountymoms.com/metro-detroit-christmas-lights-shows-111771/",
-"n": "A short walk through lit arches by the lake. One list ends it Friday and another says Jan 26, so check before Saturday.",
+"u": "https://www.scsmi.net/Calendar.aspx?EID=13822",
+"n": "Lit arches by the lake. The city calendar still lists it for Jan 7, but one guide ended it Friday, so check first.",
 "ll": [
 42.47506,
 -82.88923
@@ -1260,7 +1255,7 @@
 "k": "hl",
 "u": "https://detroitzoo.org/",
 "i": "zoo",
-"n": "Next to last night. The zoo’s page lists both 9 and 10:30 as closing time, so plan on 9."
+"n": "Next to last night. The zoo’s page lists January nights as 5 to 9."
 },
 {
 "id": "ezooday",
@@ -1316,7 +1311,7 @@
 "c": "Free",
 "k": "f",
 "u": "https://www.oaklandcountymoms.com/christmas-break-events-metro-detroit-51170/",
-"n": "Low 40s and no snow in the forecast, so it may not open. Check before you drive.",
+"n": "Near 40 and no snow in the forecast, so it may not open. Check before you drive.",
 "lab": "If it snows"
 },
 {
@@ -1353,7 +1348,7 @@
 "c": "Free, skates $3 to $5",
 "k": "ft",
 "u": "https://littleguidedetroit.com/top-things-to-do-in-january-with-kids-in-metro-detroit-2027/",
-"n": "Closed New Year’s Day. Warm days can close the ice, and Saturday will be near 40, so check before you drive."
+"n": "Warm days can close the ice, and Saturday will be near 40, so check before you drive."
 },
 {
 "id": "ebelle",
@@ -2060,7 +2055,7 @@
 "c": "Free",
 "k": "fn",
 "u": "https://annarborwithkids.com/events/sticker-painting/",
-"n": "Check the grade range."
+"n": "It’s on the library’s adult events page, so check the ages before you go."
 },
 {
 "id": "ediabag",
@@ -2432,7 +2427,7 @@
 "c": "$10 to $12, skates $5",
 "k": "h",
 "u": "https://www.therinkatroyaloak.com/rink-hours",
-"n": "Lists put Friday’s opening at 11, noon or 2, so check first. It’s $12 after 5 and on weekends. Kids’ rental skates start at size 9."
+"n": "Open 11 to 11 Saturday. It’s $12 after 5 and on weekends. Kids’ rental skates start at size 9."
 },
 {
 "id": "emaybury",
